@@ -1,11 +1,11 @@
 {
   "schemaVersion": "ops-delivery-1",
-  "checkedAt": "2026-11-28T10:19:45.117093+00:00",
+  "checkedAt": "2026-11-28T18:56:03.289243+00:00",
   "products": {
     "scoreboard": {
       "status": "available",
-      "events": 4,
-      "retrievedAt": "2026-11-28T10:19:45.242720+00:00",
+      "events": 5,
+      "retrievedAt": "2026-11-28T18:56:03.533545+00:00",
       "attempts": []
     },
     "refm": {
@@ -14,25 +14,25 @@
     },
     "m2mAnimation": {
       "path": "m2m-animation.gif",
-      "sourceURL": "https://iswa.ccmc.gsfc.nasa.gov/iswa_data_tree/model/heliosphere/wsa-enlil-cone/animation-cme-velocity/2026/11/20261125_154300_2.0_anim.tim-vel.gif",
-      "retrievedAt": "2026-11-28T10:19:45.781949+00:00",
-      "httpLastModified": "Wed, 25 Nov 2026 14:12:23 GMT",
-      "sha256": "3f927933250bbb2781ddc810cfb07ed2a4e4bf588a02774bb4d4863f4fc5b2b4",
-      "bytes": 2415752,
+      "sourceURL": "https://iswa.ccmc.gsfc.nasa.gov/iswa_data_tree/model/heliosphere/wsa-enlil-cone/animation-cme-velocity/2026/11/20261128_113600_2.0_anim.tim-vel.gif",
+      "retrievedAt": "2026-11-28T18:56:04.344884+00:00",
+      "httpLastModified": "Sat, 28 Nov 2026 16:13:23 GMT",
+      "sha256": "3b520f4980dc209beadca9fedf2518df788fcc3ff2afe92c4b8fc689bf4e5628",
+      "bytes": 2413809,
       "kind": "image",
       "frames": 41,
       "status": "available",
-      "submittedAt": "2026-11-25T14:12:00+00:00",
-      "event": "2026-11-25T03:53:00-CME-001",
+      "submittedAt": "2026-11-28T17:12:00+00:00",
+      "event": "2026-11-28T07:24:00-CME-001",
       "method": "WSA-ENLIL + Cone (NASA M2M)"
     },
     "huxtAnimation": {
       "path": "huxt-animation.mp4",
       "sourceURL": "https://swxforecastlab.s3.eu-west-2.amazonaws.com/WSA_DONKI_huxt_animation_latest.mp4",
-      "retrievedAt": "2026-11-28T10:19:46.117733+00:00",
-      "httpLastModified": "Sat, 28 Nov 2026 07:00:05 GMT",
-      "sha256": "eedf4b154db3a5ea439613c3e243ef7d59ef1fa878047d03f82c60d9f1cea1f3",
-      "bytes": 1045520,
+      "retrievedAt": "2026-11-28T18:56:04.538658+00:00",
+      "httpLastModified": "Sat, 28 Nov 2026 13:00:05 GMT",
+      "sha256": "2126ea9b9b69057ef0aa09ee47c42e60f1f288d428e0a33c88a71dee755337a9",
+      "bytes": 1030054,
       "kind": "video",
       "frames": null,
       "status": "available",
@@ -40,8 +40,8 @@
     },
     "electron-fluence.json": {
       "status": "experimental",
-      "issuedAt": "2026-11-28T10:19:44.344564+00:00",
-      "dataAsOf": "2026-11-28T10:00:00+00:00",
+      "issuedAt": "2026-11-28T18:56:02.708425+00:00",
+      "dataAsOf": "2026-11-28T18:00:00+00:00",
       "modelSHA256": "929c5ee2a3d24db0838a4d389ae996d165bcf1c54dbedc9719ac38c82f241732"
     }
   }

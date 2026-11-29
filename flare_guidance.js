@@ -78,8 +78,8 @@ window.FLARE_GUIDANCE_PAYLOAD = {
     },
     {
       "component_id": "AR14585-fallback",
-      "m1": 7.000000000000001,
-      "x1": 0.0
+      "m1": 3.698416818063846,
+      "x1": 0.24656112120425644
     },
     {
       "component_id": "HARP14223",
@@ -109,8 +109,8 @@ window.FLARE_GUIDANCE_PAYLOAD = {
       ],
       "members": {
         "sharpmag": {
-          "m1": 11.9,
-          "x1": 0.2,
+          "m1": 8.8,
+          "x1": 0.4,
           "source": "WXF sharp-mag-20260903-xstruct-history-v3 regional combination",
           "quality": "research",
           "method": "regional_union_with_explicit_fallbacks"
@@ -212,7 +212,7 @@ window.FLARE_GUIDANCE_PAYLOAD = {
     {
       "id": "AR14582",
       "label": "AR 14582",
-      "location": "N18W06",
+      "location": "N18W20",
       "mcintosh": "",
       "quality": {
         "level": "research",
@@ -245,8 +245,8 @@ window.FLARE_GUIDANCE_PAYLOAD = {
     {
       "id": "AR14583",
       "label": "AR 14583",
-      "location": "N05E19",
-      "mcintosh": "DRO",
+      "location": "N05E03",
+      "mcintosh": "",
       "quality": {
         "level": "research",
         "message": "SHARP NRT record age 3.0 h; single-region HARP; |LON_FWT|=22.9°"
@@ -261,8 +261,8 @@ window.FLARE_GUIDANCE_PAYLOAD = {
           "component_id": "HARP14227"
         },
         "swpc": {
-          "m1": 1.0,
-          "x1": 1.0,
+          "m1": 0.0,
+          "x1": 0.0,
           "source": "NOAA/SWPC numbered-region flare forecast",
           "quality": "official-operational",
           "method": "official_swpc"
@@ -284,7 +284,7 @@ window.FLARE_GUIDANCE_PAYLOAD = {
     {
       "id": "AR14584",
       "label": "AR 14584",
-      "location": "S10E55",
+      "location": "S10E41",
       "mcintosh": "CAO",
       "quality": {
         "level": "fallback",
@@ -300,8 +300,8 @@ window.FLARE_GUIDANCE_PAYLOAD = {
           "component_id": "AR14584-fallback"
         },
         "swpc": {
-          "m1": 1.0,
-          "x1": 1.0,
+          "m1": 0.0,
+          "x1": 0.0,
           "source": "NOAA/SWPC numbered-region flare forecast",
           "quality": "official-operational",
           "method": "official_swpc"
@@ -321,31 +321,31 @@ window.FLARE_GUIDANCE_PAYLOAD = {
     {
       "id": "AR14585",
       "label": "AR 14585",
-      "location": "N10W21",
-      "mcintosh": "DAO",
+      "location": "N09W25",
+      "mcintosh": "",
       "quality": {
         "level": "fallback",
         "message": "Numbered region is represented, but no accepted live SHARP vector was available; this is not a SHARP magnetic inference."
       },
       "members": {
         "sharpmag": {
-          "m1": 7.0,
-          "x1": 0.0,
-          "source": "Bloomfield et al. (2012) McIntosh-Poisson coverage fallback",
+          "m1": 3.7,
+          "x1": 0.2,
+          "source": "WXF training-climatology coverage fallback",
           "quality": "research-coverage-fallback",
           "method": "morphology_fallback",
           "component_id": "AR14585-fallback"
         },
         "swpc": {
-          "m1": 5.0,
-          "x1": 1.0,
+          "m1": 0.0,
+          "x1": 0.0,
           "source": "NOAA/SWPC numbered-region flare forecast",
           "quality": "official-operational",
           "method": "official_swpc"
         }
       },
       "drivers": [
-        "McIntosh DAO",
+        "McIntosh class unavailable or absent from published table",
         "No accepted live single-region SHARP vector"
       ]
     }
@@ -353,7 +353,7 @@ window.FLARE_GUIDANCE_PAYLOAD = {
   "solar_monitor": {
     "source": "SolarMonitor",
     "source_url": "https://www.solarmonitor.org/forecast.php?date=20261128&region=&indexnum=1",
-    "retrieved_at": "2026-11-29T03:48:59Z",
+    "retrieved_at": "2026-11-29T07:30:18Z",
     "table_date": "2026-11-28",
     "valid_start": "2026-11-28T00:00:00Z",
     "valid_end": "2026-11-29T00:00:00Z",
@@ -365,7 +365,7 @@ window.FLARE_GUIDANCE_PAYLOAD = {
     "note": "Regional MCSTAT/MCEVOL values are reproduced from the latest issue-date SolarMonitor table. SolarMonitor does not publish a full-disk aggregate in this table; the dashboard uses each method's maximum published regional probability to avoid an independence-union inflation. The table's daily window is reported separately from WXF's next-calendar-day window; missing values remain missing."
   },
   "external_sources": {
-    "generated_at": "2026-11-29T03:48:59Z",
+    "generated_at": "2026-11-29T07:30:18Z",
     "script_version": "1.0.0",
     "sidc_direct": {
       "ok": true,
@@ -659,7 +659,7 @@ window.FLARE_GUIDANCE_PAYLOAD = {
       ],
       "m_parameter": "MPlus",
       "x_parameter": "X",
-      "records": 90,
+      "records": 94,
       "issued": "2026-11-29T00:00:00Z",
       "valid_start": "2026-11-29T00:00:00Z",
       "valid_end": "2026-11-30T00:00:00Z",
@@ -736,7 +736,7 @@ window.FLARE_GUIDANCE_PAYLOAD = {
       ],
       "m_parameter": "MPlus",
       "x_parameter": "X",
-      "records": 90,
+      "records": 94,
       "issued": "2026-11-29T00:00:00Z",
       "valid_start": "2026-11-29T00:00:00Z",
       "valid_end": "2026-11-29T12:00:00Z",
@@ -942,7 +942,7 @@ window.FLARE_GUIDANCE_PAYLOAD = {
       ],
       "m_parameter": "MPlus",
       "x_parameter": "X",
-      "records": 65,
+      "records": 69,
       "issued": "2026-11-29T03:10:40Z",
       "valid_start": "2026-11-29T00:00:00Z",
       "valid_end": "2026-11-30T00:00:00Z",
@@ -1019,7 +1019,7 @@ window.FLARE_GUIDANCE_PAYLOAD = {
       ],
       "m_parameter": "MPlus",
       "x_parameter": "X",
-      "records": 86,
+      "records": 90,
       "issued": "2026-11-29T03:01:57Z",
       "valid_start": "2026-11-29T00:00:00Z",
       "valid_end": "2026-11-30T00:00:00Z",
@@ -1148,7 +1148,7 @@ window.FLARE_GUIDANCE_PAYLOAD = {
     "flarecast": {
       "ok": false,
       "url": "https://api.flarecast.eu/api/prediction/flarecast_latest.xml",
-      "detail": "ConnectTimeout: HTTPSConnectionPool(host='api.flarecast.eu', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='api.flarecast.eu', port=443) at 0x75e9a86ff390>, 'Connection to api.flarecast.eu timed out. (connect timeout=30)'))"
+      "detail": "ConnectTimeout: HTTPSConnectionPool(host='api.flarecast.eu', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='api.flarecast.eu', port=443) at 0x74d08067b390>, 'Connection to api.flarecast.eu timed out. (connect timeout=30)'))"
     },
     "swpc": {
       "ok": true,

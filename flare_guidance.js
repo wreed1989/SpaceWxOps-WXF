@@ -136,9 +136,9 @@ window.FLARE_GUIDANCE_PAYLOAD = {
           "x1": 0.0,
           "source": "SIDC 24-hour Global Flare Forecast",
           "quality": "published-comparison",
-          "issued": "2026-11-28T11:22:02Z",
-          "valid_start": "2026-11-28T11:22:02Z",
-          "valid_end": "2026-11-29T11:22:02Z",
+          "issued": "2026-11-29T12:29:30Z",
+          "valid_start": "2026-11-29T12:29:30Z",
+          "valid_end": "2026-11-30T12:29:30Z",
           "note": "Human-operator-moderated global forecast published by SIDC."
         },
         "ccmc_amos": {
@@ -353,7 +353,7 @@ window.FLARE_GUIDANCE_PAYLOAD = {
   "solar_monitor": {
     "source": "SolarMonitor",
     "source_url": "https://www.solarmonitor.org/forecast.php?date=20261128&region=&indexnum=1",
-    "retrieved_at": "2026-11-29T07:30:18Z",
+    "retrieved_at": "2026-11-29T20:35:04Z",
     "table_date": "2026-11-28",
     "valid_start": "2026-11-28T00:00:00Z",
     "valid_end": "2026-11-29T00:00:00Z",
@@ -365,12 +365,12 @@ window.FLARE_GUIDANCE_PAYLOAD = {
     "note": "Regional MCSTAT/MCEVOL values are reproduced from the latest issue-date SolarMonitor table. SolarMonitor does not publish a full-disk aggregate in this table; the dashboard uses each method's maximum published regional probability to avoid an independence-union inflation. The table's daily window is reported separately from WXF's next-calendar-day window; missing values remain missing."
   },
   "external_sources": {
-    "generated_at": "2026-11-29T07:30:18Z",
+    "generated_at": "2026-11-29T20:35:04Z",
     "script_version": "1.0.0",
     "sidc_direct": {
       "ok": true,
       "url": "https://www.sidc.be/WMO/FlareForecast.php",
-      "issued": "2026-11-28T11:22:02Z",
+      "issued": "2026-11-29T12:29:30Z",
       "m1": 0.0,
       "x1": 0.0
     },
@@ -419,7 +419,7 @@ window.FLARE_GUIDANCE_PAYLOAD = {
       ],
       "m_parameter": "MPlus",
       "x_parameter": "X",
-      "records": 4,
+      "records": 5,
       "issued": "2026-11-28T12:33:18Z",
       "valid_start": "2026-11-28T12:30:00Z",
       "valid_end": "2026-11-29T12:30:00Z",
@@ -659,7 +659,7 @@ window.FLARE_GUIDANCE_PAYLOAD = {
       ],
       "m_parameter": "MPlus",
       "x_parameter": "X",
-      "records": 94,
+      "records": 107,
       "issued": "2026-11-29T00:00:00Z",
       "valid_start": "2026-11-29T00:00:00Z",
       "valid_end": "2026-11-30T00:00:00Z",
@@ -736,7 +736,7 @@ window.FLARE_GUIDANCE_PAYLOAD = {
       ],
       "m_parameter": "MPlus",
       "x_parameter": "X",
-      "records": 94,
+      "records": 107,
       "issued": "2026-11-29T00:00:00Z",
       "valid_start": "2026-11-29T00:00:00Z",
       "valid_end": "2026-11-29T12:00:00Z",
@@ -942,7 +942,7 @@ window.FLARE_GUIDANCE_PAYLOAD = {
       ],
       "m_parameter": "MPlus",
       "x_parameter": "X",
-      "records": 69,
+      "records": 82,
       "issued": "2026-11-29T03:10:40Z",
       "valid_start": "2026-11-29T00:00:00Z",
       "valid_end": "2026-11-30T00:00:00Z",
@@ -1019,7 +1019,7 @@ window.FLARE_GUIDANCE_PAYLOAD = {
       ],
       "m_parameter": "MPlus",
       "x_parameter": "X",
-      "records": 90,
+      "records": 103,
       "issued": "2026-11-29T03:01:57Z",
       "valid_start": "2026-11-29T00:00:00Z",
       "valid_end": "2026-11-30T00:00:00Z",
@@ -1096,7 +1096,7 @@ window.FLARE_GUIDANCE_PAYLOAD = {
       ],
       "m_parameter": "MPlus",
       "x_parameter": "X",
-      "records": 3,
+      "records": 4,
       "issued": "2026-11-28T17:00:00Z",
       "valid_start": "2026-11-28T17:00:00Z",
       "valid_end": "2026-11-29T17:00:00Z",
@@ -1148,7 +1148,7 @@ window.FLARE_GUIDANCE_PAYLOAD = {
     "flarecast": {
       "ok": false,
       "url": "https://api.flarecast.eu/api/prediction/flarecast_latest.xml",
-      "detail": "ConnectTimeout: HTTPSConnectionPool(host='api.flarecast.eu', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='api.flarecast.eu', port=443) at 0x74d08067b390>, 'Connection to api.flarecast.eu timed out. (connect timeout=30)'))"
+      "detail": "ConnectTimeout: HTTPSConnectionPool(host='api.flarecast.eu', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='api.flarecast.eu', port=443) at 0x7c6c4ff234d0>, 'Connection to api.flarecast.eu timed out. (connect timeout=30)'))"
     },
     "swpc": {
       "ok": true,

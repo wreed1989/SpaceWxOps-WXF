@@ -346,8 +346,8 @@
       ]
     }
   ],
-  "source": "https://ccmc.gsfc.nasa.gov/CMESB-Earth/WS/get/predictions?CMEtimeStart=2026-10-30&CMEtimeEnd=2026-11-30&closeOutCMEsOnly=false&skipNoArrivalObservedCMEs=false",
-  "retrievedAt": "2026-11-29T17:46:50.468724+00:00",
-  "windowStart": "2026-10-30",
-  "windowEnd": "2026-11-30"
+  "source": "https://ccmc.gsfc.nasa.gov/CMESB-Earth/WS/get/predictions?CMEtimeStart=2026-10-31&CMEtimeEnd=2026-12-01&closeOutCMEsOnly=false&skipNoArrivalObservedCMEs=false",
+  "retrievedAt": "2026-11-30T00:05:21.291772+00:00",
+  "windowStart": "2026-10-31",
+  "windowEnd": "2026-12-01"
 }

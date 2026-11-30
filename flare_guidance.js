@@ -218,7 +218,7 @@ window.FLARE_GUIDANCE_PAYLOAD = {
     {
       "id": "AR14582",
       "label": "AR 14582",
-      "location": "N18W20",
+      "location": "N18W34",
       "mcintosh": "",
       "quality": {
         "level": "research",
@@ -251,8 +251,8 @@ window.FLARE_GUIDANCE_PAYLOAD = {
     {
       "id": "AR14583",
       "label": "AR 14583",
-      "location": "N05E05",
-      "mcintosh": "DRO",
+      "location": "N05W09",
+      "mcintosh": "",
       "quality": {
         "level": "research",
         "message": "SHARP NRT record age 3.0 h; single-region HARP; |LON_FWT|=11.1°"
@@ -267,8 +267,8 @@ window.FLARE_GUIDANCE_PAYLOAD = {
           "component_id": "HARP14227"
         },
         "swpc": {
-          "m1": 1.0,
-          "x1": 1.0,
+          "m1": 0.0,
+          "x1": 0.0,
           "source": "NOAA/SWPC numbered-region flare forecast",
           "quality": "official-operational",
           "method": "official_swpc"
@@ -296,8 +296,8 @@ window.FLARE_GUIDANCE_PAYLOAD = {
     {
       "id": "AR14584",
       "label": "AR 14584",
-      "location": "S10E42",
-      "mcintosh": "CSO",
+      "location": "S08E28",
+      "mcintosh": "",
       "quality": {
         "level": "research",
         "message": "SHARP NRT record age 3.0 h; single-region HARP; |LON_FWT|=44.9°"
@@ -312,8 +312,8 @@ window.FLARE_GUIDANCE_PAYLOAD = {
           "component_id": "HARP14229"
         },
         "swpc": {
-          "m1": 1.0,
-          "x1": 1.0,
+          "m1": 0.0,
+          "x1": 0.0,
           "source": "NOAA/SWPC numbered-region flare forecast",
           "quality": "official-operational",
           "method": "official_swpc"
@@ -341,8 +341,8 @@ window.FLARE_GUIDANCE_PAYLOAD = {
     {
       "id": "AR14585",
       "label": "AR 14585",
-      "location": "N10W34",
-      "mcintosh": "DAO",
+      "location": "N09W48",
+      "mcintosh": "",
       "quality": {
         "level": "research",
         "message": "SHARP NRT record age 3.0 h; single-region HARP; |LON_FWT|=31.0°"
@@ -357,8 +357,8 @@ window.FLARE_GUIDANCE_PAYLOAD = {
           "component_id": "HARP14233"
         },
         "swpc": {
-          "m1": 5.0,
-          "x1": 1.0,
+          "m1": 0.0,
+          "x1": 0.0,
           "source": "NOAA/SWPC numbered-region flare forecast",
           "quality": "official-operational",
           "method": "official_swpc"
@@ -381,7 +381,7 @@ window.FLARE_GUIDANCE_PAYLOAD = {
   "solar_monitor": {
     "source": "SolarMonitor",
     "source_url": "https://www.solarmonitor.org/forecast.php?date=20261129&region=&indexnum=1",
-    "retrieved_at": "2026-11-30T03:28:25Z",
+    "retrieved_at": "2026-11-30T08:26:59Z",
     "table_date": "2026-11-29",
     "valid_start": "2026-11-29T00:00:00Z",
     "valid_end": "2026-11-30T00:00:00Z",
@@ -393,7 +393,7 @@ window.FLARE_GUIDANCE_PAYLOAD = {
     "note": "Regional MCSTAT/MCEVOL values are reproduced from the latest issue-date SolarMonitor table. SolarMonitor does not publish a full-disk aggregate in this table; the dashboard uses each method's maximum published regional probability to avoid an independence-union inflation. The table's daily window is reported separately from WXF's next-calendar-day window; missing values remain missing."
   },
   "external_sources": {
-    "generated_at": "2026-11-30T03:28:25Z",
+    "generated_at": "2026-11-30T08:26:59Z",
     "script_version": "1.0.0",
     "sidc_direct": {
       "ok": true,
@@ -687,7 +687,7 @@ window.FLARE_GUIDANCE_PAYLOAD = {
       ],
       "m_parameter": "MPlus",
       "x_parameter": "X",
-      "records": 90,
+      "records": 95,
       "issued": "2026-11-30T00:00:00Z",
       "valid_start": "2026-11-30T00:00:00Z",
       "valid_end": "2026-12-01T00:00:00Z",
@@ -764,7 +764,7 @@ window.FLARE_GUIDANCE_PAYLOAD = {
       ],
       "m_parameter": "MPlus",
       "x_parameter": "X",
-      "records": 90,
+      "records": 95,
       "issued": "2026-11-30T00:00:00Z",
       "valid_start": "2026-11-30T00:00:00Z",
       "valid_end": "2026-11-30T12:00:00Z",
@@ -970,7 +970,7 @@ window.FLARE_GUIDANCE_PAYLOAD = {
       ],
       "m_parameter": "MPlus",
       "x_parameter": "X",
-      "records": 66,
+      "records": 71,
       "issued": "2026-11-30T03:14:04Z",
       "valid_start": "2026-11-30T00:00:00Z",
       "valid_end": "2026-12-01T00:00:00Z",
@@ -1047,7 +1047,7 @@ window.FLARE_GUIDANCE_PAYLOAD = {
       ],
       "m_parameter": "MPlus",
       "x_parameter": "X",
-      "records": 87,
+      "records": 92,
       "issued": "2026-11-30T03:05:05Z",
       "valid_start": "2026-11-30T00:00:00Z",
       "valid_end": "2026-12-01T00:00:00Z",
@@ -1176,7 +1176,7 @@ window.FLARE_GUIDANCE_PAYLOAD = {
     "flarecast": {
       "ok": false,
       "url": "https://api.flarecast.eu/api/prediction/flarecast_latest.xml",
-      "detail": "ConnectTimeout: HTTPSConnectionPool(host='api.flarecast.eu', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='api.flarecast.eu', port=443) at 0x7e373a127390>, 'Connection to api.flarecast.eu timed out. (connect timeout=30)'))"
+      "detail": "ConnectTimeout: HTTPSConnectionPool(host='api.flarecast.eu', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='api.flarecast.eu', port=443) at 0x7a4b404ff390>, 'Connection to api.flarecast.eu timed out. (connect timeout=30)'))"
     },
     "swpc": {
       "ok": true,

@@ -1,49 +1,47 @@
 {
   "schemaVersion": "ops-delivery-1",
-  "checkedAt": "2026-11-30T08:00:54.722089+00:00",
+  "checkedAt": "2026-11-30T21:21:34.086801+00:00",
   "products": {
     "scoreboard": {
-      "status": "unavailable",
-      "attempts": [
-        {
-          "url": "https://ccmc.gsfc.nasa.gov/CMESB-Earth/WS/get/predictions",
-          "error": "HTTPSConnectionPool(host='ccmc.gsfc.nasa.gov', port=443): Max retries exceeded with url: /CMESB-Earth/WS/get/predictions?CMEtimeStart=2026-10-31&CMEtimeEnd=2026-12-01&closeOutCMEsO"
-        },
-        {
-          "url": "https://kauai.ccmc.gsfc.nasa.gov/CMEscoreboard/WS/get/predictions",
-          "error": "HTTPSConnectionPool(host='kauai.ccmc.gsfc.nasa.gov', port=443): Max retries exceeded with url: /CMEscoreboard/WS/get/predictions?CMEtimeStart=2026-10-31&CMEtimeEnd=2026-12-01&close"
-        },
-        {
-          "url": "https://webtools.ccmc.gsfc.nasa.gov/CMEscoreboard/WS/get/predictions",
-          "error": "HTTPSConnectionPool(host='webtools.ccmc.gsfc.nasa.gov', port=443): Max retries exceeded with url: /CMEscoreboard/WS/get/predictions?CMEtimeStart=2026-10-31&CMEtimeEnd=2026-12-01&cl"
-        }
-      ]
-    },
-    "m2mAnimation": {
-      "status": "unavailable",
-      "attempts": [],
-      "reason": "No readable animated run linked by an eligible NASA submission"
+      "status": "available",
+      "events": 7,
+      "retrievedAt": "2026-11-30T21:21:34.172549+00:00",
+      "attempts": []
     },
     "refm": {
       "status": "available",
       "issuedAt": "2026-11-30T00:14:00+00:00"
     },
+    "m2mAnimation": {
+      "path": "m2m-animation.gif",
+      "sourceURL": "https://iswa.ccmc.gsfc.nasa.gov/iswa_data_tree/model/heliosphere/wsa-enlil-cone/animation-cme-velocity/2026/11/20261130_132300_2.0_anim.tim-vel.gif",
+      "retrievedAt": "2026-11-30T21:21:34.551639+00:00",
+      "httpLastModified": "Mon, 30 Nov 2026 15:12:23 GMT",
+      "sha256": "267faf4bffd0eb83bff5a404396f6ebeca7a297ac684dc50bce0dfdc3d2981c8",
+      "bytes": 2301503,
+      "kind": "image",
+      "frames": 41,
+      "status": "available",
+      "submittedAt": "2026-11-30T15:12:00+00:00",
+      "event": "2026-11-30T10:08:00-CME-001",
+      "method": "WSA-ENLIL + Cone (NASA M2M)"
+    },
     "huxtAnimation": {
       "path": "huxt-animation.mp4",
       "sourceURL": "https://swxforecastlab.s3.eu-west-2.amazonaws.com/WSA_DONKI_huxt_animation_latest.mp4",
-      "retrievedAt": "2026-11-30T08:01:25.590317+00:00",
-      "httpLastModified": "Mon, 30 Nov 2026 07:00:06 GMT",
-      "sha256": "c2195648ff15e7b9de774d6ba7fc4d5447ab53595b7bf52c7f907c0b79941dee",
-      "bytes": 1083673,
+      "retrievedAt": "2026-11-30T21:21:34.890454+00:00",
+      "httpLastModified": "Mon, 30 Nov 2026 19:00:05 GMT",
+      "sha256": "283f989f37cf04113fce4bc5cf5b88e3bbd10d36ef7051058ce793ed3c9283f3",
+      "bytes": 1036537,
       "kind": "video",
       "frames": null,
       "status": "available",
       "issueTimeSource": "Read model times on provider animation"
     },
     "electron-fluence.json": {
-      "status": "withheld",
-      "reason": "Input retrieval/quality failure: HTTPSConnectionPool(host='iswa.ccmc.gsfc.nasa.gov', port=443): Max retries exceeded with url: /hapi/data?id=goesp_part_flux_P5M&parameters=P10%2CE2_0%2CsatelliteElectron%2CsatelliteProton&time.min=2026-11-01T00%3A00%3A00%2B00%3A00&time.max=",
-      "issuedAt": "2026-11-30T08:00:54.261191+00:00",
+      "status": "experimental",
+      "issuedAt": "2026-11-30T21:21:33.324525+00:00",
+      "dataAsOf": "2026-11-30T21:00:00+00:00",
       "modelSHA256": "929c5ee2a3d24db0838a4d389ae996d165bcf1c54dbedc9719ac38c82f241732"
     }
   }

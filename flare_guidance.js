@@ -5,45 +5,45 @@ window.FLARE_GUIDANCE_PAYLOAD = {
   "script_version": "2.0.0",
   "operational": false,
   "probability_scale": "percent",
-  "issued": "2026-12-01T21:00:00Z",
-  "valid_start": "2026-12-02T00:00:00Z",
-  "valid_end": "2026-12-03T00:00:00Z",
+  "issued": "2026-12-02T21:00:00Z",
+  "valid_start": "2026-12-03T00:00:00Z",
+  "valid_end": "2026-12-04T00:00:00Z",
   "quality": {
     "level": "research",
     "message": "Daily WXF inference from a saved calibrated M1+ model and an independently calibrated magnetic/history X1+ model. Research/shadow guidance unless explicitly validated and marked operational."
   },
   "input": {
     "series": "hmi.sharp_cea_720s_nrt",
-    "target_time": "2026-12-01T18:00:00Z",
-    "latest_record": "2026-12-01T18:00:00Z",
-    "oldest_retained_record": "2026-12-01T18:00:00Z",
-    "raw_records": 1885,
-    "retained_regions": 3,
+    "target_time": "2026-12-02T18:00:00Z",
+    "latest_record": "2026-12-02T18:00:00Z",
+    "oldest_retained_record": "2026-12-02T18:00:00Z",
+    "raw_records": 2070,
+    "retained_regions": 2,
     "mapping": {
       "skipped_multi_region_harps": 0,
-      "skipped_unmapped_harps": 14,
+      "skipped_unmapped_harps": 11,
       "expanded_rows": 4
     },
     "quality": {
       "input": 4,
-      "rejected_longitude": 1,
-      "after_longitude": 3,
+      "rejected_longitude": 2,
+      "after_longitude": 2,
       "quality_missing": 0,
       "quality_top_values": {
-        "0x00010400": 3
+        "0x00010400": 2
       },
       "rejected_quality": 0,
-      "after_quality": 3,
+      "after_quality": 2,
       "rejected_harp_merge": 0,
-      "after_harp_merge": 3,
+      "after_harp_merge": 2,
       "rejected_observer_velocity": 0,
-      "after_observer_velocity": 3,
+      "after_observer_velocity": 2,
       "rejected_missing_mapping": 0,
-      "after_mapping": 3,
+      "after_mapping": 2,
       "min_finite_parameters": 12,
       "rejected_parameter_completeness": 0,
-      "after_parameter_completeness": 3,
-      "retained": 3
+      "after_parameter_completeness": 2,
+      "retained": 2
     },
     "flare_history": {
       "available": true,
@@ -56,7 +56,7 @@ window.FLARE_GUIDANCE_PAYLOAD = {
       "available": true,
       "source": "https://services.swpc.noaa.gov/text/3-day-solar-geomag-predictions.txt",
       "issued": "2026-12-01T22:00:00+00:00",
-      "valid_date": "2026-12-02"
+      "valid_date": "2026-12-03"
     }
   },
   "wxf_full_disk": {
@@ -64,13 +64,18 @@ window.FLARE_GUIDANCE_PAYLOAD = {
     "formula": "1 - product(1 - regional probability)",
     "components": 6,
     "numbered_regions": 6,
-    "sharp_regions": 3,
+    "sharp_regions": 2,
     "shared_harp_region_values": 0,
-    "fallback_regions": 3,
+    "fallback_regions": 4,
     "unnumbered_or_farside_residual": false,
     "note": "Coverage aggregate, not a separately trained full-disk classifier. Shared HARP probabilities are included once. The product formula assumes independent components and is not a validated full-disk calibration."
   },
   "wxf_region_components": [
+    {
+      "component_id": "AR14582-fallback",
+      "m1": 3.698416818063846,
+      "x1": 0.24656112120425644
+    },
     {
       "component_id": "AR14585-fallback",
       "m1": 2.0,
@@ -87,19 +92,14 @@ window.FLARE_GUIDANCE_PAYLOAD = {
       "x1": 0.0
     },
     {
-      "component_id": "HARP14223",
-      "m1": 0.015468059638793769,
-      "x1": 0.015468059638793769
-    },
-    {
       "component_id": "HARP14227",
-      "m1": 1.9163118457709258,
-      "x1": 0.12280816381706901
+      "m1": 6.489319747763665,
+      "x1": 0.41356063827425676
     },
     {
       "component_id": "HARP14229",
-      "m1": 3.6991371508913415,
-      "x1": 0.33674748018217765
+      "m1": 3.0646890567206797,
+      "x1": 0.3120782997232183
     }
   ],
   "regions": [
@@ -112,15 +112,15 @@ window.FLARE_GUIDANCE_PAYLOAD = {
       },
       "drivers": [
         "6 numbered active regions represented",
-        "3 SHARP region values; 3 fallbacks",
+        "2 SHARP region values; 4 fallbacks",
         "Regional probabilities combined as 1 - product(1 - p_i)",
         "Shared HARPs counted once in the full-disk aggregate",
         "No unnumbered or farside residual term"
       ],
       "members": {
         "sharpmag": {
-          "m1": 11.1,
-          "x1": 0.5,
+          "m1": 17.8,
+          "x1": 1.0,
           "source": "WXF sharp-mag-20260903-xstruct-history-v3 regional combination",
           "quality": "research",
           "method": "regional_union_with_explicit_fallbacks"
@@ -132,8 +132,8 @@ window.FLARE_GUIDANCE_PAYLOAD = {
           "quality": "official-operational",
           "method": "official_swpc",
           "issued": "2026-12-01T22:00:00+00:00",
-          "valid_start": "2026-12-02T00:00:00+00:00",
-          "valid_end": "2026-12-03T00:00:00+00:00"
+          "valid_start": "2026-12-03T00:00:00+00:00",
+          "valid_end": "2026-12-04T00:00:00+00:00"
         },
         "sidc": {
           "m1": 0.0,
@@ -145,25 +145,14 @@ window.FLARE_GUIDANCE_PAYLOAD = {
           "valid_end": "2026-12-03T10:13:25Z",
           "note": "Human-operator-moderated global forecast published by SIDC."
         },
-        "ccmc_amos": {
-          "m1": null,
-          "x1": 0.18,
-          "source": "NASA/CCMC Flare Scoreboard · CCMC AMOS",
-          "quality": "published-comparison",
-          "issued": "2026-12-02T00:30:00Z",
-          "valid_start": "2026-12-02T00:00:00Z",
-          "valid_end": "2026-12-03T00:00:00Z",
-          "note": "Probability reproduced from the NASA/CCMC Flare Scoreboard HAPI feed using the /data parameter schema.",
-          "dataset_id": "AMOS_v1_FULLDISK"
-        },
         "ccmc_assa24": {
           "m1": null,
           "x1": 0.0,
           "source": "NASA/CCMC Flare Scoreboard · CCMC ASSA 24H",
           "quality": "published-comparison",
-          "issued": "2026-12-02T00:00:00Z",
-          "valid_start": "2026-12-02T00:00:00Z",
-          "valid_end": "2026-12-03T00:00:00Z",
+          "issued": "2026-12-02T21:00:00Z",
+          "valid_start": "2026-12-02T21:00:00Z",
+          "valid_end": "2026-12-03T21:00:00Z",
           "note": "Probability reproduced from the NASA/CCMC Flare Scoreboard HAPI feed using the /data parameter schema.",
           "dataset_id": "ASSA_24H_1_FULLDISK"
         },
@@ -172,20 +161,20 @@ window.FLARE_GUIDANCE_PAYLOAD = {
           "x1": 0.0,
           "source": "NASA/CCMC Flare Scoreboard · CCMC ASSA",
           "quality": "published-comparison",
-          "issued": "2026-12-02T00:00:00Z",
-          "valid_start": "2026-12-02T00:00:00Z",
-          "valid_end": "2026-12-02T12:00:00Z",
+          "issued": "2026-12-02T21:00:00Z",
+          "valid_start": "2026-12-02T21:00:00Z",
+          "valid_end": "2026-12-03T09:00:00Z",
           "note": "Probability reproduced from the NASA/CCMC Flare Scoreboard HAPI feed using the /data parameter schema.",
           "dataset_id": "ASSA_1_FULLDISK"
         },
         "ccmc_magpy_los": {
-          "m1": 4.0,
+          "m1": 3.0,
           "x1": 1.0,
           "source": "NASA/CCMC Flare Scoreboard · CCMC MagPy HMI LOS",
           "quality": "published-comparison",
-          "issued": "2026-12-02T03:13:41Z",
-          "valid_start": "2026-12-02T00:00:00Z",
-          "valid_end": "2026-12-03T00:00:00Z",
+          "issued": "2026-12-02T21:17:21Z",
+          "valid_start": "2026-12-02T18:00:00Z",
+          "valid_end": "2026-12-03T18:00:00Z",
           "note": "Probability reproduced from the NASA/CCMC Flare Scoreboard HAPI feed using the /data parameter schema.",
           "dataset_id": "MagPy-HMI-LOS_FULLDISK"
         },
@@ -194,20 +183,20 @@ window.FLARE_GUIDANCE_PAYLOAD = {
           "x1": 2.0,
           "source": "NASA/CCMC Flare Scoreboard · CCMC MagPy SHARP",
           "quality": "published-comparison",
-          "issued": "2026-12-02T03:04:13Z",
-          "valid_start": "2026-12-02T00:00:00Z",
-          "valid_end": "2026-12-03T00:00:00Z",
+          "issued": "2026-12-02T21:07:34Z",
+          "valid_start": "2026-12-02T18:00:00Z",
+          "valid_end": "2026-12-03T18:00:00Z",
           "note": "Probability reproduced from the NASA/CCMC Flare Scoreboard HAPI feed using the /data parameter schema.",
           "dataset_id": "MagPy_SHARP_HMI_CEA_FULLDISK"
         },
         "ccmc_sps": {
           "m1": null,
-          "x1": 1.0,
+          "x1": 10.0,
           "source": "NASA/CCMC Flare Scoreboard · CCMC SPS",
           "quality": "published-comparison",
-          "issued": "2026-12-01T17:00:00Z",
-          "valid_start": "2026-12-01T17:00:00Z",
-          "valid_end": "2026-12-02T17:00:00Z",
+          "issued": "2026-12-02T17:00:00Z",
+          "valid_start": "2026-12-02T17:00:00Z",
+          "valid_end": "2026-12-03T17:00:00Z",
           "note": "Probability reproduced from the NASA/CCMC Flare Scoreboard HAPI feed using the /data parameter schema.",
           "dataset_id": "SPS_FULLDISK"
         }
@@ -219,17 +208,17 @@ window.FLARE_GUIDANCE_PAYLOAD = {
       "location": "N18W62",
       "mcintosh": "",
       "quality": {
-        "level": "research",
-        "message": "SHARP NRT record age 3.0 h; single-region HARP; |LON_FWT|=43.6°"
+        "level": "fallback",
+        "message": "Numbered region is represented, but no accepted live SHARP vector was available; this is not a SHARP magnetic inference."
       },
       "members": {
         "sharpmag": {
-          "m1": 0.0,
-          "x1": 0.0,
-          "source": "WXF sharp-mag-20260903-xstruct-history-v3 (independently calibrated magnetic M1/X1)",
-          "quality": "research",
-          "method": "sharp_magnetic",
-          "component_id": "HARP14223"
+          "m1": 3.7,
+          "x1": 0.2,
+          "source": "WXF training-climatology coverage fallback",
+          "quality": "research-coverage-fallback",
+          "method": "morphology_fallback",
+          "component_id": "AR14582-fallback"
         },
         "swpc": {
           "m1": 1.0,
@@ -240,10 +229,8 @@ window.FLARE_GUIDANCE_PAYLOAD = {
         }
       },
       "drivers": [
-        "M1+: lower active magnetic area",
-        "M1+: lower strong-gradient PIL flux",
-        "X1+ direct: lower active magnetic area",
-        "X1+ direct: lower absolute net current helicity"
+        "McIntosh class unavailable or absent from published table",
+        "No accepted live single-region SHARP vector"
       ]
     },
     {
@@ -253,12 +240,12 @@ window.FLARE_GUIDANCE_PAYLOAD = {
       "mcintosh": "CSI",
       "quality": {
         "level": "research",
-        "message": "SHARP NRT record age 3.0 h; single-region HARP; |LON_FWT|=15.7°"
+        "message": "SHARP NRT record age 3.0 h; single-region HARP; |LON_FWT|=30.2°"
       },
       "members": {
         "sharpmag": {
-          "m1": 1.9,
-          "x1": 0.1,
+          "m1": 6.5,
+          "x1": 0.4,
           "source": "WXF sharp-mag-20260903-xstruct-history-v3 (independently calibrated magnetic M1/X1)",
           "quality": "research",
           "method": "sharp_magnetic",
@@ -273,10 +260,10 @@ window.FLARE_GUIDANCE_PAYLOAD = {
         }
       },
       "drivers": [
+        "M1+: rising total unsigned flux",
         "M1+: elevated active magnetic area",
-        "M1+: elevated strong-gradient PIL flux",
         "X1+ direct: elevated active magnetic area",
-        "X1+ direct: lower absolute net current helicity"
+        "X1+ direct: elevated absolute net current helicity"
       ]
     },
     {
@@ -286,11 +273,11 @@ window.FLARE_GUIDANCE_PAYLOAD = {
       "mcintosh": "DSI",
       "quality": {
         "level": "research",
-        "message": "SHARP NRT record age 3.0 h; single-region HARP; |LON_FWT|=19.4°"
+        "message": "SHARP NRT record age 3.0 h; single-region HARP; |LON_FWT|=6.2°"
       },
       "members": {
         "sharpmag": {
-          "m1": 3.7,
+          "m1": 3.1,
           "x1": 0.3,
           "source": "WXF sharp-mag-20260903-xstruct-history-v3 (independently calibrated magnetic M1/X1)",
           "quality": "research",
@@ -407,7 +394,7 @@ window.FLARE_GUIDANCE_PAYLOAD = {
     }
   ],
   "external_sources": {
-    "generated_at": "2026-12-02T18:20:01Z",
+    "generated_at": "2026-12-02T21:36:46Z",
     "script_version": "1.0.0",
     "sidc_direct": {
       "ok": true,
@@ -427,7 +414,7 @@ window.FLARE_GUIDANCE_PAYLOAD = {
       "ok": true,
       "parser": "3.0.0",
       "info_url": "https://iswa.ccmc.gsfc.nasa.gov/IswaSystemWebApp/flarescoreboard/hapi/info?id=SIDC_Operator_FULLDISK",
-      "url": "https://iswa.ccmc.gsfc.nasa.gov/IswaSystemWebApp/flarescoreboard/hapi/data?id=SIDC_Operator_FULLDISK&time.min=2026-11-27T21%3A00%3A00.0&time.max=2026-12-02T21%3A00%3A00.0&format=json&options=fields.all",
+      "url": "https://iswa.ccmc.gsfc.nasa.gov/IswaSystemWebApp/flarescoreboard/hapi/data?id=SIDC_Operator_FULLDISK&time.min=2026-11-28T21%3A00%3A00.0&time.max=2026-12-03T21%3A00%3A00.0&format=json&options=fields.all",
       "schema_source": "data",
       "parameter_names": [
         "start_window",
@@ -461,20 +448,20 @@ window.FLARE_GUIDANCE_PAYLOAD = {
       ],
       "m_parameter": "MPlus",
       "x_parameter": "X",
-      "records": 5,
-      "issued": "2026-12-01T12:30:11Z",
-      "valid_start": "2026-12-01T12:30:00Z",
-      "valid_end": "2026-12-02T12:30:00Z",
-      "m1": 24.0,
+      "records": 4,
+      "issued": "2026-12-02T12:30:12Z",
+      "valid_start": "2026-12-02T12:30:00Z",
+      "valid_end": "2026-12-03T12:30:00Z",
+      "m1": 32.0,
       "x1": 1.0,
       "selected_record": {
-        "start_window": "2026-12-01T12:30:00.0Z",
-        "end_window": "2026-12-02T12:30:00.0Z",
-        "issue_time": "2026-12-01T12:30:11.0Z",
+        "start_window": "2026-12-02T12:30:00.0Z",
+        "end_window": "2026-12-03T12:30:00.0Z",
+        "issue_time": "2026-12-02T12:30:12.0Z",
         "C": "-1",
         "M": "-1",
-        "CPlus": 0.86,
-        "MPlus": 0.24,
+        "CPlus": 0.89,
+        "MPlus": 0.32,
         "X": 0.01,
         "C_uncertainty": "-1",
         "M_uncertainty": "-1",
@@ -493,8 +480,8 @@ window.FLARE_GUIDANCE_PAYLOAD = {
         "X_value_higher": "-1",
         "C_level": "-1",
         "M_level": "-1",
-        "CPlus_level": 0.86,
-        "MPlus_level": 0.24,
+        "CPlus_level": 0.89,
+        "MPlus_level": 0.32,
         "X_level": 0.01
       }
     },
@@ -504,7 +491,7 @@ window.FLARE_GUIDANCE_PAYLOAD = {
       "ok": false,
       "parser": "3.0.0",
       "info_url": "https://iswa.ccmc.gsfc.nasa.gov/IswaSystemWebApp/flarescoreboard/hapi/info?id=MO_TOT1_FULLDISK",
-      "url": "https://iswa.ccmc.gsfc.nasa.gov/IswaSystemWebApp/flarescoreboard/hapi/data?id=MO_TOT1_FULLDISK&time.min=2026-11-27T21%3A00%3A00.0&time.max=2026-12-02T21%3A00%3A00.0&format=json&options=fields.all",
+      "url": "https://iswa.ccmc.gsfc.nasa.gov/IswaSystemWebApp/flarescoreboard/hapi/data?id=MO_TOT1_FULLDISK&time.min=2026-11-28T21%3A00%3A00.0&time.max=2026-12-03T21%3A00%3A00.0&format=json&options=fields.all",
       "schema_source": "data",
       "parameter_names": [
         "start_window",
@@ -544,10 +531,10 @@ window.FLARE_GUIDANCE_PAYLOAD = {
     "ccmc_ccmc_amos": {
       "dataset_id": "AMOS_v1_FULLDISK",
       "label": "CCMC AMOS",
-      "ok": true,
+      "ok": false,
       "parser": "3.0.0",
       "info_url": "https://iswa.ccmc.gsfc.nasa.gov/IswaSystemWebApp/flarescoreboard/hapi/info?id=AMOS_v1_FULLDISK",
-      "url": "https://iswa.ccmc.gsfc.nasa.gov/IswaSystemWebApp/flarescoreboard/hapi/data?id=AMOS_v1_FULLDISK&time.min=2026-11-27T21%3A00%3A00.0&time.max=2026-12-02T21%3A00%3A00.0&format=json&options=fields.all",
+      "url": "https://iswa.ccmc.gsfc.nasa.gov/IswaSystemWebApp/flarescoreboard/hapi/data?id=AMOS_v1_FULLDISK&time.min=2026-11-28T21%3A00%3A00.0&time.max=2026-12-03T21%3A00%3A00.0&format=json&options=fields.all",
       "schema_source": "data",
       "parameter_names": [
         "start_window",
@@ -581,42 +568,8 @@ window.FLARE_GUIDANCE_PAYLOAD = {
       ],
       "m_parameter": "MPlus",
       "x_parameter": "X",
-      "records": 5,
-      "issued": "2026-12-02T00:30:00Z",
-      "valid_start": "2026-12-02T00:00:00Z",
-      "valid_end": "2026-12-03T00:00:00Z",
-      "m1": null,
-      "x1": 0.18,
-      "selected_record": {
-        "start_window": "2026-12-02T00:00:00.0Z",
-        "end_window": "2026-12-03T00:00:00.0Z",
-        "issue_time": "2026-12-02T00:30:00.0Z",
-        "C": 0.4262,
-        "M": 0.0493,
-        "CPlus": "-1",
-        "MPlus": "-1",
-        "X": 0.0018,
-        "C_uncertainty": "-1",
-        "M_uncertainty": "-1",
-        "CPlus_uncertainty": "-1",
-        "MPlus_uncertainty": "-1",
-        "X_uncertainty": "-1",
-        "C_value_lower": "-1",
-        "M_value_lower": "-1",
-        "CPlus_value_lower": "-1",
-        "MPlus_value_lower": "-1",
-        "X_value_lower": "-1",
-        "C_value_higher": "-1",
-        "M_value_higher": "-1",
-        "CPlus_value_higher": "-1",
-        "MPlus_value_higher": "-1",
-        "X_value_higher": "-1",
-        "C_level": "-1",
-        "M_level": "-1",
-        "CPlus_level": "-1",
-        "MPlus_level": "-1",
-        "X_level": "-1"
-      }
+      "records": 4,
+      "detail": "Forecast window does not meaningfully overlap target (2026-12-02T00:00:00Z to 2026-12-03T00:00:00Z)"
     },
     "ccmc_ccmc_asap": {
       "dataset_id": "ASAP_1_FULLDISK",
@@ -624,7 +577,7 @@ window.FLARE_GUIDANCE_PAYLOAD = {
       "ok": false,
       "parser": "3.0.0",
       "info_url": "https://iswa.ccmc.gsfc.nasa.gov/IswaSystemWebApp/flarescoreboard/hapi/info?id=ASAP_1_FULLDISK",
-      "url": "https://iswa.ccmc.gsfc.nasa.gov/IswaSystemWebApp/flarescoreboard/hapi/data?id=ASAP_1_FULLDISK&time.min=2026-11-27T21%3A00%3A00.0&time.max=2026-12-02T21%3A00%3A00.0&format=json&options=fields.all",
+      "url": "https://iswa.ccmc.gsfc.nasa.gov/IswaSystemWebApp/flarescoreboard/hapi/data?id=ASAP_1_FULLDISK&time.min=2026-11-28T21%3A00%3A00.0&time.max=2026-12-03T21%3A00%3A00.0&format=json&options=fields.all",
       "schema_source": "data",
       "parameter_names": [
         "start_window",
@@ -667,7 +620,7 @@ window.FLARE_GUIDANCE_PAYLOAD = {
       "ok": true,
       "parser": "3.0.0",
       "info_url": "https://iswa.ccmc.gsfc.nasa.gov/IswaSystemWebApp/flarescoreboard/hapi/info?id=ASSA_24H_1_FULLDISK",
-      "url": "https://iswa.ccmc.gsfc.nasa.gov/IswaSystemWebApp/flarescoreboard/hapi/data?id=ASSA_24H_1_FULLDISK&time.min=2026-11-27T21%3A00%3A00.0&time.max=2026-12-02T21%3A00%3A00.0&format=json&options=fields.all",
+      "url": "https://iswa.ccmc.gsfc.nasa.gov/IswaSystemWebApp/flarescoreboard/hapi/data?id=ASSA_24H_1_FULLDISK&time.min=2026-11-28T21%3A00%3A00.0&time.max=2026-12-03T21%3A00%3A00.0&format=json&options=fields.all",
       "schema_source": "data",
       "parameter_names": [
         "start_window",
@@ -701,18 +654,18 @@ window.FLARE_GUIDANCE_PAYLOAD = {
       ],
       "m_parameter": "MPlus",
       "x_parameter": "X",
-      "records": 117,
-      "issued": "2026-12-02T00:00:00Z",
-      "valid_start": "2026-12-02T00:00:00Z",
-      "valid_end": "2026-12-03T00:00:00Z",
+      "records": 96,
+      "issued": "2026-12-02T21:00:00Z",
+      "valid_start": "2026-12-02T21:00:00Z",
+      "valid_end": "2026-12-03T21:00:00Z",
       "m1": null,
       "x1": 0.0,
       "selected_record": {
-        "start_window": "2026-12-02T00:00:00.0Z",
-        "end_window": "2026-12-03T00:00:00.0Z",
-        "issue_time": "2026-12-02T00:00:00.0Z",
-        "C": 0.7791,
-        "M": 0.19,
+        "start_window": "2026-12-02T21:00:00.0Z",
+        "end_window": "2026-12-03T21:00:00.0Z",
+        "issue_time": "2026-12-02T21:00:00.0Z",
+        "C": 0.7399,
+        "M": 0.1719,
         "CPlus": "-1",
         "MPlus": "-1",
         "X": 0,
@@ -744,7 +697,7 @@ window.FLARE_GUIDANCE_PAYLOAD = {
       "ok": true,
       "parser": "3.0.0",
       "info_url": "https://iswa.ccmc.gsfc.nasa.gov/IswaSystemWebApp/flarescoreboard/hapi/info?id=ASSA_1_FULLDISK",
-      "url": "https://iswa.ccmc.gsfc.nasa.gov/IswaSystemWebApp/flarescoreboard/hapi/data?id=ASSA_1_FULLDISK&time.min=2026-11-27T21%3A00%3A00.0&time.max=2026-12-02T21%3A00%3A00.0&format=json&options=fields.all",
+      "url": "https://iswa.ccmc.gsfc.nasa.gov/IswaSystemWebApp/flarescoreboard/hapi/data?id=ASSA_1_FULLDISK&time.min=2026-11-28T21%3A00%3A00.0&time.max=2026-12-03T21%3A00%3A00.0&format=json&options=fields.all",
       "schema_source": "data",
       "parameter_names": [
         "start_window",
@@ -778,18 +731,18 @@ window.FLARE_GUIDANCE_PAYLOAD = {
       ],
       "m_parameter": "MPlus",
       "x_parameter": "X",
-      "records": 117,
-      "issued": "2026-12-02T00:00:00Z",
-      "valid_start": "2026-12-02T00:00:00Z",
-      "valid_end": "2026-12-02T12:00:00Z",
+      "records": 96,
+      "issued": "2026-12-02T21:00:00Z",
+      "valid_start": "2026-12-02T21:00:00Z",
+      "valid_end": "2026-12-03T09:00:00Z",
       "m1": null,
       "x1": 0.0,
       "selected_record": {
-        "start_window": "2026-12-02T00:00:00.0Z",
-        "end_window": "2026-12-02T12:00:00.0Z",
-        "issue_time": "2026-12-02T00:00:00.0Z",
-        "C": 0.53,
-        "M": 0.1,
+        "start_window": "2026-12-02T21:00:00.0Z",
+        "end_window": "2026-12-03T09:00:00.0Z",
+        "issue_time": "2026-12-02T21:00:00.0Z",
+        "C": 0.49,
+        "M": 0.09,
         "CPlus": "-1",
         "MPlus": "-1",
         "X": 0,
@@ -821,7 +774,7 @@ window.FLARE_GUIDANCE_PAYLOAD = {
       "ok": false,
       "parser": "3.0.0",
       "info_url": "https://iswa.ccmc.gsfc.nasa.gov/IswaSystemWebApp/flarescoreboard/hapi/info?id=BoM_flare1_FULLDISK",
-      "url": "https://iswa.ccmc.gsfc.nasa.gov/IswaSystemWebApp/flarescoreboard/hapi/data?id=BoM_flare1_FULLDISK&time.min=2026-11-27T21%3A00%3A00.0&time.max=2026-12-02T21%3A00%3A00.0&format=json&options=fields.all",
+      "url": "https://iswa.ccmc.gsfc.nasa.gov/IswaSystemWebApp/flarescoreboard/hapi/data?id=BoM_flare1_FULLDISK&time.min=2026-11-28T21%3A00%3A00.0&time.max=2026-12-03T21%3A00%3A00.0&format=json&options=fields.all",
       "schema_source": "data",
       "parameter_names": [
         "start_window",
@@ -864,7 +817,7 @@ window.FLARE_GUIDANCE_PAYLOAD = {
       "ok": false,
       "parser": "3.0.0",
       "info_url": "https://iswa.ccmc.gsfc.nasa.gov/IswaSystemWebApp/flarescoreboard/hapi/info?id=MAG4_LOS_FEr_FULLDISK",
-      "url": "https://iswa.ccmc.gsfc.nasa.gov/IswaSystemWebApp/flarescoreboard/hapi/data?id=MAG4_LOS_FEr_FULLDISK&time.min=2026-11-27T21%3A00%3A00.0&time.max=2026-12-02T21%3A00%3A00.0&format=json&options=fields.all",
+      "url": "https://iswa.ccmc.gsfc.nasa.gov/IswaSystemWebApp/flarescoreboard/hapi/data?id=MAG4_LOS_FEr_FULLDISK&time.min=2026-11-28T21%3A00%3A00.0&time.max=2026-12-03T21%3A00%3A00.0&format=json&options=fields.all",
       "schema_source": "data",
       "parameter_names": [
         "start_window",
@@ -907,7 +860,7 @@ window.FLARE_GUIDANCE_PAYLOAD = {
       "ok": false,
       "parser": "3.0.0",
       "info_url": "https://iswa.ccmc.gsfc.nasa.gov/IswaSystemWebApp/flarescoreboard/hapi/info?id=MAG4_LOS_r_FULLDISK",
-      "url": "https://iswa.ccmc.gsfc.nasa.gov/IswaSystemWebApp/flarescoreboard/hapi/data?id=MAG4_LOS_r_FULLDISK&time.min=2026-11-27T21%3A00%3A00.0&time.max=2026-12-02T21%3A00%3A00.0&format=json&options=fields.all",
+      "url": "https://iswa.ccmc.gsfc.nasa.gov/IswaSystemWebApp/flarescoreboard/hapi/data?id=MAG4_LOS_r_FULLDISK&time.min=2026-11-28T21%3A00%3A00.0&time.max=2026-12-03T21%3A00%3A00.0&format=json&options=fields.all",
       "schema_source": "data",
       "parameter_names": [
         "start_window",
@@ -950,7 +903,7 @@ window.FLARE_GUIDANCE_PAYLOAD = {
       "ok": true,
       "parser": "3.0.0",
       "info_url": "https://iswa.ccmc.gsfc.nasa.gov/IswaSystemWebApp/flarescoreboard/hapi/info?id=MagPy-HMI-LOS_FULLDISK",
-      "url": "https://iswa.ccmc.gsfc.nasa.gov/IswaSystemWebApp/flarescoreboard/hapi/data?id=MagPy-HMI-LOS_FULLDISK&time.min=2026-11-27T21%3A00%3A00.0&time.max=2026-12-02T21%3A00%3A00.0&format=json&options=fields.all",
+      "url": "https://iswa.ccmc.gsfc.nasa.gov/IswaSystemWebApp/flarescoreboard/hapi/data?id=MagPy-HMI-LOS_FULLDISK&time.min=2026-11-28T21%3A00%3A00.0&time.max=2026-12-03T21%3A00%3A00.0&format=json&options=fields.all",
       "schema_source": "data",
       "parameter_names": [
         "start_window",
@@ -984,20 +937,20 @@ window.FLARE_GUIDANCE_PAYLOAD = {
       ],
       "m_parameter": "MPlus",
       "x_parameter": "X",
-      "records": 102,
-      "issued": "2026-12-02T03:13:41Z",
-      "valid_start": "2026-12-02T00:00:00Z",
-      "valid_end": "2026-12-03T00:00:00Z",
-      "m1": 4.0,
+      "records": 85,
+      "issued": "2026-12-02T21:17:21Z",
+      "valid_start": "2026-12-02T18:00:00Z",
+      "valid_end": "2026-12-03T18:00:00Z",
+      "m1": 3.0,
       "x1": 1.0,
       "selected_record": {
-        "start_window": "2026-12-02T00:00:00.0Z",
-        "end_window": "2026-12-03T00:00:00.0Z",
-        "issue_time": "2026-12-02T03:13:41.0Z",
+        "start_window": "2026-12-02T18:00:00.0Z",
+        "end_window": "2026-12-03T18:00:00.0Z",
+        "issue_time": "2026-12-02T21:17:21.0Z",
         "C": "-1",
         "M": "-1",
         "CPlus": "-1",
-        "MPlus": 0.04,
+        "MPlus": 0.03,
         "X": 0.01,
         "C_uncertainty": "-1",
         "M_uncertainty": "-1",
@@ -1027,7 +980,7 @@ window.FLARE_GUIDANCE_PAYLOAD = {
       "ok": true,
       "parser": "3.0.0",
       "info_url": "https://iswa.ccmc.gsfc.nasa.gov/IswaSystemWebApp/flarescoreboard/hapi/info?id=MagPy_SHARP_HMI_CEA_FULLDISK",
-      "url": "https://iswa.ccmc.gsfc.nasa.gov/IswaSystemWebApp/flarescoreboard/hapi/data?id=MagPy_SHARP_HMI_CEA_FULLDISK&time.min=2026-11-27T21%3A00%3A00.0&time.max=2026-12-02T21%3A00%3A00.0&format=json&options=fields.all",
+      "url": "https://iswa.ccmc.gsfc.nasa.gov/IswaSystemWebApp/flarescoreboard/hapi/data?id=MagPy_SHARP_HMI_CEA_FULLDISK&time.min=2026-11-28T21%3A00%3A00.0&time.max=2026-12-03T21%3A00%3A00.0&format=json&options=fields.all",
       "schema_source": "data",
       "parameter_names": [
         "start_window",
@@ -1061,16 +1014,16 @@ window.FLARE_GUIDANCE_PAYLOAD = {
       ],
       "m_parameter": "MPlus",
       "x_parameter": "X",
-      "records": 108,
-      "issued": "2026-12-02T03:04:13Z",
-      "valid_start": "2026-12-02T00:00:00Z",
-      "valid_end": "2026-12-03T00:00:00Z",
+      "records": 92,
+      "issued": "2026-12-02T21:07:34Z",
+      "valid_start": "2026-12-02T18:00:00Z",
+      "valid_end": "2026-12-03T18:00:00Z",
       "m1": 2.0,
       "x1": 3.0,
       "selected_record": {
-        "start_window": "2026-12-02T00:00:00.0Z",
-        "end_window": "2026-12-03T00:00:00.0Z",
-        "issue_time": "2026-12-02T03:04:13.0Z",
+        "start_window": "2026-12-02T18:00:00.0Z",
+        "end_window": "2026-12-03T18:00:00.0Z",
+        "issue_time": "2026-12-02T21:07:34.0Z",
         "C": "-1",
         "M": "-1",
         "CPlus": "-1",
@@ -1080,7 +1033,7 @@ window.FLARE_GUIDANCE_PAYLOAD = {
         "M_uncertainty": "-1",
         "CPlus_uncertainty": "-1",
         "MPlus_uncertainty": 0.01,
-        "X_uncertainty": 0.016,
+        "X_uncertainty": 0.018,
         "C_value_lower": "-1",
         "M_value_lower": "-1",
         "CPlus_value_lower": "-1",
@@ -1104,7 +1057,7 @@ window.FLARE_GUIDANCE_PAYLOAD = {
       "ok": true,
       "parser": "3.0.0",
       "info_url": "https://iswa.ccmc.gsfc.nasa.gov/IswaSystemWebApp/flarescoreboard/hapi/info?id=SPS_FULLDISK",
-      "url": "https://iswa.ccmc.gsfc.nasa.gov/IswaSystemWebApp/flarescoreboard/hapi/data?id=SPS_FULLDISK&time.min=2026-11-27T21%3A00%3A00.0&time.max=2026-12-02T21%3A00%3A00.0&format=json&options=fields.all",
+      "url": "https://iswa.ccmc.gsfc.nasa.gov/IswaSystemWebApp/flarescoreboard/hapi/data?id=SPS_FULLDISK&time.min=2026-11-28T21%3A00%3A00.0&time.max=2026-12-03T21%3A00%3A00.0&format=json&options=fields.all",
       "schema_source": "data",
       "parameter_names": [
         "start_window",
@@ -1138,21 +1091,21 @@ window.FLARE_GUIDANCE_PAYLOAD = {
       ],
       "m_parameter": "MPlus",
       "x_parameter": "X",
-      "records": 4,
-      "issued": "2026-12-01T17:00:00Z",
-      "valid_start": "2026-12-01T17:00:00Z",
-      "valid_end": "2026-12-02T17:00:00Z",
+      "records": 3,
+      "issued": "2026-12-02T17:00:00Z",
+      "valid_start": "2026-12-02T17:00:00Z",
+      "valid_end": "2026-12-03T17:00:00Z",
       "m1": null,
-      "x1": 1.0,
+      "x1": 10.0,
       "selected_record": {
-        "start_window": "2026-12-01T17:00:00.0Z",
-        "end_window": "2026-12-02T17:00:00.0Z",
-        "issue_time": "2026-12-01T17:00:00.0Z",
-        "C": 0.45,
-        "M": 0.1,
+        "start_window": "2026-12-02T17:00:00.0Z",
+        "end_window": "2026-12-03T17:00:00.0Z",
+        "issue_time": "2026-12-02T17:00:00.0Z",
+        "C": 0.99,
+        "M": 0.55,
         "CPlus": "-1",
         "MPlus": "-1",
-        "X": 0.01,
+        "X": 0.1,
         "C_uncertainty": "-1",
         "M_uncertainty": "-1",
         "CPlus_uncertainty": "-1",
@@ -1190,7 +1143,7 @@ window.FLARE_GUIDANCE_PAYLOAD = {
     "flarecast": {
       "ok": false,
       "url": "https://api.flarecast.eu/api/prediction/flarecast_latest.xml",
-      "detail": "ConnectTimeout: HTTPSConnectionPool(host='api.flarecast.eu', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='api.flarecast.eu', port=443) at 0x79e3bd07b390>, 'Connection to api.flarecast.eu timed out. (connect timeout=30)'))"
+      "detail": "ConnectTimeout: HTTPSConnectionPool(host='api.flarecast.eu', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='api.flarecast.eu', port=443) at 0x732c78f27390>, 'Connection to api.flarecast.eu timed out. (connect timeout=30)'))"
     },
     "swpc": {
       "ok": true,

@@ -116,7 +116,7 @@ window.FLARE_GUIDANCE_PAYLOAD = {
           "source": "WXF sharp-mag-20260903-xstruct-history-v3 regional combination",
           "quality": "stale-fallback",
           "method": "regional_union_with_explicit_fallbacks",
-          "issued": "2026-11-30T21:00:00Z",
+          "issued": "2026-12-01T21:00:00Z",
           "note": "Previous published WXF magnetic probability retained because the current JSOC/SHARP query timed out after three attempts.",
           "valid_start": "2026-12-01T00:00:00+00:00",
           "valid_end": "2026-12-02T00:00:00+00:00"
@@ -226,7 +226,7 @@ window.FLARE_GUIDANCE_PAYLOAD = {
           "quality": "stale-fallback",
           "method": "sharp_magnetic",
           "component_id": "HARP14223",
-          "issued": "2026-11-30T21:00:00Z",
+          "issued": "2026-12-01T21:00:00Z",
           "note": "Previous published WXF magnetic probability retained because the current JSOC/SHARP query timed out after three attempts.",
           "valid_start": "2026-12-01T00:00:00+00:00",
           "valid_end": "2026-12-02T00:00:00+00:00"
@@ -256,7 +256,7 @@ window.FLARE_GUIDANCE_PAYLOAD = {
           "quality": "stale-fallback",
           "method": "sharp_magnetic",
           "component_id": "HARP14227",
-          "issued": "2026-11-30T21:00:00Z",
+          "issued": "2026-12-01T21:00:00Z",
           "note": "Previous published WXF magnetic probability retained because the current JSOC/SHARP query timed out after three attempts.",
           "valid_start": "2026-12-01T00:00:00+00:00",
           "valid_end": "2026-12-02T00:00:00+00:00"
@@ -286,7 +286,7 @@ window.FLARE_GUIDANCE_PAYLOAD = {
           "quality": "stale-fallback",
           "method": "sharp_magnetic",
           "component_id": "HARP14229",
-          "issued": "2026-11-30T21:00:00Z",
+          "issued": "2026-12-01T21:00:00Z",
           "note": "Previous published WXF magnetic probability retained because the current JSOC/SHARP query timed out after three attempts.",
           "valid_start": "2026-12-01T00:00:00+00:00",
           "valid_end": "2026-12-02T00:00:00+00:00"
@@ -316,7 +316,7 @@ window.FLARE_GUIDANCE_PAYLOAD = {
           "quality": "stale-fallback",
           "method": "sharp_magnetic",
           "component_id": "HARP14233",
-          "issued": "2026-11-30T21:00:00Z",
+          "issued": "2026-12-01T21:00:00Z",
           "note": "Previous published WXF magnetic probability retained because the current JSOC/SHARP query timed out after three attempts.",
           "valid_start": "2026-12-01T00:00:00+00:00",
           "valid_end": "2026-12-02T00:00:00+00:00"
@@ -333,14 +333,14 @@ window.FLARE_GUIDANCE_PAYLOAD = {
   "generation_status": {
     "ok": false,
     "used_previous_forecast": true,
-    "previous_issued": "2026-11-30T21:00:00Z",
+    "previous_issued": "2026-12-01T21:00:00Z",
     "attempts": 3,
     "exit_code": 2,
-    "checked_at": "2026-12-02T16:53:24Z",
+    "checked_at": "2026-12-02T17:31:55Z",
     "detail": "JSOC/SHARP retrieval failed after three attempts. The prior WXF magnetic probability was retained transparently while all independent forecast sources were refreshed."
   },
   "external_sources": {
-    "generated_at": "2026-12-02T16:53:25Z",
+    "generated_at": "2026-12-02T17:31:56Z",
     "script_version": "1.0.0",
     "sidc_direct": {
       "ok": true,
@@ -634,7 +634,7 @@ window.FLARE_GUIDANCE_PAYLOAD = {
       ],
       "m_parameter": "MPlus",
       "x_parameter": "X",
-      "records": 115,
+      "records": 116,
       "issued": "2026-12-02T00:00:00Z",
       "valid_start": "2026-12-02T00:00:00Z",
       "valid_end": "2026-12-03T00:00:00Z",
@@ -711,7 +711,7 @@ window.FLARE_GUIDANCE_PAYLOAD = {
       ],
       "m_parameter": "MPlus",
       "x_parameter": "X",
-      "records": 115,
+      "records": 116,
       "issued": "2026-12-02T00:00:00Z",
       "valid_start": "2026-12-02T00:00:00Z",
       "valid_end": "2026-12-02T12:00:00Z",
@@ -917,7 +917,7 @@ window.FLARE_GUIDANCE_PAYLOAD = {
       ],
       "m_parameter": "MPlus",
       "x_parameter": "X",
-      "records": 101,
+      "records": 102,
       "issued": "2026-12-02T03:13:41Z",
       "valid_start": "2026-12-02T00:00:00Z",
       "valid_end": "2026-12-03T00:00:00Z",
@@ -994,7 +994,7 @@ window.FLARE_GUIDANCE_PAYLOAD = {
       ],
       "m_parameter": "MPlus",
       "x_parameter": "X",
-      "records": 107,
+      "records": 108,
       "issued": "2026-12-02T03:04:13Z",
       "valid_start": "2026-12-02T00:00:00Z",
       "valid_end": "2026-12-03T00:00:00Z",
@@ -1123,7 +1123,7 @@ window.FLARE_GUIDANCE_PAYLOAD = {
     "flarecast": {
       "ok": false,
       "url": "https://api.flarecast.eu/api/prediction/flarecast_latest.xml",
-      "detail": "ConnectTimeout: HTTPSConnectionPool(host='api.flarecast.eu', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='api.flarecast.eu', port=443) at 0x74f2dc323390>, 'Connection to api.flarecast.eu timed out. (connect timeout=30)'))"
+      "detail": "ConnectTimeout: HTTPSConnectionPool(host='api.flarecast.eu', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='api.flarecast.eu', port=443) at 0x78fe5ffef390>, 'Connection to api.flarecast.eu timed out. (connect timeout=30)'))"
     },
     "swpc": {
       "ok": true,

@@ -1,0 +1,18 @@
+{
+  "id": "194511490",
+  "date": "2026-12-04 16:02:57",
+  "name": "AIA 171",
+  "scale": 0.5912947593080133,
+  "scaleCorrection": 1.0147223707887658,
+  "width": 4096,
+  "height": 4096,
+  "refPixelX": 2048.5,
+  "refPixelY": 2048.5,
+  "offsetX": 0,
+  "offsetY": 0,
+  "rotation": 0,
+  "rsun": 1622.9552,
+  "dsun": 147427390000,
+  "sunCenterOffsetParams": [],
+  "layeringOrder": 1
+}

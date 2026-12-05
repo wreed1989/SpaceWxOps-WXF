@@ -1,0 +1,18 @@
+{
+  "id": "194499967",
+  "date": "2026-12-04 13:31:53",
+  "name": "HMI Int",
+  "scale": 0.5913983971502115,
+  "scaleCorrection": 1.0145445488037124,
+  "width": 4096,
+  "height": 4096,
+  "refPixelX": 2048.5,
+  "refPixelY": 2048.5,
+  "offsetX": 0,
+  "offsetY": 0,
+  "rotation": 0,
+  "rsun": 1622.6692608980077,
+  "dsun": 147453230000,
+  "sunCenterOffsetParams": [],
+  "layeringOrder": 1
+}

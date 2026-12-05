@@ -62,24 +62,19 @@ window.FLARE_GUIDANCE_PAYLOAD = {
   "wxf_full_disk": {
     "method": "union_of_unique_region_components",
     "formula": "1 - product(1 - regional probability)",
-    "components": 7,
-    "numbered_regions": 7,
+    "components": 6,
+    "numbered_regions": 6,
     "sharp_regions": 1,
     "shared_harp_region_values": 0,
-    "fallback_regions": 6,
+    "fallback_regions": 5,
     "unnumbered_or_farside_residual": false,
     "note": "Coverage aggregate, not a separately trained full-disk classifier. Shared HARP probabilities are included once. The product formula assumes independent components and is not a validated full-disk calibration."
   },
   "wxf_region_components": [
     {
-      "component_id": "AR14582-fallback",
+      "component_id": "AR14583-fallback",
       "m1": 3.698416818063846,
       "x1": 0.24656112120425644
-    },
-    {
-      "component_id": "AR14583-fallback",
-      "m1": 18.0,
-      "x1": 2.0
     },
     {
       "component_id": "AR14586-fallback",
@@ -88,18 +83,18 @@ window.FLARE_GUIDANCE_PAYLOAD = {
     },
     {
       "component_id": "AR14587-fallback",
-      "m1": 3.0,
-      "x1": 0.0
+      "m1": 3.698416818063846,
+      "x1": 0.24656112120425644
     },
     {
       "component_id": "AR14588-fallback",
-      "m1": 3.0,
-      "x1": 0.0
+      "m1": 3.698416818063846,
+      "x1": 0.24656112120425644
     },
     {
       "component_id": "AR14589-fallback",
-      "m1": 13.0,
-      "x1": 2.0
+      "m1": 3.698416818063846,
+      "x1": 0.24656112120425644
     },
     {
       "component_id": "HARP14229",
@@ -116,16 +111,16 @@ window.FLARE_GUIDANCE_PAYLOAD = {
         "message": "Visible-disk WXF coverage aggregate. Accepted SHARP components and explicit morphology/climatology fallbacks are combined once per HARP/region."
       },
       "drivers": [
-        "7 numbered active regions represented",
-        "1 SHARP region values; 6 fallbacks",
+        "6 numbered active regions represented",
+        "1 SHARP region values; 5 fallbacks",
         "Regional probabilities combined as 1 - product(1 - p_i)",
         "Shared HARPs counted once in the full-disk aggregate",
         "No unnumbered or farside residual term"
       ],
       "members": {
         "sharpmag": {
-          "m1": 42.8,
-          "x1": 5.0,
+          "m1": 23.9,
+          "x1": 1.8,
           "source": "WXF sharp-mag-20260903-xstruct-history-v3 regional combination",
           "quality": "research",
           "method": "regional_union_with_explicit_fallbacks"
@@ -219,9 +214,9 @@ window.FLARE_GUIDANCE_PAYLOAD = {
       }
     },
     {
-      "id": "AR14582",
-      "label": "AR 14582",
-      "location": "N18W90",
+      "id": "AR14583",
+      "label": "AR 14583",
+      "location": "N05W76",
       "mcintosh": "",
       "quality": {
         "level": "fallback",
@@ -234,7 +229,7 @@ window.FLARE_GUIDANCE_PAYLOAD = {
           "source": "WXF training-climatology coverage fallback",
           "quality": "research-coverage-fallback",
           "method": "morphology_fallback",
-          "component_id": "AR14582-fallback"
+          "component_id": "AR14583-fallback"
         },
         "swpc": {
           "m1": 0.0,
@@ -250,41 +245,10 @@ window.FLARE_GUIDANCE_PAYLOAD = {
       ]
     },
     {
-      "id": "AR14583",
-      "label": "AR 14583",
-      "location": "N06W64",
-      "mcintosh": "DAI",
-      "quality": {
-        "level": "fallback",
-        "message": "Numbered region is represented, but no accepted live SHARP vector was available; this is not a SHARP magnetic inference."
-      },
-      "members": {
-        "sharpmag": {
-          "m1": 18.0,
-          "x1": 2.0,
-          "source": "Bloomfield et al. (2012) McIntosh-Poisson coverage fallback",
-          "quality": "research-coverage-fallback",
-          "method": "morphology_fallback",
-          "component_id": "AR14583-fallback"
-        },
-        "swpc": {
-          "m1": 10.0,
-          "x1": 1.0,
-          "source": "NOAA/SWPC numbered-region flare forecast",
-          "quality": "official-operational",
-          "method": "official_swpc"
-        }
-      },
-      "drivers": [
-        "McIntosh DAI",
-        "No accepted live single-region SHARP vector"
-      ]
-    },
-    {
       "id": "AR14584",
       "label": "AR 14584",
-      "location": "S10W28",
-      "mcintosh": "CSO",
+      "location": "S10W44",
+      "mcintosh": "",
       "quality": {
         "level": "research",
         "message": "SHARP NRT record age 3.0 h; single-region HARP; |LON_FWT|=20.7°"
@@ -299,8 +263,8 @@ window.FLARE_GUIDANCE_PAYLOAD = {
           "component_id": "HARP14229"
         },
         "swpc": {
-          "m1": 1.0,
-          "x1": 1.0,
+          "m1": 0.0,
+          "x1": 0.0,
           "source": "NOAA/SWPC numbered-region flare forecast",
           "quality": "official-operational",
           "method": "official_swpc"
@@ -316,7 +280,7 @@ window.FLARE_GUIDANCE_PAYLOAD = {
     {
       "id": "AR14586",
       "label": "AR 14586",
-      "location": "S03W63",
+      "location": "S03W78",
       "mcintosh": "",
       "quality": {
         "level": "fallback",
@@ -347,99 +311,99 @@ window.FLARE_GUIDANCE_PAYLOAD = {
     {
       "id": "AR14587",
       "label": "AR 14587",
-      "location": "S04E46",
-      "mcintosh": "HSX",
+      "location": "S05E34",
+      "mcintosh": "",
       "quality": {
         "level": "fallback",
         "message": "Numbered region is represented, but no accepted live SHARP vector was available; this is not a SHARP magnetic inference."
       },
       "members": {
         "sharpmag": {
-          "m1": 3.0,
-          "x1": 0.0,
-          "source": "Bloomfield et al. (2012) McIntosh-Poisson coverage fallback",
+          "m1": 3.7,
+          "x1": 0.2,
+          "source": "WXF training-climatology coverage fallback",
           "quality": "research-coverage-fallback",
           "method": "morphology_fallback",
           "component_id": "AR14587-fallback"
         },
         "swpc": {
-          "m1": 1.0,
-          "x1": 1.0,
+          "m1": 0.0,
+          "x1": 0.0,
           "source": "NOAA/SWPC numbered-region flare forecast",
           "quality": "official-operational",
           "method": "official_swpc"
         }
       },
       "drivers": [
-        "McIntosh HSX",
+        "McIntosh class unavailable or absent from published table",
         "No accepted live single-region SHARP vector"
       ]
     },
     {
       "id": "AR14588",
       "label": "AR 14588",
-      "location": "S12E57",
-      "mcintosh": "CAO",
+      "location": "S14E44",
+      "mcintosh": "",
       "quality": {
         "level": "fallback",
         "message": "Numbered region is represented, but no accepted live SHARP vector was available; this is not a SHARP magnetic inference."
       },
       "members": {
         "sharpmag": {
-          "m1": 3.0,
-          "x1": 0.0,
-          "source": "Bloomfield et al. (2012) McIntosh-Poisson coverage fallback",
+          "m1": 3.7,
+          "x1": 0.2,
+          "source": "WXF training-climatology coverage fallback",
           "quality": "research-coverage-fallback",
           "method": "morphology_fallback",
           "component_id": "AR14588-fallback"
         },
         "swpc": {
-          "m1": 5.0,
-          "x1": 1.0,
+          "m1": 0.0,
+          "x1": 0.0,
           "source": "NOAA/SWPC numbered-region flare forecast",
           "quality": "official-operational",
           "method": "official_swpc"
         }
       },
       "drivers": [
-        "McIntosh CAO",
+        "McIntosh class unavailable or absent from published table",
         "No accepted live single-region SHARP vector"
       ]
     },
     {
       "id": "AR14589",
       "label": "AR 14589",
-      "location": "S16W24",
-      "mcintosh": "DRI",
+      "location": "S16W38",
+      "mcintosh": "",
       "quality": {
         "level": "fallback",
         "message": "Numbered region is represented, but no accepted live SHARP vector was available; this is not a SHARP magnetic inference."
       },
       "members": {
         "sharpmag": {
-          "m1": 13.0,
-          "x1": 2.0,
-          "source": "Bloomfield et al. (2012) McIntosh-Poisson coverage fallback",
+          "m1": 3.7,
+          "x1": 0.2,
+          "source": "WXF training-climatology coverage fallback",
           "quality": "research-coverage-fallback",
           "method": "morphology_fallback",
           "component_id": "AR14589-fallback"
         },
         "swpc": {
-          "m1": 5.0,
-          "x1": 1.0,
+          "m1": 0.0,
+          "x1": 0.0,
           "source": "NOAA/SWPC numbered-region flare forecast",
           "quality": "official-operational",
           "method": "official_swpc"
         }
       },
       "drivers": [
-        "McIntosh DRI",
+        "McIntosh class unavailable or absent from published table",
         "No accepted live single-region SHARP vector"
       ]
     }
   ],
   "external_sources": {
-    "generated_at": "2026-12-05T03:40:01Z",
+    "generated_at": "2026-12-05T07:50:05Z",
     "script_version": "1.0.0",
     "sidc_direct": {
       "ok": true,
@@ -733,7 +697,7 @@ window.FLARE_GUIDANCE_PAYLOAD = {
       ],
       "m_parameter": "MPlus",
       "x_parameter": "X",
-      "records": 101,
+      "records": 105,
       "issued": "2026-12-05T00:00:00Z",
       "valid_start": "2026-12-05T00:00:00Z",
       "valid_end": "2026-12-06T00:00:00Z",
@@ -810,7 +774,7 @@ window.FLARE_GUIDANCE_PAYLOAD = {
       ],
       "m_parameter": "MPlus",
       "x_parameter": "X",
-      "records": 101,
+      "records": 105,
       "issued": "2026-12-05T00:00:00Z",
       "valid_start": "2026-12-05T00:00:00Z",
       "valid_end": "2026-12-05T12:00:00Z",
@@ -1016,7 +980,7 @@ window.FLARE_GUIDANCE_PAYLOAD = {
       ],
       "m_parameter": "MPlus",
       "x_parameter": "X",
-      "records": 88,
+      "records": 92,
       "issued": "2026-12-05T03:16:56Z",
       "valid_start": "2026-12-05T00:00:00Z",
       "valid_end": "2026-12-06T00:00:00Z",
@@ -1093,7 +1057,7 @@ window.FLARE_GUIDANCE_PAYLOAD = {
       ],
       "m_parameter": "MPlus",
       "x_parameter": "X",
-      "records": 92,
+      "records": 96,
       "issued": "2026-12-05T03:04:27Z",
       "valid_start": "2026-12-05T00:00:00Z",
       "valid_end": "2026-12-06T00:00:00Z",
@@ -1222,7 +1186,7 @@ window.FLARE_GUIDANCE_PAYLOAD = {
     "flarecast": {
       "ok": false,
       "url": "https://api.flarecast.eu/api/prediction/flarecast_latest.xml",
-      "detail": "ConnectTimeout: HTTPSConnectionPool(host='api.flarecast.eu', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='api.flarecast.eu', port=443) at 0x7bff98927390>, 'Connection to api.flarecast.eu timed out. (connect timeout=30)'))"
+      "detail": "ConnectTimeout: HTTPSConnectionPool(host='api.flarecast.eu', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='api.flarecast.eu', port=443) at 0x76daa3523390>, 'Connection to api.flarecast.eu timed out. (connect timeout=30)'))"
     },
     "swpc": {
       "ok": true,

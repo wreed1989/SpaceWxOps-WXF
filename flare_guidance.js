@@ -88,13 +88,13 @@ window.FLARE_GUIDANCE_PAYLOAD = {
     },
     {
       "component_id": "HARP14229",
-      "m1": 5.348904701069195,
+      "m1": 5.3489047010691975,
       "x1": 0.3969003039529448
     },
     {
       "component_id": "HARP14249",
       "m1": 2.3424918242270962,
-      "x1": 0.20708650375661036
+      "x1": 0.2070865037566102
     }
   ],
   "regions": [
@@ -402,7 +402,7 @@ window.FLARE_GUIDANCE_PAYLOAD = {
     }
   ],
   "external_sources": {
-    "generated_at": "2026-12-06T02:22:43Z",
+    "generated_at": "2026-12-06T03:17:34Z",
     "script_version": "1.0.0",
     "sidc_direct": {
       "ok": true,
@@ -696,7 +696,7 @@ window.FLARE_GUIDANCE_PAYLOAD = {
       ],
       "m_parameter": "MPlus",
       "x_parameter": "X",
-      "records": 101,
+      "records": 102,
       "issued": "2026-12-06T00:00:00Z",
       "valid_start": "2026-12-06T00:00:00Z",
       "valid_end": "2026-12-07T00:00:00Z",
@@ -773,7 +773,7 @@ window.FLARE_GUIDANCE_PAYLOAD = {
       ],
       "m_parameter": "MPlus",
       "x_parameter": "X",
-      "records": 101,
+      "records": 102,
       "issued": "2026-12-06T00:00:00Z",
       "valid_start": "2026-12-06T00:00:00Z",
       "valid_end": "2026-12-06T12:00:00Z",
@@ -1185,7 +1185,7 @@ window.FLARE_GUIDANCE_PAYLOAD = {
     "flarecast": {
       "ok": false,
       "url": "https://api.flarecast.eu/api/prediction/flarecast_latest.xml",
-      "detail": "ConnectTimeout: HTTPSConnectionPool(host='api.flarecast.eu', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='api.flarecast.eu', port=443) at 0x79f699d27390>, 'Connection to api.flarecast.eu timed out. (connect timeout=30)'))"
+      "detail": "ConnectTimeout: HTTPSConnectionPool(host='api.flarecast.eu', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='api.flarecast.eu', port=443) at 0x757aa982f390>, 'Connection to api.flarecast.eu timed out. (connect timeout=30)'))"
     },
     "swpc": {
       "ok": true,

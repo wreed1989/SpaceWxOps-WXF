@@ -73,18 +73,18 @@ window.FLARE_GUIDANCE_PAYLOAD = {
   "wxf_region_components": [
     {
       "component_id": "HARP14229",
-      "m1": 2.515277220375929,
+      "m1": 2.515277220375928,
       "x1": 0.3220219276704072
     },
     {
       "component_id": "HARP14249",
-      "m1": 3.2152235083394145,
+      "m1": 3.215223508339413,
       "x1": 0.1796894311194412
     },
     {
       "component_id": "HARP14252",
-      "m1": 12.628819270028274,
-      "x1": 0.4668812935713882
+      "m1": 12.628819270028293,
+      "x1": 0.46688129357138775
     }
   ],
   "regions": [
@@ -332,7 +332,7 @@ window.FLARE_GUIDANCE_PAYLOAD = {
     }
   ],
   "external_sources": {
-    "generated_at": "2026-12-07T03:33:01Z",
+    "generated_at": "2026-12-07T04:21:37Z",
     "script_version": "1.0.0",
     "sidc_direct": {
       "ok": true,
@@ -626,7 +626,7 @@ window.FLARE_GUIDANCE_PAYLOAD = {
       ],
       "m_parameter": "MPlus",
       "x_parameter": "X",
-      "records": 102,
+      "records": 103,
       "issued": "2026-12-07T00:00:00Z",
       "valid_start": "2026-12-07T00:00:00Z",
       "valid_end": "2026-12-08T00:00:00Z",
@@ -703,7 +703,7 @@ window.FLARE_GUIDANCE_PAYLOAD = {
       ],
       "m_parameter": "MPlus",
       "x_parameter": "X",
-      "records": 102,
+      "records": 103,
       "issued": "2026-12-07T00:00:00Z",
       "valid_start": "2026-12-07T00:00:00Z",
       "valid_end": "2026-12-07T12:00:00Z",
@@ -1115,7 +1115,7 @@ window.FLARE_GUIDANCE_PAYLOAD = {
     "flarecast": {
       "ok": false,
       "url": "https://api.flarecast.eu/api/prediction/flarecast_latest.xml",
-      "detail": "ConnectTimeout: HTTPSConnectionPool(host='api.flarecast.eu', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='api.flarecast.eu', port=443) at 0x740a241ef390>, 'Connection to api.flarecast.eu timed out. (connect timeout=30)'))"
+      "detail": "ConnectTimeout: HTTPSConnectionPool(host='api.flarecast.eu', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='api.flarecast.eu', port=443) at 0x734161127390>, 'Connection to api.flarecast.eu timed out. (connect timeout=30)'))"
     },
     "swpc": {
       "ok": true,

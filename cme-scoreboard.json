@@ -719,7 +719,7 @@
     }
   ],
   "source": "https://ccmc.gsfc.nasa.gov/CMESB-Earth/WS/get/predictions?CMEtimeStart=2026-11-07&CMEtimeEnd=2026-12-08&closeOutCMEsOnly=false&skipNoArrivalObservedCMEs=false",
-  "retrievedAt": "2026-12-07T03:25:35.428722+00:00",
+  "retrievedAt": "2026-12-07T15:08:08.042306+00:00",
   "windowStart": "2026-11-07",
   "windowEnd": "2026-12-08"
 }

@@ -83,9 +83,24 @@
           "predictionNote": "## Community Coordinated Modeling Center Database Of Notifications, Knowledge, Information ( CCMC DONKI )\n## Message Type: Space Weather Notification - CME (Juno, Juice, Solar Orbiter, Mars, Psyche, Europa Clipper, STEREO A, Missions Near Earth)\n##\n## Message Issue Date: 2026-12-06T14:35:47Z\n## Message ID: 20261206-AL-001\n##\n## Disclaimer: NOAA's Space Weather Prediction Center is the United States Government official source for space weather forecasts. This \"Experimental Research Information\" consists of preliminary NASA research products and should be interpreted and used accordingly.\n\n\n## Summary:\n\nC-type CME detected by STEREO A / GOES / SOHO. \n\nStart time of the event: 2026-12-06T00:00Z.\n\nEstimated speed: ~789 km/s.\n\nEstimated opening half-angle: 23 deg.\n\nDirection (lon./lat.): 34/-22 in Heliocentric Earth Equatorial coordinates.\n\nActivity ID: 2026-12-06T00:00:00-CME-001\n\nBased on preliminary analysis by the Moon to Mars Space Weather Analysis Office and heliospheric modeling carried out at NASA Community Coordinated Modeling Center, it is estimated that this CME may affect Juno (glancing blow), Juice, Solar Orbiter, Mars (minor impact), Psyche (minor impact), Europa Clipper (glancing blow), and STEREO A (glancing blow).  The leading edge of the CME may reach Juice at 2026-12-08T11:02Z, Solar Orbiter at 2026-12-08T05:11Z, Mars at 2026-12-10T10:00Z, and Psyche at 2026-12-11T10:00Z (plus minus 7 hours).  The flank of the CME may reach Juno at 2026-12-23T06:00Z, Europa Clipper at 2026-12-09T09:00Z, and STEREO A at 2026-12-08T13:00Z (plus minus 7 hours). \n\nThe simulation also indicates that the CME may have a glancing blow at NASA missions near Earth. Simulations indicate that the flank of the CME will reach NASA missions near Earth at about 2026-12-09T06:00Z (plus minus 7 hours). The roughly estimated expected range of the maximum Kp index is 2-4 (below minor).\n   \n  \nLinks to the movies of the modeled event (includes CME: 2026-12-06T00:00:00-CME-001):\n\n(a) 2 AU outer boundary\nhttps://iswa.gsfc.nasa.gov/api/redirect?filename=20261206_034000_2.0_anim.tim-den.gif\nhttps://iswa.gsfc.nasa.gov/api/redirect?filename=20261206_034000_2.0_anim.tim-vel.gif\nhttps://iswa.gsfc.nasa.gov/api/redirect?filename=20261206_034000_2.0_anim.tim-den-Stereo_A.gif\nhttps://iswa.gsfc.nasa.gov/api/redirect?filename=20261206_034000_2.0_anim.tim-vel-Stereo_A.gif\nhttps://iswa.gsfc.nasa.gov/api/redirect?filename=20261206_034000_2.0_ENLIL_CONE_timeline.gif\nhttps://iswa.gsfc.nasa.gov/api/redirect?filename=20261206_034000_2.0_ENLIL_CONE_STA_timeline.gif\nhttps://iswa.gsfc.nasa.gov/api/redirect?filename=20261206_034000_2.0_ENLIL_CONE_Mars_timeline.gif\nhttps://iswa.gsfc.nasa.gov/api/redirect?filename=20261206_034000_2.0_ENLIL_CONE_SolO_timeline.gif\nhttps://iswa.gsfc.nasa.gov/api/redirect?filename=20261206_034000_2.0_ENLIL_CONE_Juice_timeline.gif\nhttps://iswa.gsfc.nasa.gov/api/redirect?filename=20261206_034000_2.0_ENLIL_CONE_EuropaClippr_timeline.gif\n\n(b) 5.5 AU outer boundary\nhttps://iswa.gsfc.nasa.gov/api/redirect?filename=20261206_034000_5.5_anim.tim-den.gif\nhttps://iswa.gsfc.nasa.gov/api/redirect?filename=20261206_034000_5.5_anim.tim-vel.gif\nhttps://iswa.gsfc.nasa.gov/api/redirect?filename=20261206_034000_5.5_ENLIL_CONE_Juno_timeline.gif\nhttps://iswa.gsfc.nasa.gov/api/redirect?filename=20261206_034000_5.5_ENLIL_CONE_Psyche_timeline.gif\nhttps://iswa.gsfc.nasa.gov/api/redirect?filename=20261206_034000_5.5_ENLIL_CONE_EuropaClippr_timeline.gif\n\n\n## Notes: \n\n\nSCORE CME typification system:\nS-type: CMEs with speeds less than 500 km/s\nC-type: Common 500-999 km/s\nO-type: Occasional 1000-1999 km/s\nR-type: Rare 2000-2999 km/s\nER-type: Extremely Rare >3000 km/s\n\n\nCommunity Coordinated Modeling Center Database Of Notifications, Knowledge, Information (CCMC DONKI) Disclaimer\n\nData and/or information stored within the CCMC DONKI is provided \"as is\" without any warranty of any kind, either expressed, implied, or statutory, including, but not limited to, any warranty that the data and/or information will conform to specifications, any implied warranties of merchantability, fitness for a particular purpose, or freedom from infringement, any warranty that the information will be error free, or any warranty that documentation, if provided, will conform to the data and/or information. In no event shall the United States Government, or its contractors or subcontractors, be liable for any damages, including, but not limited to, direct, indirect, special or consequential damages, arising out of, resulting from, or in any way connected with this information, whether or not based upon warranty, contract, tort, or otherwise, whether or not injury was sustained by persons or property or otherwise, and whether or not loss was sustained from, or arose out of the results of, or use of, the data and/or information. The United States Government disclaims all warranties and liabilities regarding third party data and/or information, if present in the data and/or information generated and/or compiled by CCMC DONKI, and distributes it \"as is\".\n\nUse of data and/or information stored within the CCMC DONKI does not, in any manner, constitute an endorsement by NASA of any test results, resulting designs, hardware, or other matters. Use of data and/or information stored within the CCMC DONKI does not, in any manner, constitute the grant of a license to RECIPIENT under any NASA copyright, patent, patent application or other intellectual property.\n\nThe terms of this disclaimer shall be construed, and the legal relations between the parties hereto shall be determined, in accordance with United States federal law.\n\nNOAA's Space Weather Prediction Center is the United States Government official source for space weather forecasts. This \"Experimental Research Information\" consists of preliminary NASA research products and should be interpreted and used accordingly."
         },
         {
+          "predictedMethodName": "WSA-ENLIL + Cone (KSWC)",
+          "submissionTime": "2026-12-07T02:31Z",
+          "predictedArrivalTime": "2026-12-09T10:00Z",
+          "uncertaintyMinusInHrs": null,
+          "uncertaintyPlusInHrs": null,
+          "confidenceInPercentage": null,
+          "predictedMaxKpLowerRange": null,
+          "predictedMaxKpUpperRange": null,
+          "predictedDstMin": null,
+          "predictedDstMinTime": null,
+          "differenceInHrs": null,
+          "leadTimeInHrs": "55.48",
+          "predictionNote": "KSWC ENLIL settings:\nENLIL version: 2.7e\nResolution: low (256x30x90)\nAmbient settings: a5b1\nWSA version: 2.2\n\n\nCME input parameters\nTime at 21.5Rs boundary: 2026-12-06T04:37Z\nRadial velocity (km/s): 917\nLongitude (deg): 26.2\nLatitude (deg): -21.7\nHalf-angular width (deg): 17.5\n\nNotes:"
+        },
+        {
           "predictedMethodName": "Average of all Methods",
-          "submissionTime": "2026-12-06T14:36Z",
-          "predictedArrivalTime": "2026-12-09T06:00Z",
+          "submissionTime": "2026-12-07T02:33Z",
+          "predictedArrivalTime": "2026-12-09T08:00Z",
           "uncertaintyMinusInHrs": null,
           "uncertaintyPlusInHrs": null,
           "confidenceInPercentage": null,
@@ -94,13 +109,13 @@
           "predictedDstMin": null,
           "predictedDstMinTime": null,
           "differenceInHrs": null,
-          "leadTimeInHrs": "63.40",
+          "leadTimeInHrs": "53.45",
           "predictionNote": "Auto-generated average of all methods forecast."
         },
         {
           "predictedMethodName": "Median of all Methods",
-          "submissionTime": "2026-12-06T14:36Z",
-          "predictedArrivalTime": "2026-12-09T06:00Z",
+          "submissionTime": "2026-12-07T02:33Z",
+          "predictedArrivalTime": "2026-12-09T08:00Z",
           "uncertaintyMinusInHrs": null,
           "uncertaintyPlusInHrs": null,
           "confidenceInPercentage": null,
@@ -109,7 +124,7 @@
           "predictedDstMin": null,
           "predictedDstMinTime": null,
           "differenceInHrs": null,
-          "leadTimeInHrs": "63.40",
+          "leadTimeInHrs": "53.45",
           "predictionNote": "Auto-generated median of all methods forecast."
         }
       ]
@@ -155,9 +170,24 @@
           "predictionNote": "Met Office ENLIL settings.\nENLIL version: 2.7\nResolution: medium-res (512x60x180) (X1=0.1-1.7/uniform X2=30.-150./uniform X3=0.-360./uniform)\nAmbient settings: a3b2-sa1\nWSA version: 4.5\nGONG: mrzqs\nNote that this arrival time forecast is based on the simulation but is then adjusted by a human-in-the-loop.\n\nPlease specify following CME input parameters.\nTime at 21.5Rs boundary: \nRadial velocity (km/s): \nLongitude (deg): 21 W\nLatitude (deg): 20 S\nHalf-angular width (deg):  13\n\nNotes: Small filament eruption in SW visible on AIA/211 imagery. Small CME seen on LASCO and Stereo, with a good fit to imagery. SW\nSpace weather advisor:"
         },
         {
+          "predictedMethodName": "WSA-ENLIL + Cone (KSWC)",
+          "submissionTime": "2026-12-07T02:29Z",
+          "predictedArrivalTime": "2026-12-09T16:00Z",
+          "uncertaintyMinusInHrs": null,
+          "uncertaintyPlusInHrs": null,
+          "confidenceInPercentage": null,
+          "predictedMaxKpLowerRange": null,
+          "predictedMaxKpUpperRange": null,
+          "predictedDstMin": null,
+          "predictedDstMinTime": null,
+          "differenceInHrs": null,
+          "leadTimeInHrs": "61.52",
+          "predictionNote": "KSWC ENLIL settings:\nENLIL version: 2.7e\nResolution: low (256x30x90)\nAmbient settings: a5b1\nWSA version: 2.2\n\n\nCME input parameters\nTime at 21.5Rs boundary: 2026-12-05T10:44Z\nRadial velocity (km/s): 849\nLongitude (deg): 19.0\nLatitude (deg): -17.6\nHalf-angular width (deg): 10.0\n\nNotes:"
+        },
+        {
           "predictedMethodName": "Average of all Methods",
-          "submissionTime": "2026-12-06T10:40Z",
-          "predictedArrivalTime": "2026-12-08T16:00Z",
+          "submissionTime": "2026-12-07T02:31Z",
+          "predictedArrivalTime": "2026-12-09T00:00Z",
           "uncertaintyMinusInHrs": null,
           "uncertaintyPlusInHrs": null,
           "confidenceInPercentage": 20.0,
@@ -166,13 +196,13 @@
           "predictedDstMin": null,
           "predictedDstMinTime": null,
           "differenceInHrs": null,
-          "leadTimeInHrs": "53.33",
+          "leadTimeInHrs": "45.48",
           "predictionNote": "Auto-generated average of all methods forecast."
         },
         {
           "predictedMethodName": "Median of all Methods",
-          "submissionTime": "2026-12-06T10:40Z",
-          "predictedArrivalTime": "2026-12-08T16:00Z",
+          "submissionTime": "2026-12-07T02:31Z",
+          "predictedArrivalTime": "2026-12-08T18:00Z",
           "uncertaintyMinusInHrs": null,
           "uncertaintyPlusInHrs": null,
           "confidenceInPercentage": 20.0,
@@ -181,7 +211,7 @@
           "predictedDstMin": null,
           "predictedDstMinTime": null,
           "differenceInHrs": null,
-          "leadTimeInHrs": "53.33",
+          "leadTimeInHrs": "39.48",
           "predictionNote": "Auto-generated median of all methods forecast."
         }
       ]
@@ -688,8 +718,8 @@
       ]
     }
   ],
-  "source": "https://ccmc.gsfc.nasa.gov/CMESB-Earth/WS/get/predictions?CMEtimeStart=2026-11-06&CMEtimeEnd=2026-12-07&closeOutCMEsOnly=false&skipNoArrivalObservedCMEs=false",
-  "retrievedAt": "2026-12-06T21:51:19.543828+00:00",
-  "windowStart": "2026-11-06",
-  "windowEnd": "2026-12-07"
+  "source": "https://ccmc.gsfc.nasa.gov/CMESB-Earth/WS/get/predictions?CMEtimeStart=2026-11-07&CMEtimeEnd=2026-12-08&closeOutCMEsOnly=false&skipNoArrivalObservedCMEs=false",
+  "retrievedAt": "2026-12-07T03:25:35.428722+00:00",
+  "windowStart": "2026-11-07",
+  "windowEnd": "2026-12-08"
 }

@@ -68,6 +68,21 @@
       "cmeNote": "Narrow CME with a pointy front seen to the SW in SOHO LASCO C2 and in GOES CCOR-1 coronagraphs. This event is visible to the southeast in STEREO A COR2 imagery following a data gap from 2026-12-05T16:53Z to 2026-12-06T02:23Z. Its source is the C1.5-class flare from AR 4589 (S16W37) peaking at 2026-12-05T22:54Z. The flare was associated with an eruption seen in SDO AIA 193 as long area of dimming to the S of the flare and as post-eruptive arcades.",
       "predictions": [
         {
+          "predictedMethodName": "SIDC",
+          "submissionTime": "2026-12-06T12:14Z",
+          "predictedArrivalTime": "2026-12-09T00:00Z",
+          "uncertaintyMinusInHrs": 12.0,
+          "uncertaintyPlusInHrs": 12.0,
+          "confidenceInPercentage": 65.0,
+          "predictedMaxKpLowerRange": 4.0,
+          "predictedMaxKpUpperRange": 6.0,
+          "predictedDstMin": null,
+          "predictedDstMinTime": null,
+          "differenceInHrs": null,
+          "leadTimeInHrs": "59.77",
+          "predictionNote": "SIDC URSIGRAM 61206\nSIDC SOLAR BULLETIN 06 Dec 2026, 1230UT\n\n...SIDC CME 751 was observed\nin LASCO/C2, LASCO/C3 and STEREO-A coronagraph imagery, lifting off from\nthe southwest limb starting from 00:00 UTC on December 06. It is most\nlikely associated with the C1.5 flare (SIDC Flare 9094) that peaked at\n22:54 UTC on December 05, associated with SIDC Sunspot Group 1014 (NOAA\nActive Region 4589). Preliminary analysis suggests a glancing blow arrival\nin the UTC morning on December 09."
+        },
+        {
           "predictedMethodName": "WSA-ENLIL + Cone (NASA M2M)",
           "submissionTime": "2026-12-06T14:35Z",
           "predictedArrivalTime": "2026-12-09T06:00Z",
@@ -99,32 +114,32 @@
         },
         {
           "predictedMethodName": "Average of all Methods",
-          "submissionTime": "2026-12-07T02:33Z",
-          "predictedArrivalTime": "2026-12-09T08:00Z",
+          "submissionTime": "2026-12-07T17:27Z",
+          "predictedArrivalTime": "2026-12-09T05:20Z",
           "uncertaintyMinusInHrs": null,
           "uncertaintyPlusInHrs": null,
-          "confidenceInPercentage": null,
-          "predictedMaxKpLowerRange": 2.0,
-          "predictedMaxKpUpperRange": 4.0,
+          "confidenceInPercentage": 65.0,
+          "predictedMaxKpLowerRange": 3.0,
+          "predictedMaxKpUpperRange": 5.0,
           "predictedDstMin": null,
           "predictedDstMinTime": null,
           "differenceInHrs": null,
-          "leadTimeInHrs": "53.45",
+          "leadTimeInHrs": "35.88",
           "predictionNote": "Auto-generated average of all methods forecast."
         },
         {
           "predictedMethodName": "Median of all Methods",
-          "submissionTime": "2026-12-07T02:33Z",
-          "predictedArrivalTime": "2026-12-09T08:00Z",
+          "submissionTime": "2026-12-07T17:27Z",
+          "predictedArrivalTime": "2026-12-09T06:00Z",
           "uncertaintyMinusInHrs": null,
           "uncertaintyPlusInHrs": null,
-          "confidenceInPercentage": null,
-          "predictedMaxKpLowerRange": 2.0,
-          "predictedMaxKpUpperRange": 4.0,
+          "confidenceInPercentage": 65.0,
+          "predictedMaxKpLowerRange": 3.0,
+          "predictedMaxKpUpperRange": 5.0,
           "predictedDstMin": null,
           "predictedDstMinTime": null,
           "differenceInHrs": null,
-          "leadTimeInHrs": "53.45",
+          "leadTimeInHrs": "36.55",
           "predictionNote": "Auto-generated median of all methods forecast."
         }
       ]
@@ -170,6 +185,21 @@
           "predictionNote": "Met Office ENLIL settings.\nENLIL version: 2.7\nResolution: medium-res (512x60x180) (X1=0.1-1.7/uniform X2=30.-150./uniform X3=0.-360./uniform)\nAmbient settings: a3b2-sa1\nWSA version: 4.5\nGONG: mrzqs\nNote that this arrival time forecast is based on the simulation but is then adjusted by a human-in-the-loop.\n\nPlease specify following CME input parameters.\nTime at 21.5Rs boundary: \nRadial velocity (km/s): \nLongitude (deg): 21 W\nLatitude (deg): 20 S\nHalf-angular width (deg):  13\n\nNotes: Small filament eruption in SW visible on AIA/211 imagery. Small CME seen on LASCO and Stereo, with a good fit to imagery. SW\nSpace weather advisor:"
         },
         {
+          "predictedMethodName": "SIDC",
+          "submissionTime": "2026-12-06T12:14Z",
+          "predictedArrivalTime": "2026-12-09T23:00Z",
+          "uncertaintyMinusInHrs": 18.0,
+          "uncertaintyPlusInHrs": 18.0,
+          "confidenceInPercentage": 25.0,
+          "predictedMaxKpLowerRange": 3.0,
+          "predictedMaxKpUpperRange": 5.0,
+          "predictedDstMin": null,
+          "predictedDstMinTime": null,
+          "differenceInHrs": null,
+          "leadTimeInHrs": "82.77",
+          "predictionNote": "SIDC URSIGRAM 61205\nSIDC SOLAR BULLETIN 05 Dec 2026, 1230UT\n\n...Coronal mass ejections: A narrow, faint Coronal Mass Ejection (SIDC CME\n749) was observed in LASCO/C2 coronagraph imagery, lifting off from the\nsouthwest limb starting from 07:00 UTC on December 05. It is likely\nassociated with eruptive activity in the southwest quadrant, near SIDC\nSunspot Group 1014 (NOAA Active Region 4589)\n\n\nSIDC URSIGRAM 61206\nSIDC SOLAR BULLETIN 06 Dec 2026, 1230UT\n\n...Coronal mass ejections: Further analysis of the narrow, faint Coronal Mass\nEjection (SIDC CME 749) observed in LASCO/C2 coronagraph imagery at 07:00\nUTC on December 05 suggests a chance for a mild glancing blow arrival in\nthe UTC evening of December 09"
+        },
+        {
           "predictedMethodName": "WSA-ENLIL + Cone (KSWC)",
           "submissionTime": "2026-12-07T02:29Z",
           "predictedArrivalTime": "2026-12-09T16:00Z",
@@ -186,32 +216,32 @@
         },
         {
           "predictedMethodName": "Average of all Methods",
-          "submissionTime": "2026-12-07T02:31Z",
-          "predictedArrivalTime": "2026-12-09T00:00Z",
+          "submissionTime": "2026-12-07T17:25Z",
+          "predictedArrivalTime": "2026-12-09T05:45Z",
           "uncertaintyMinusInHrs": null,
           "uncertaintyPlusInHrs": null,
-          "confidenceInPercentage": 20.0,
+          "confidenceInPercentage": 22.5,
           "predictedMaxKpLowerRange": 3.0,
-          "predictedMaxKpUpperRange": 4.5,
+          "predictedMaxKpUpperRange": 4.66667,
           "predictedDstMin": null,
           "predictedDstMinTime": null,
           "differenceInHrs": null,
-          "leadTimeInHrs": "45.48",
+          "leadTimeInHrs": "36.33",
           "predictionNote": "Auto-generated average of all methods forecast."
         },
         {
           "predictedMethodName": "Median of all Methods",
-          "submissionTime": "2026-12-07T02:31Z",
-          "predictedArrivalTime": "2026-12-08T18:00Z",
+          "submissionTime": "2026-12-07T17:25Z",
+          "predictedArrivalTime": "2026-12-09T05:00Z",
           "uncertaintyMinusInHrs": null,
           "uncertaintyPlusInHrs": null,
-          "confidenceInPercentage": 20.0,
+          "confidenceInPercentage": 22.5,
           "predictedMaxKpLowerRange": 3.0,
-          "predictedMaxKpUpperRange": 4.5,
+          "predictedMaxKpUpperRange": 5.0,
           "predictedDstMin": null,
           "predictedDstMinTime": null,
           "differenceInHrs": null,
-          "leadTimeInHrs": "39.48",
+          "leadTimeInHrs": "35.58",
           "predictionNote": "Auto-generated median of all methods forecast."
         }
       ]
@@ -219,7 +249,7 @@
     {
       "cmeID": "2026-12-01T08:00:00-CME-001",
       "observedTime": "2026-12-01T08:00Z",
-      "noArrivalObserved": false,
+      "noArrivalObserved": true,
       "arrivalTime": null,
       "maxKP": null,
       "dstMin": null,
@@ -276,12 +306,12 @@
     {
       "cmeID": "2026-11-30T14:48:00-CME-001",
       "observedTime": "2026-11-30T14:48Z",
-      "noArrivalObserved": false,
+      "noArrivalObserved": true,
       "arrivalTime": null,
       "maxKP": null,
       "dstMin": null,
       "dstMinTime": null,
-      "cmeNote": "This CME is visible to the northwest in SOHO LASCO C2/C3 and GOES CCOR-1 imagery. This event is not seen in STEREO A COR2 due to a data gap starting at 2026-11-30T13:08Z. The source is an eruption with brightening centered near N20W18 starting around 2026-11-30T14:06Z seen in SDO AIA 131/171/193/304 and GOES SUVI 131/171/195/284/304 imagery.",
+      "cmeNote": "This CME is visible to the northwest in SOHO LASCO C2/C3 and GOES CCOR-1 imagery. This event is not seen in STEREO A COR2 due to a data gap starting at 2026-11-30T13:08Z. The source is an eruption with brightening centered near N20W18 starting around 2026-11-30T14:06Z seen in SDO AIA 131/171/193/304 and GOES SUVI 131/171/195/284/304 imagery. Preliminarily identified as a non-arrival.",
       "predictions": [
         {
           "predictedMethodName": "SIDC",
@@ -718,8 +748,8 @@
       ]
     }
   ],
-  "source": "https://ccmc.gsfc.nasa.gov/CMESB-Earth/WS/get/predictions?CMEtimeStart=2026-11-07&CMEtimeEnd=2026-12-08&closeOutCMEsOnly=false&skipNoArrivalObservedCMEs=false",
-  "retrievedAt": "2026-12-07T15:08:08.042306+00:00",
-  "windowStart": "2026-11-07",
-  "windowEnd": "2026-12-08"
+  "source": "https://ccmc.gsfc.nasa.gov/CMESB-Earth/WS/get/predictions?CMEtimeStart=2026-11-08&CMEtimeEnd=2026-12-09&closeOutCMEsOnly=false&skipNoArrivalObservedCMEs=false",
+  "retrievedAt": "2026-12-08T04:20:16.657042+00:00",
+  "windowStart": "2026-11-08",
+  "windowEnd": "2026-12-09"
 }

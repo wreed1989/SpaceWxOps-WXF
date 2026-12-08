@@ -48,8 +48,8 @@ window.FLARE_GUIDANCE_PAYLOAD = {
     "flare_history": {
       "available": true,
       "source": "https://services.swpc.noaa.gov/json/edited_events.json",
-      "events": 12,
-      "m1_plus_events": 12,
+      "events": 10,
+      "m1_plus_events": 10,
       "x1_plus_events": 0
     },
     "swpc_full_disk": {
@@ -369,7 +369,7 @@ window.FLARE_GUIDANCE_PAYLOAD = {
     }
   ],
   "external_sources": {
-    "generated_at": "2026-12-08T07:08:31Z",
+    "generated_at": "2026-12-08T07:44:59Z",
     "script_version": "1.0.0",
     "sidc_direct": {
       "ok": true,
@@ -946,7 +946,7 @@ window.FLARE_GUIDANCE_PAYLOAD = {
       ],
       "m_parameter": "MPlus",
       "x_parameter": "X",
-      "records": 92,
+      "records": 93,
       "issued": "2026-12-08T03:14:23Z",
       "valid_start": "2026-12-08T00:00:00Z",
       "valid_end": "2026-12-09T00:00:00Z",
@@ -1023,7 +1023,7 @@ window.FLARE_GUIDANCE_PAYLOAD = {
       ],
       "m_parameter": "MPlus",
       "x_parameter": "X",
-      "records": 98,
+      "records": 99,
       "issued": "2026-12-08T03:02:48Z",
       "valid_start": "2026-12-08T00:00:00Z",
       "valid_end": "2026-12-09T00:00:00Z",
@@ -1152,7 +1152,7 @@ window.FLARE_GUIDANCE_PAYLOAD = {
     "flarecast": {
       "ok": false,
       "url": "https://api.flarecast.eu/api/prediction/flarecast_latest.xml",
-      "detail": "ConnectTimeout: HTTPSConnectionPool(host='api.flarecast.eu', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='api.flarecast.eu', port=443) at 0x7d46c3923390>, 'Connection to api.flarecast.eu timed out. (connect timeout=30)'))"
+      "detail": "ConnectTimeout: HTTPSConnectionPool(host='api.flarecast.eu', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='api.flarecast.eu', port=443) at 0x7d0500c7b390>, 'Connection to api.flarecast.eu timed out. (connect timeout=30)'))"
     },
     "swpc": {
       "ok": true,

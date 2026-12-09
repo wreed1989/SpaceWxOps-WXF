@@ -78,13 +78,13 @@ window.FLARE_GUIDANCE_PAYLOAD = {
     },
     {
       "component_id": "HARP14249",
-      "m1": 2.4085813451791562,
+      "m1": 2.408581345179156,
       "x1": 0.20819007522470098
     },
     {
       "component_id": "HARP14252",
-      "m1": 3.8952367340746274,
-      "x1": 0.1303499166338038
+      "m1": 3.895236734074624,
+      "x1": 0.1303499166338037
     }
   ],
   "regions": [
@@ -288,7 +288,7 @@ window.FLARE_GUIDANCE_PAYLOAD = {
     }
   ],
   "external_sources": {
-    "generated_at": "2026-12-09T07:45:37Z",
+    "generated_at": "2026-12-09T11:27:14Z",
     "script_version": "1.0.0",
     "sidc_direct": {
       "ok": true,
@@ -582,7 +582,7 @@ window.FLARE_GUIDANCE_PAYLOAD = {
       ],
       "m_parameter": "MPlus",
       "x_parameter": "X",
-      "records": 107,
+      "records": 111,
       "issued": "2026-12-09T00:00:00Z",
       "valid_start": "2026-12-09T00:00:00Z",
       "valid_end": "2026-12-10T00:00:00Z",
@@ -659,7 +659,7 @@ window.FLARE_GUIDANCE_PAYLOAD = {
       ],
       "m_parameter": "MPlus",
       "x_parameter": "X",
-      "records": 107,
+      "records": 111,
       "issued": "2026-12-09T00:00:00Z",
       "valid_start": "2026-12-09T00:00:00Z",
       "valid_end": "2026-12-09T12:00:00Z",
@@ -865,7 +865,7 @@ window.FLARE_GUIDANCE_PAYLOAD = {
       ],
       "m_parameter": "MPlus",
       "x_parameter": "X",
-      "records": 92,
+      "records": 96,
       "issued": "2026-12-09T03:10:56Z",
       "valid_start": "2026-12-09T00:00:00Z",
       "valid_end": "2026-12-10T00:00:00Z",
@@ -942,7 +942,7 @@ window.FLARE_GUIDANCE_PAYLOAD = {
       ],
       "m_parameter": "MPlus",
       "x_parameter": "X",
-      "records": 102,
+      "records": 106,
       "issued": "2026-12-09T03:01:47Z",
       "valid_start": "2026-12-09T00:00:00Z",
       "valid_end": "2026-12-10T00:00:00Z",
@@ -1037,7 +1037,7 @@ window.FLARE_GUIDANCE_PAYLOAD = {
     "flarecast": {
       "ok": false,
       "url": "https://api.flarecast.eu/api/prediction/flarecast_latest.xml",
-      "detail": "ConnectTimeout: HTTPSConnectionPool(host='api.flarecast.eu', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='api.flarecast.eu', port=443) at 0x771fd6127390>, 'Connection to api.flarecast.eu timed out. (connect timeout=30)'))"
+      "detail": "ConnectTimeout: HTTPSConnectionPool(host='api.flarecast.eu', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='api.flarecast.eu', port=443) at 0x7a658e47b390>, 'Connection to api.flarecast.eu timed out. (connect timeout=30)'))"
     },
     "swpc": {
       "ok": true,

@@ -191,7 +191,7 @@ window.FLARE_GUIDANCE_PAYLOAD = {
       "id": "AR14587",
       "label": "AR 14587",
       "location": "S03W19",
-      "mcintosh": "DAI",
+      "mcintosh": "DKI",
       "quality": {
         "level": "research",
         "message": "SHARP NRT record age 3.0 h; single-region HARP; |LON_FWT|=0.6°"
@@ -206,8 +206,8 @@ window.FLARE_GUIDANCE_PAYLOAD = {
           "component_id": "HARP14249"
         },
         "swpc": {
-          "m1": 0.0,
-          "x1": 0.0,
+          "m1": 15.0,
+          "x1": 1.0,
           "source": "NOAA/SWPC numbered-region flare forecast",
           "quality": "official-operational",
           "method": "official_swpc"
@@ -223,7 +223,7 @@ window.FLARE_GUIDANCE_PAYLOAD = {
     {
       "id": "AR14588",
       "label": "AR 14588",
-      "location": "S11W06",
+      "location": "S12W07",
       "mcintosh": "CAO",
       "quality": {
         "level": "research",
@@ -239,8 +239,8 @@ window.FLARE_GUIDANCE_PAYLOAD = {
           "component_id": "HARP14252"
         },
         "swpc": {
-          "m1": 0.0,
-          "x1": 0.0,
+          "m1": 5.0,
+          "x1": 1.0,
           "source": "NOAA/SWPC numbered-region flare forecast",
           "quality": "official-operational",
           "method": "official_swpc"
@@ -257,7 +257,7 @@ window.FLARE_GUIDANCE_PAYLOAD = {
       "id": "AR14590",
       "label": "AR 14590",
       "location": "N14W49",
-      "mcintosh": "AXX",
+      "mcintosh": "",
       "quality": {
         "level": "research",
         "message": "SHARP NRT record age 3.0 h; single-region HARP; |LON_FWT|=31.8°"
@@ -288,7 +288,7 @@ window.FLARE_GUIDANCE_PAYLOAD = {
     }
   ],
   "external_sources": {
-    "generated_at": "2026-12-09T06:48:01Z",
+    "generated_at": "2026-12-09T07:45:37Z",
     "script_version": "1.0.0",
     "sidc_direct": {
       "ok": true,
@@ -582,7 +582,7 @@ window.FLARE_GUIDANCE_PAYLOAD = {
       ],
       "m_parameter": "MPlus",
       "x_parameter": "X",
-      "records": 106,
+      "records": 107,
       "issued": "2026-12-09T00:00:00Z",
       "valid_start": "2026-12-09T00:00:00Z",
       "valid_end": "2026-12-10T00:00:00Z",
@@ -659,7 +659,7 @@ window.FLARE_GUIDANCE_PAYLOAD = {
       ],
       "m_parameter": "MPlus",
       "x_parameter": "X",
-      "records": 106,
+      "records": 107,
       "issued": "2026-12-09T00:00:00Z",
       "valid_start": "2026-12-09T00:00:00Z",
       "valid_end": "2026-12-09T12:00:00Z",
@@ -865,7 +865,7 @@ window.FLARE_GUIDANCE_PAYLOAD = {
       ],
       "m_parameter": "MPlus",
       "x_parameter": "X",
-      "records": 91,
+      "records": 92,
       "issued": "2026-12-09T03:10:56Z",
       "valid_start": "2026-12-09T00:00:00Z",
       "valid_end": "2026-12-10T00:00:00Z",
@@ -942,7 +942,7 @@ window.FLARE_GUIDANCE_PAYLOAD = {
       ],
       "m_parameter": "MPlus",
       "x_parameter": "X",
-      "records": 101,
+      "records": 102,
       "issued": "2026-12-09T03:01:47Z",
       "valid_start": "2026-12-09T00:00:00Z",
       "valid_end": "2026-12-10T00:00:00Z",
@@ -1037,7 +1037,7 @@ window.FLARE_GUIDANCE_PAYLOAD = {
     "flarecast": {
       "ok": false,
       "url": "https://api.flarecast.eu/api/prediction/flarecast_latest.xml",
-      "detail": "ConnectTimeout: HTTPSConnectionPool(host='api.flarecast.eu', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='api.flarecast.eu', port=443) at 0x7da315c2f390>, 'Connection to api.flarecast.eu timed out. (connect timeout=30)'))"
+      "detail": "ConnectTimeout: HTTPSConnectionPool(host='api.flarecast.eu', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='api.flarecast.eu', port=443) at 0x771fd6127390>, 'Connection to api.flarecast.eu timed out. (connect timeout=30)'))"
     },
     "swpc": {
       "ok": true,

@@ -125,9 +125,9 @@ window.FLARE_GUIDANCE_PAYLOAD = {
           "x1": 0.0,
           "source": "SIDC 24-hour Global Flare Forecast",
           "quality": "published-comparison",
-          "issued": "2026-12-09T12:09:12Z",
-          "valid_start": "2026-12-09T12:09:12Z",
-          "valid_end": "2026-12-10T12:09:12Z",
+          "issued": "2026-12-10T11:47:45Z",
+          "valid_start": "2026-12-10T11:47:45Z",
+          "valid_end": "2026-12-11T11:47:45Z",
           "note": "Human-operator-moderated global forecast published by SIDC."
         },
         "ccmc_amos": {
@@ -288,12 +288,12 @@ window.FLARE_GUIDANCE_PAYLOAD = {
     }
   ],
   "external_sources": {
-    "generated_at": "2026-12-10T09:43:27Z",
+    "generated_at": "2026-12-10T14:30:18Z",
     "script_version": "1.0.0",
     "sidc_direct": {
       "ok": true,
       "url": "https://www.sidc.be/WMO/FlareForecast.php",
-      "issued": "2026-12-09T12:09:12Z",
+      "issued": "2026-12-10T11:47:45Z",
       "m1": 0.0,
       "x1": 0.0
     },
@@ -342,7 +342,7 @@ window.FLARE_GUIDANCE_PAYLOAD = {
       ],
       "m_parameter": "MPlus",
       "x_parameter": "X",
-      "records": 4,
+      "records": 5,
       "issued": "2026-12-09T12:30:20Z",
       "valid_start": "2026-12-09T12:30:00Z",
       "valid_end": "2026-12-10T12:30:00Z",
@@ -582,7 +582,7 @@ window.FLARE_GUIDANCE_PAYLOAD = {
       ],
       "m_parameter": "MPlus",
       "x_parameter": "X",
-      "records": 107,
+      "records": 112,
       "issued": "2026-12-10T01:00:00Z",
       "valid_start": "2026-12-10T01:00:00Z",
       "valid_end": "2026-12-11T01:00:00Z",
@@ -659,7 +659,7 @@ window.FLARE_GUIDANCE_PAYLOAD = {
       ],
       "m_parameter": "MPlus",
       "x_parameter": "X",
-      "records": 107,
+      "records": 112,
       "issued": "2026-12-10T01:00:00Z",
       "valid_start": "2026-12-10T01:00:00Z",
       "valid_end": "2026-12-10T13:00:00Z",
@@ -865,7 +865,7 @@ window.FLARE_GUIDANCE_PAYLOAD = {
       ],
       "m_parameter": "MPlus",
       "x_parameter": "X",
-      "records": 93,
+      "records": 98,
       "issued": "2026-12-10T03:10:44Z",
       "valid_start": "2026-12-10T00:00:00Z",
       "valid_end": "2026-12-11T00:00:00Z",
@@ -942,7 +942,7 @@ window.FLARE_GUIDANCE_PAYLOAD = {
       ],
       "m_parameter": "MPlus",
       "x_parameter": "X",
-      "records": 103,
+      "records": 108,
       "issued": "2026-12-10T03:01:02Z",
       "valid_start": "2026-12-10T00:00:00Z",
       "valid_end": "2026-12-11T00:00:00Z",
@@ -1037,7 +1037,7 @@ window.FLARE_GUIDANCE_PAYLOAD = {
     "flarecast": {
       "ok": false,
       "url": "https://api.flarecast.eu/api/prediction/flarecast_latest.xml",
-      "detail": "ConnectTimeout: HTTPSConnectionPool(host='api.flarecast.eu', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='api.flarecast.eu', port=443) at 0x7e2034727390>, 'Connection to api.flarecast.eu timed out. (connect timeout=30)'))"
+      "detail": "ConnectTimeout: HTTPSConnectionPool(host='api.flarecast.eu', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='api.flarecast.eu', port=443) at 0x78bdff327390>, 'Connection to api.flarecast.eu timed out. (connect timeout=30)'))"
     },
     "swpc": {
       "ok": true,

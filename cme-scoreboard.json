@@ -26,9 +26,24 @@
           "predictionNote": "https://ccmc.gsfc.nasa.gov/DONKI/view/WSA-ENLIL/49970/1\nModel Inputs:\n2026-12-10T05:53:00-CME-001 with CME Analysis: Lon.=3.0, Lat.=-14.0, Speed=460.0, HalfAngle=18.0, Time21.5=2026-12-10T12:32Z\n\nModel Output:\n\nEarth Impact:\nEarth Shock Arrival Time = 2026-12-13T16:00Z (+- 7 hours)\n(kp)90=2\n(kp)180=3\n\nOther Location(s) Impact:\nEuropa Clipper with esitmated shock arrival time 2026-12-13T20:00Z\nJuice with esitmated shock arrival time 2026-12-13T04:00Z\nMars with esitmated shock arrival time 2026-12-15T15:00Z\nSolar Orbiter with esitmated shock arrival time 2026-12-12T18:00Z\n\nInner Planets Link = https://iswa.gsfc.nasa.gov/api/redirect?filename=20261210_123200_2.0_anim.tim-den.gif\nInner Planets Link = https://iswa.gsfc.nasa.gov/api/redirect?filename=20261210_123200_2.0_anim.tim-vel.gif\nInner Planets Link = https://iswa.gsfc.nasa.gov/api/redirect?filename=20261210_123200_2.0_anim.tim-den-Stereo_A.gif\nInner Planets Link = https://iswa.gsfc.nasa.gov/api/redirect?filename=20261210_123200_2.0_anim.tim-vel-Stereo_A.gif\nTimelines Link = https://iswa.gsfc.nasa.gov/api/redirect?filename=20261210_123200_2.0_ENLIL_CONE_timeline.gif\nTimelines Link = https://iswa.gsfc.nasa.gov/api/redirect?filename=20261210_123200_2.0_ENLIL_CONE_Kp_timeline.gif\nTimelines Link = https://iswa.gsfc.nasa.gov/api/redirect?filename=20261210_123200_2.0_ENLIL_CONE_STA_timeline.gif\nTimelines Link = https://iswa.gsfc.nasa.gov/api/redirect?filename=20261210_123200_2.0_ENLIL_CONE_Bepi_timeline.gif\nTimelines Link = https://iswa.gsfc.nasa.gov/api/redirect?filename=20261210_123200_2.0_ENLIL_CONE_Mars_timeline.gif\nTimelines Link = https://iswa.gsfc.nasa.gov/api/redirect?filename=20261210_123200_2.0_ENLIL_CONE_Merc_timeline.gif\nTimelines Link = https://iswa.gsfc.nasa.gov/api/redirect?filename=20261210_123200_2.0_ENLIL_CONE_SolO_timeline.gif\nTimelines Link = https://iswa.gsfc.nasa.gov/api/redirect?filename=20261210_123200_2.0_ENLIL_CONE_Juice_timeline.gif\nTimelines Link = https://iswa.gsfc.nasa.gov/api/redirect?filename=20261210_123200_2.0_ENLIL_CONE_Venus_timeline.gif\nTimelines Link = https://iswa.gsfc.nasa.gov/api/redirect?filename=20261210_123200_2.0_ENLIL_CONE_Osiris_timeline.gif\nTimelines Link = https://iswa.gsfc.nasa.gov/api/redirect?filename=20261210_123200_2.0_ENLIL_CONE_EuropaClippr_timeline.gif"
         },
         {
+          "predictedMethodName": "OSPREI",
+          "submissionTime": "2026-12-10T18:49Z",
+          "predictedArrivalTime": "2026-12-13T07:15Z",
+          "uncertaintyMinusInHrs": null,
+          "uncertaintyPlusInHrs": null,
+          "confidenceInPercentage": null,
+          "predictedMaxKpLowerRange": null,
+          "predictedMaxKpUpperRange": null,
+          "predictedDstMin": null,
+          "predictedDstMinTime": null,
+          "differenceInHrs": null,
+          "leadTimeInHrs": "60.43",
+          "predictionNote": "{\n    \"domain\": \"SH\",\n    \"status\": \"Run Complete\",\n    \"status_date\": \"2026-12-10T18:49:20+00:00\",\n    \"progress\": 100,\n    \"filesJSON\": \"https://ccmc.gsfc.nasa.gov/results/run_files.php?runnumber=Anthony_Iampietro_121026_SH_1&format=json\",\n    \"model\": \"OSPREI\",\n    \"modelVersion\": \"1\",\n    \"description\": \"CCMC ROR run for OSPREI 1 with RORID Anthony_Iampietro_121026_SH_1\",\n    \"runSubmissionTime\": \"2026-12-10T18:19:03+00:00\",\n    \"runExecutionStartTime\": \"2026-12-10T18:21:20+00:00\",\n    \"runPublicationTime\": \"2026-12-10T18:49:20+00:00\",\n    \"nprocs\": \"\",\n    \"simulationStartTime\": \"2026-12-10T12:32:00+00:00\",\n    \"simulationEndTime\": \"\",\n    \"outfreq\": \"\",\n    \"keywords\": \"M2M SWAO\",\n    \"inputParameters\": {\n        \"project_number\": \"\",\n        \"models\": \"IP\",\n        \"models_str\": \"IP\",\n        \"MagFile\": \"\",\n        \"nRuns\": \"1\",\n        \"satellite\": \"Earth\",\n        \"startdatetime\": \"2026-12-10 12:32\",\n        \"CMEr\": \"21.5\",\n        \"CMElat\": \"-14.0\",\n        \"CMElon\": \"3.0\",\n        \"CMEtilt\": \"-65\",\n        \"CMEvr\": \"460.0\",\n        \"CMEAW\": \"18.0\",\n        \"CMEdelAx\": \"0.75\",\n        \"CMEdelCS\": \"1\",\n        \"FRpol\": \"+1\",\n        \"FRafs\": \"+1\",\n        \"doPUP\": \"True\",\n        \"flagScales\": \"False\",\n        \"doMH\": \"False\"\n    }\n}"
+        },
+        {
           "predictedMethodName": "Average of all Methods",
-          "submissionTime": "2026-12-10T14:21Z",
-          "predictedArrivalTime": "2026-12-13T16:00Z",
+          "submissionTime": "2026-12-11T14:49Z",
+          "predictedArrivalTime": "2026-12-13T11:37Z",
           "uncertaintyMinusInHrs": null,
           "uncertaintyPlusInHrs": null,
           "confidenceInPercentage": null,
@@ -37,13 +52,13 @@
           "predictedDstMin": null,
           "predictedDstMinTime": null,
           "differenceInHrs": null,
-          "leadTimeInHrs": "73.65",
+          "leadTimeInHrs": "44.80",
           "predictionNote": "Auto-generated average of all methods forecast."
         },
         {
           "predictedMethodName": "Median of all Methods",
-          "submissionTime": "2026-12-10T14:21Z",
-          "predictedArrivalTime": "2026-12-13T16:00Z",
+          "submissionTime": "2026-12-11T14:49Z",
+          "predictedArrivalTime": "2026-12-13T11:37Z",
           "uncertaintyMinusInHrs": null,
           "uncertaintyPlusInHrs": null,
           "confidenceInPercentage": null,
@@ -52,7 +67,7 @@
           "predictedDstMin": null,
           "predictedDstMinTime": null,
           "differenceInHrs": null,
-          "leadTimeInHrs": "73.65",
+          "leadTimeInHrs": "44.80",
           "predictionNote": "Auto-generated median of all methods forecast."
         }
       ]
@@ -806,7 +821,7 @@
     }
   ],
   "source": "https://ccmc.gsfc.nasa.gov/CMESB-Earth/WS/get/predictions?CMEtimeStart=2026-11-11&CMEtimeEnd=2026-12-12&closeOutCMEsOnly=false&skipNoArrivalObservedCMEs=false",
-  "retrievedAt": "2026-12-11T00:02:59.475995+00:00",
+  "retrievedAt": "2026-12-11T14:58:47.774007+00:00",
   "windowStart": "2026-11-11",
   "windowEnd": "2026-12-12"
 }

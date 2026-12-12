@@ -1,6 +1,63 @@
 {
   "rows": [
     {
+      "cmeID": "2026-12-11T15:48:00-CME-001",
+      "observedTime": "2026-12-11T15:48Z",
+      "noArrivalObserved": false,
+      "arrivalTime": null,
+      "maxKP": null,
+      "dstMin": null,
+      "dstMinTime": null,
+      "cmeNote": "CME visible to the south in SOHO LASCO C2/C3 only. The CME is not seen in GOES CCOR-1 likely because it is obscured by the pylon. There is a data gap in STEREO A COR2 imagery starting at 2026-12-11T12:23Z. The source is likely a filament eruption with liftoff seen starting at approximately 2026-12-11T11:00Z in SDO AIA 304 imagery. The eruption is also seen as dimming in SDO AIA 193 and moving/opening field lines in GOES SUVI 284. The eruption is centered around latitude S40 to S45 and the dimming seen in SDO AIA 193 extends from longitudes E30 to W25.",
+      "predictions": [
+        {
+          "predictedMethodName": "WSA-ENLIL + Cone (NASA M2M)",
+          "submissionTime": "2026-12-11T19:12Z",
+          "predictedArrivalTime": "2026-12-14T18:00Z",
+          "uncertaintyMinusInHrs": 7.0,
+          "uncertaintyPlusInHrs": 7.0,
+          "confidenceInPercentage": null,
+          "predictedMaxKpLowerRange": 2.0,
+          "predictedMaxKpUpperRange": 4.0,
+          "predictedDstMin": null,
+          "predictedDstMinTime": null,
+          "differenceInHrs": null,
+          "leadTimeInHrs": "70.80",
+          "predictionNote": "https://ccmc.gsfc.nasa.gov/DONKI/view/WSA-ENLIL/49979/1\nModel Inputs:\n2026-12-11T15:48:00-CME-001 with CME Analysis: Lon.=5.0, Lat.=-45.0, Speed=639.0, HalfAngle=29.0, Time21.5=2026-12-11T21:01Z\n\nModel Output:\n\nEarth Impact:\nEarth Shock Arrival Time = 2026-12-14T18:00Z (+- 7 hours)\n(kp)90=2\n(kp)180=4\n\nOther Location(s) Impact:\nEuropa Clipper with esitmated shock arrival time 2026-12-14T23:00Z\nJuice with esitmated shock arrival time 2026-12-14T21:00Z\nMars with esitmated shock arrival time 2026-12-17T04:00Z\nSolar Orbiter with esitmated shock arrival time 2026-12-14T08:00Z\n\nInner Planets Link = https://iswa.gsfc.nasa.gov/api/redirect?filename=20261211_210100_2.0_anim.tim-den.gif\nInner Planets Link = https://iswa.gsfc.nasa.gov/api/redirect?filename=20261211_210100_2.0_anim.tim-vel.gif\nInner Planets Link = https://iswa.gsfc.nasa.gov/api/redirect?filename=20261211_210100_2.0_anim.tim-den-Stereo_A.gif\nInner Planets Link = https://iswa.gsfc.nasa.gov/api/redirect?filename=20261211_210100_2.0_anim.tim-vel-Stereo_A.gif\nTimelines Link = https://iswa.gsfc.nasa.gov/api/redirect?filename=20261211_210100_2.0_ENLIL_CONE_timeline.gif\nTimelines Link = https://iswa.gsfc.nasa.gov/api/redirect?filename=20261211_210100_2.0_ENLIL_CONE_Kp_timeline.gif\nTimelines Link = https://iswa.gsfc.nasa.gov/api/redirect?filename=20261211_210100_2.0_ENLIL_CONE_STA_timeline.gif\nTimelines Link = https://iswa.gsfc.nasa.gov/api/redirect?filename=20261211_210100_2.0_ENLIL_CONE_Bepi_timeline.gif\nTimelines Link = https://iswa.gsfc.nasa.gov/api/redirect?filename=20261211_210100_2.0_ENLIL_CONE_Mars_timeline.gif\nTimelines Link = https://iswa.gsfc.nasa.gov/api/redirect?filename=20261211_210100_2.0_ENLIL_CONE_Merc_timeline.gif\nTimelines Link = https://iswa.gsfc.nasa.gov/api/redirect?filename=20261211_210100_2.0_ENLIL_CONE_SolO_timeline.gif\nTimelines Link = https://iswa.gsfc.nasa.gov/api/redirect?filename=20261211_210100_2.0_ENLIL_CONE_Juice_timeline.gif\nTimelines Link = https://iswa.gsfc.nasa.gov/api/redirect?filename=20261211_210100_2.0_ENLIL_CONE_Venus_timeline.gif\nTimelines Link = https://iswa.gsfc.nasa.gov/api/redirect?filename=20261211_210100_2.0_ENLIL_CONE_Osiris_timeline.gif\nTimelines Link = https://iswa.gsfc.nasa.gov/api/redirect?filename=20261211_210100_2.0_ENLIL_CONE_EuropaClippr_timeline.gif"
+        },
+        {
+          "predictedMethodName": "Average of all Methods",
+          "submissionTime": "2026-12-11T20:16Z",
+          "predictedArrivalTime": "2026-12-14T18:00Z",
+          "uncertaintyMinusInHrs": null,
+          "uncertaintyPlusInHrs": null,
+          "confidenceInPercentage": null,
+          "predictedMaxKpLowerRange": 2.0,
+          "predictedMaxKpUpperRange": 4.0,
+          "predictedDstMin": null,
+          "predictedDstMinTime": null,
+          "differenceInHrs": null,
+          "leadTimeInHrs": "69.73",
+          "predictionNote": "Auto-generated average of all methods forecast."
+        },
+        {
+          "predictedMethodName": "Median of all Methods",
+          "submissionTime": "2026-12-11T20:16Z",
+          "predictedArrivalTime": "2026-12-14T18:00Z",
+          "uncertaintyMinusInHrs": null,
+          "uncertaintyPlusInHrs": null,
+          "confidenceInPercentage": null,
+          "predictedMaxKpLowerRange": 2.0,
+          "predictedMaxKpUpperRange": 4.0,
+          "predictedDstMin": null,
+          "predictedDstMinTime": null,
+          "differenceInHrs": null,
+          "leadTimeInHrs": "69.73",
+          "predictionNote": "Auto-generated median of all methods forecast."
+        }
+      ]
+    },
+    {
       "cmeID": "2026-12-10T05:53:00-CME-001",
       "observedTime": "2026-12-10T05:53Z",
       "noArrivalObserved": false,
@@ -75,7 +132,7 @@
     {
       "cmeID": "2026-12-06T18:38:00-CME-001",
       "observedTime": "2026-12-06T18:38Z",
-      "noArrivalObserved": false,
+      "noArrivalObserved": true,
       "arrivalTime": null,
       "maxKP": null,
       "dstMin": null,
@@ -820,8 +877,8 @@
       ]
     }
   ],
-  "source": "https://ccmc.gsfc.nasa.gov/CMESB-Earth/WS/get/predictions?CMEtimeStart=2026-11-11&CMEtimeEnd=2026-12-12&closeOutCMEsOnly=false&skipNoArrivalObservedCMEs=false",
-  "retrievedAt": "2026-12-11T14:58:47.774007+00:00",
-  "windowStart": "2026-11-11",
-  "windowEnd": "2026-12-12"
+  "source": "https://ccmc.gsfc.nasa.gov/CMESB-Earth/WS/get/predictions?CMEtimeStart=2026-11-12&CMEtimeEnd=2026-12-13&closeOutCMEsOnly=false&skipNoArrivalObservedCMEs=false",
+  "retrievedAt": "2026-12-12T07:42:07.558025+00:00",
+  "windowStart": "2026-11-12",
+  "windowEnd": "2026-12-13"
 }

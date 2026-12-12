@@ -1,0 +1,73 @@
+{
+  "status": "Updated",
+  "checked_at": "2026-12-12T01:57:16.477675Z",
+  "fitted_through": "2026-09-02",
+  "database_through": "2026-12-09",
+  "labels_through": "2026-12-10",
+  "frozen_cases": 7706,
+  "new_cases": 170,
+  "total_cases": 7876,
+  "frozen_sha256": "12a0f1d5ba245d392c2eb3bcbed41a530b6205b4b20705d534319db1fd20f683",
+  "database_sha256": "61270ab61f3dcb4a368cf6ab04639065020c0e8ac6456ad19aa33f6879014dcb",
+  "quality": {
+    "queried_rows": 942,
+    "skipped_multi_region_harps": 87,
+    "skipped_unmapped_harps": 608,
+    "expanded_rows": 247,
+    "quality_retained": 176,
+    "quality_filter_input": 247,
+    "rejected_longitude": 71,
+    "after_longitude": 176,
+    "quality_missing": 0,
+    "quality_top_values": {
+      "0x00010400": 149,
+      "0x00011C00": 25,
+      "0x00011400": 2
+    },
+    "rejected_quality": 0,
+    "after_quality": 176,
+    "rejected_harp_merge": 0,
+    "after_harp_merge": 176,
+    "rejected_observer_velocity": 0,
+    "after_observer_velocity": 176,
+    "rejected_missing_mapping": 0,
+    "after_mapping": 176,
+    "min_finite_parameters": 12,
+    "rejected_parameter_completeness": 0,
+    "after_parameter_completeness": 176,
+    "unique_region_days": 176,
+    "date_start": "2026-09-01",
+    "date_end": "2026-12-10"
+  },
+  "labels": {
+    "rows_before_label_coverage_filter": 176,
+    "rows_after_label_coverage_filter": 174,
+    "rows_after_ambiguous_day_filter": 174,
+    "available_label_days": 131,
+    "ambiguous_major_flare_days": 1,
+    "ambiguous_negative_rows_removed": 0,
+    "attributed_positive_rows_preserved_on_ambiguous_days": 0,
+    "m1_positive_rows": 5,
+    "x1_positive_rows": 0,
+    "m1_prevalence": 0.028735632183908046,
+    "x1_prevalence": 0.0
+  },
+  "forward_check": {
+    "M1+": {
+      "cases": 170,
+      "events": 5,
+      "brier": 0.025265437500177904,
+      "mean_probability": 0.029676126791679396,
+      "observed_frequency": 0.029411764705882353
+    },
+    "X1+": {
+      "cases": 170,
+      "events": 0,
+      "brier": 1.904221420574569e-05,
+      "mean_probability": 0.002296224110493807,
+      "observed_frequency": 0.0
+    }
+  },
+  "retrained": false,
+  "note": "Retrospective post-training update. Final NRT/archive revisions and report publication delays are not reconstructed. Not an as-issued operational backtest."
+}

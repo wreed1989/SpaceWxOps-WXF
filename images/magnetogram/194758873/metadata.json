@@ -1,0 +1,18 @@
+{
+  "id": "194758873",
+  "date": "2026-12-11 07:03:23",
+  "name": "HMI Mag",
+  "scale": 0.5910154505103862,
+  "scaleCorrection": 1.0152019198175868,
+  "width": 4096,
+  "height": 4096,
+  "refPixelX": 2048.5,
+  "refPixelY": 2048.5,
+  "offsetX": 0,
+  "offsetY": 0,
+  "rotation": 0,
+  "rsun": 1623.720664445025,
+  "dsun": 147357750000,
+  "sunCenterOffsetParams": [],
+  "layeringOrder": 1
+}

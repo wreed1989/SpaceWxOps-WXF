@@ -1,0 +1,70 @@
+{
+  "checked_at": "2026-12-12T02:53:10Z",
+  "products": [
+    {
+      "product": "cactus",
+      "status": "ok"
+    },
+    {
+      "product": "solardemon",
+      "status": "ok"
+    },
+    {
+      "product": "sidc",
+      "status": "ok",
+      "availability": "current"
+    },
+    {
+      "product": "aeffort",
+      "status": "ok",
+      "availability": "recent_web_guidance"
+    },
+    {
+      "product": "holes",
+      "status": "ok"
+    },
+    {
+      "product": "solarmap",
+      "status": "ok"
+    },
+    {
+      "product": "kso",
+      "status": "ok"
+    },
+    {
+      "product": "connectivity",
+      "status": "ok"
+    },
+    {
+      "product": "euhforia",
+      "status": "ok"
+    },
+    {
+      "product": "hapi",
+      "status": "ok"
+    }
+  ],
+  "asset_count": 283,
+  "evidence": {
+    "cactus": {
+      "events": 7,
+      "observed_at": "2026-12-12T00:48:33Z",
+      "table_rows_parsed": null,
+      "major_rows_recognized": null
+    },
+    "solardemon": {
+      "events": 0,
+      "observed_at": "2026-12-12T02:33:00Z",
+      "table_rows_parsed": 2,
+      "major_rows_recognized": 0
+    },
+    "footpoints": {
+      "EARTH": 40,
+      "PSP": 69,
+      "STA": 28,
+      "SOLO": 70,
+      "BEPI": 23,
+      "ALL": 0
+    }
+  }
+}

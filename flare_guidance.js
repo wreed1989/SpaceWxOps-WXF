@@ -126,9 +126,9 @@ window.FLARE_GUIDANCE_PAYLOAD = {
           "x1": 0.0,
           "source": "SIDC 24-hour Global Flare Forecast",
           "quality": "published-comparison",
-          "issued": "2026-12-13T11:56:17Z",
-          "valid_start": "2026-12-13T11:56:17Z",
-          "valid_end": "2026-12-14T11:56:17Z",
+          "issued": "2026-12-14T12:49:05Z",
+          "valid_start": "2026-12-14T12:49:05Z",
+          "valid_end": "2026-12-15T12:49:05Z",
           "note": "Human-operator-moderated global forecast published by SIDC."
         },
         "swpc": {
@@ -266,16 +266,16 @@ window.FLARE_GUIDANCE_PAYLOAD = {
     "previous_issued": "2026-12-13T21:00:00Z",
     "attempts": 3,
     "exit_code": 2,
-    "checked_at": "2026-12-14T10:53:08Z",
+    "checked_at": "2026-12-14T14:13:56Z",
     "detail": "JSOC/SHARP retrieval failed after three attempts. The prior WXF magnetic probability was retained transparently while all independent forecast sources were refreshed."
   },
   "external_sources": {
-    "generated_at": "2026-12-14T10:53:09Z",
+    "generated_at": "2026-12-14T14:13:57Z",
     "script_version": "1.0.0",
     "sidc_direct": {
       "ok": true,
       "url": "https://www.sidc.be/WMO/FlareForecast.php",
-      "issued": "2026-12-13T11:56:17Z",
+      "issued": "2026-12-14T12:49:05Z",
       "m1": 0.0,
       "x1": 0.0
     },
@@ -815,7 +815,7 @@ window.FLARE_GUIDANCE_PAYLOAD = {
     "flarecast": {
       "ok": false,
       "url": "https://api.flarecast.eu/api/prediction/flarecast_latest.xml",
-      "detail": "ConnectTimeout: HTTPSConnectionPool(host='api.flarecast.eu', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='api.flarecast.eu', port=443) at 0x754a6aeff390>, 'Connection to api.flarecast.eu timed out. (connect timeout=30)'))"
+      "detail": "ConnectTimeout: HTTPSConnectionPool(host='api.flarecast.eu', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='api.flarecast.eu', port=443) at 0x7422cf477390>, 'Connection to api.flarecast.eu timed out. (connect timeout=30)'))"
     },
     "swpc": {
       "ok": true,

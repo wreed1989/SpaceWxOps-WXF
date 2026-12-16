@@ -3,7 +3,7 @@
     {
       "cmeID": "2026-12-11T15:48:00-CME-001",
       "observedTime": "2026-12-11T15:48Z",
-      "noArrivalObserved": false,
+      "noArrivalObserved": true,
       "arrivalTime": null,
       "maxKP": null,
       "dstMin": null,
@@ -61,11 +61,11 @@
       "cmeID": "2026-12-10T05:53:00-CME-001",
       "observedTime": "2026-12-10T05:53Z",
       "noArrivalObserved": false,
-      "arrivalTime": null,
+      "arrivalTime": "2026-12-13T18:33Z",
       "maxKP": null,
       "dstMin": null,
       "dstMinTime": null,
-      "cmeNote": "This CME is visible to the southeast in STEREO A COR2 imagery only. The source is likely a C1.4 flare from Active Region 14588 (S14W03) starting around 2026-12-10T05:18Z as seen in SDO AIA 131/171/193/304 and GOES SUVI 131/171/195/284/304 imagery.",
+      "cmeNote": "This CME is visible to the southeast in STEREO A COR2 imagery only. The source is likely a C1.4 flare from Active Region 14588 (S14W03) starting around 2026-12-10T05:18Z as seen in SDO AIA 131/171/193/304 and GOES SUVI 131/171/195/284/304 imagery. This arrival is characterized by an amplification of magnetic field components with Btotal increasing from 3nT at 2026-12-13T18:33Z to 11nT at 2026-12-14T00:36Z, and an increase in density from ~1 p/cc to 3 p/cc. Following the increase in magnetic field strength and density, solar wind speed exhibits an increase from ~350 km/s at 2026-12-14T00:30Z to 415 km/s at 2026-12-14T01:15Z. Temperature also increase from ~50k K to ~230k K alongside the increase in solar wind speed. This signature is likely associated with the arrival of CME: 2026-12-10T05:53Z. Part of this signature may also include the corotating interaction region preceding a high speed stream from a coronal hole centered near latitude N20 which reached the central meridian on 2026-12-09.",
       "predictions": [
         {
           "predictedMethodName": "WSA-ENLIL + Cone (NASA M2M)",
@@ -78,8 +78,8 @@
           "predictedMaxKpUpperRange": 3.0,
           "predictedDstMin": null,
           "predictedDstMinTime": null,
-          "differenceInHrs": null,
-          "leadTimeInHrs": "74.88",
+          "differenceInHrs": "-2.55",
+          "leadTimeInHrs": "77.43",
           "predictionNote": "https://ccmc.gsfc.nasa.gov/DONKI/view/WSA-ENLIL/49970/1\nModel Inputs:\n2026-12-10T05:53:00-CME-001 with CME Analysis: Lon.=3.0, Lat.=-14.0, Speed=460.0, HalfAngle=18.0, Time21.5=2026-12-10T12:32Z\n\nModel Output:\n\nEarth Impact:\nEarth Shock Arrival Time = 2026-12-13T16:00Z (+- 7 hours)\n(kp)90=2\n(kp)180=3\n\nOther Location(s) Impact:\nEuropa Clipper with esitmated shock arrival time 2026-12-13T20:00Z\nJuice with esitmated shock arrival time 2026-12-13T04:00Z\nMars with esitmated shock arrival time 2026-12-15T15:00Z\nSolar Orbiter with esitmated shock arrival time 2026-12-12T18:00Z\n\nInner Planets Link = https://iswa.gsfc.nasa.gov/api/redirect?filename=20261210_123200_2.0_anim.tim-den.gif\nInner Planets Link = https://iswa.gsfc.nasa.gov/api/redirect?filename=20261210_123200_2.0_anim.tim-vel.gif\nInner Planets Link = https://iswa.gsfc.nasa.gov/api/redirect?filename=20261210_123200_2.0_anim.tim-den-Stereo_A.gif\nInner Planets Link = https://iswa.gsfc.nasa.gov/api/redirect?filename=20261210_123200_2.0_anim.tim-vel-Stereo_A.gif\nTimelines Link = https://iswa.gsfc.nasa.gov/api/redirect?filename=20261210_123200_2.0_ENLIL_CONE_timeline.gif\nTimelines Link = https://iswa.gsfc.nasa.gov/api/redirect?filename=20261210_123200_2.0_ENLIL_CONE_Kp_timeline.gif\nTimelines Link = https://iswa.gsfc.nasa.gov/api/redirect?filename=20261210_123200_2.0_ENLIL_CONE_STA_timeline.gif\nTimelines Link = https://iswa.gsfc.nasa.gov/api/redirect?filename=20261210_123200_2.0_ENLIL_CONE_Bepi_timeline.gif\nTimelines Link = https://iswa.gsfc.nasa.gov/api/redirect?filename=20261210_123200_2.0_ENLIL_CONE_Mars_timeline.gif\nTimelines Link = https://iswa.gsfc.nasa.gov/api/redirect?filename=20261210_123200_2.0_ENLIL_CONE_Merc_timeline.gif\nTimelines Link = https://iswa.gsfc.nasa.gov/api/redirect?filename=20261210_123200_2.0_ENLIL_CONE_SolO_timeline.gif\nTimelines Link = https://iswa.gsfc.nasa.gov/api/redirect?filename=20261210_123200_2.0_ENLIL_CONE_Juice_timeline.gif\nTimelines Link = https://iswa.gsfc.nasa.gov/api/redirect?filename=20261210_123200_2.0_ENLIL_CONE_Venus_timeline.gif\nTimelines Link = https://iswa.gsfc.nasa.gov/api/redirect?filename=20261210_123200_2.0_ENLIL_CONE_Osiris_timeline.gif\nTimelines Link = https://iswa.gsfc.nasa.gov/api/redirect?filename=20261210_123200_2.0_ENLIL_CONE_EuropaClippr_timeline.gif"
         },
         {
@@ -93,8 +93,8 @@
           "predictedMaxKpUpperRange": null,
           "predictedDstMin": null,
           "predictedDstMinTime": null,
-          "differenceInHrs": null,
-          "leadTimeInHrs": "60.43",
+          "differenceInHrs": "-11.30",
+          "leadTimeInHrs": "71.73",
           "predictionNote": "{\n    \"domain\": \"SH\",\n    \"status\": \"Run Complete\",\n    \"status_date\": \"2026-12-10T18:49:20+00:00\",\n    \"progress\": 100,\n    \"filesJSON\": \"https://ccmc.gsfc.nasa.gov/results/run_files.php?runnumber=Anthony_Iampietro_121026_SH_1&format=json\",\n    \"model\": \"OSPREI\",\n    \"modelVersion\": \"1\",\n    \"description\": \"CCMC ROR run for OSPREI 1 with RORID Anthony_Iampietro_121026_SH_1\",\n    \"runSubmissionTime\": \"2026-12-10T18:19:03+00:00\",\n    \"runExecutionStartTime\": \"2026-12-10T18:21:20+00:00\",\n    \"runPublicationTime\": \"2026-12-10T18:49:20+00:00\",\n    \"nprocs\": \"\",\n    \"simulationStartTime\": \"2026-12-10T12:32:00+00:00\",\n    \"simulationEndTime\": \"\",\n    \"outfreq\": \"\",\n    \"keywords\": \"M2M SWAO\",\n    \"inputParameters\": {\n        \"project_number\": \"\",\n        \"models\": \"IP\",\n        \"models_str\": \"IP\",\n        \"MagFile\": \"\",\n        \"nRuns\": \"1\",\n        \"satellite\": \"Earth\",\n        \"startdatetime\": \"2026-12-10 12:32\",\n        \"CMEr\": \"21.5\",\n        \"CMElat\": \"-14.0\",\n        \"CMElon\": \"3.0\",\n        \"CMEtilt\": \"-65\",\n        \"CMEvr\": \"460.0\",\n        \"CMEAW\": \"18.0\",\n        \"CMEdelAx\": \"0.75\",\n        \"CMEdelCS\": \"1\",\n        \"FRpol\": \"+1\",\n        \"FRafs\": \"+1\",\n        \"doPUP\": \"True\",\n        \"flagScales\": \"False\",\n        \"doMH\": \"False\"\n    }\n}"
         },
         {
@@ -108,8 +108,8 @@
           "predictedMaxKpUpperRange": 3.0,
           "predictedDstMin": null,
           "predictedDstMinTime": null,
-          "differenceInHrs": null,
-          "leadTimeInHrs": "44.80",
+          "differenceInHrs": "-6.93",
+          "leadTimeInHrs": "51.73",
           "predictionNote": "Auto-generated average of all methods forecast."
         },
         {
@@ -123,8 +123,8 @@
           "predictedMaxKpUpperRange": 3.0,
           "predictedDstMin": null,
           "predictedDstMinTime": null,
-          "differenceInHrs": null,
-          "leadTimeInHrs": "44.80",
+          "differenceInHrs": "-6.93",
+          "leadTimeInHrs": "51.73",
           "predictionNote": "Auto-generated median of all methods forecast."
         }
       ]
@@ -435,12 +435,12 @@
     {
       "cmeID": "2026-11-30T14:48:00-CME-001",
       "observedTime": "2026-11-30T14:48Z",
-      "noArrivalObserved": true,
-      "arrivalTime": null,
+      "noArrivalObserved": false,
+      "arrivalTime": "2026-12-03T06:25Z",
       "maxKP": null,
       "dstMin": null,
       "dstMinTime": null,
-      "cmeNote": "This CME is visible to the northwest in SOHO LASCO C2/C3 and GOES CCOR-1 imagery. This event is not seen in STEREO A COR2 due to a data gap starting at 2026-11-30T13:08Z. The source is an eruption with brightening centered near N20W18 starting around 2026-11-30T14:06Z seen in SDO AIA 131/171/193/304 and GOES SUVI 131/171/195/284/304 imagery. Preliminarily identified as a non-arrival.",
+      "cmeNote": "This CME is visible to the northwest in SOHO LASCO C2/C3 and GOES CCOR-1 imagery. This event is not seen in STEREO A COR2 due to a data gap starting at 2026-11-30T13:08Z. The source is an eruption with brightening centered near N20W18 starting around 2026-11-30T14:06Z seen in SDO AIA 131/171/193/304 and GOES SUVI 131/171/195/284/304 imagery. Minor CME arrival characterized by an increase in magnetic field components from approximately 5nT to 11nT. This is accompanied by an increase in solar wind speed from approximately 380 km/s to 425 km/s. An increase in density is also observed. There is no clear change in temperature.",
       "predictions": [
         {
           "predictedMethodName": "SIDC",
@@ -453,8 +453,8 @@
           "predictedMaxKpUpperRange": 6.0,
           "predictedDstMin": null,
           "predictedDstMinTime": null,
-          "differenceInHrs": null,
-          "leadTimeInHrs": "39.78",
+          "differenceInHrs": "-3.42",
+          "leadTimeInHrs": "43.20",
           "predictionNote": ":Issued: 2026 Dec 01 1231 UTC\n#--------------------------------------------------------------------#\n# DAILY BULLETIN ON SOLAR AND GEOMAGNETIC ACTIVITY from the SIDC     #\n# (RWC Belgium)                                                      #\n#--------------------------------------------------------------------#\nSIDC URSIGRAM 61201\nSIDC SOLAR BULLETIN 01 Dec 2026, 1230UT\nSIDC FORECAST\nSOLAR FLARES  : C-class flares expected, (probability >=50%) GEOMAGNETISM  : Quiet (A<20 and K<4) SOLAR PROTONS : Quiet PREDICTIONS FOR 01 Dec 2026  10CM FLUX: 101 / AP: 005 PREDICTIONS FOR 02 Dec 2026  10CM FLUX: 101 / AP: 007 PREDICTIONS FOR 03 Dec 2026  10CM FLUX: 100 / AP: 026\n\nSolar Active Regions and flaring: Solar flaring activity was very low over the past 24 hours. The X-ray flux was below C level. There are currently three numbered active regions on the solar disk, all with magnetic type beta. The solar flaring activity is expected to be low over the next 24 hours, with C-class flares very likely and a small chance for M-class flares.\n\nCoronal mass ejections: A filament eruption in the southeast quadrant was observed in AIA 304 data starting from 11:00 UTC on November 30. No associated Coronal Mass Ejection was observed in the available coronagraph imagery. A narrow CME (SIDC CME 745) was observed in LASCO/C2 and LASCO/C3 coronagraph imagery, lifting off from the northwest limb around 15:00 UTC on November 30. It is most likely associated with eruptive activity near SIDC Sunspot Group 1009 (NOAA AR 4583). A mild glancing blow may arrive at Earth in the UTC morning on December 03, but with low confidence. No other Earth-directed CMEs were observed in the available coronagraph imagery during the past 24 hours.\n\nCoronal holes: The equatorial, negative polarity coronal hole (returning SIDC Coronal Hole 149) has been crossing the central meridian since November 30.\n\nSolar wind: During the past 24 hours, the solar wind parameters (SOLAR-1 and ACE) reflected slow solar wind conditions. The solar wind speed decreased below 350 km/s. The interplanetary magnetic field was between 1 nT and 5 nT. The Bz component varied between -3 nT and 4 nT. The interplanetary magnetic field angle phi was predominantly in the positive sector. Slow solar wind conditions are expected over the next 24 hours.\n\nGeomagnetism: Geomagnetic conditions globally and locally were at quiet levels (NOAA Kp 1- to 2- , K Bel 1 to 2) during the past 24 hours. Quiet conditions are expected over the next 24 hours.\n\nProton flux levels: The greater than 10 MeV proton flux, as measured by GOES-18, was at nominal levels over the past 24 hours and is expected to remain so over the next 24 hours.\n\nElectron fluxes at GEO: The greater than 2 MeV electron flux measured by GOES 18 and GOES 19 was above the 1000 pfu threshold during the past 24 hours. The greater than 2 MeV electron flux is expected to exceed the 1000 pfu threshold over the next 24 hours. The 24-hour electron fluence was at moderate levels and it is expected to remain so over the next 24 hours.\n\n\nTODAY'S ESTIMATED ISN  : 052, BASED ON 07 STATIONS.\n\nSOLAR INDICES FOR 30 Nov 2026\nWOLF NUMBER CATANIA    : ///\n10CM SOLAR FLUX        : 102\nAK CHAMBON LA FORET    : 008\nAK WINGST              : 006\nESTIMATED AP           : 004\nESTIMATED ISN          : 048, BASED ON 22 STATIONS.\n\nNOTICEABLE EVENTS SUMMARY\nDAY BEGIN MAX  END  LOC    XRAY OP  10CM Catania/NOAA RADIO_BURST_TYPES\nNONE\nEND\n\nBT\n\n#--------------------------------------------------------------------#\n# Solar Influences Data analysis Center - RWC Belgium                #\n# Royal Observatory of Belgium                                       #"
         },
         {
@@ -468,8 +468,8 @@
           "predictedMaxKpUpperRange": 6.0,
           "predictedDstMin": null,
           "predictedDstMinTime": null,
-          "differenceInHrs": null,
-          "leadTimeInHrs": "37.58",
+          "differenceInHrs": "-3.42",
+          "leadTimeInHrs": "41.00",
           "predictionNote": "Auto-generated average of all methods forecast."
         },
         {
@@ -483,8 +483,8 @@
           "predictedMaxKpUpperRange": 6.0,
           "predictedDstMin": null,
           "predictedDstMinTime": null,
-          "differenceInHrs": null,
-          "leadTimeInHrs": "37.58",
+          "differenceInHrs": "-3.42",
+          "leadTimeInHrs": "41.00",
           "predictionNote": "Auto-generated median of all methods forecast."
         }
       ]
@@ -805,8 +805,8 @@
       ]
     }
   ],
-  "source": "https://ccmc.gsfc.nasa.gov/CMESB-Earth/WS/get/predictions?CMEtimeStart=2026-11-15&CMEtimeEnd=2026-12-16&closeOutCMEsOnly=false&skipNoArrivalObservedCMEs=false",
-  "retrievedAt": "2026-12-15T16:46:20.341031+00:00",
-  "windowStart": "2026-11-15",
-  "windowEnd": "2026-12-16"
+  "source": "https://ccmc.gsfc.nasa.gov/CMESB-Earth/WS/get/predictions?CMEtimeStart=2026-11-16&CMEtimeEnd=2026-12-17&closeOutCMEsOnly=false&skipNoArrivalObservedCMEs=false",
+  "retrievedAt": "2026-12-16T08:03:15.833479+00:00",
+  "windowStart": "2026-11-16",
+  "windowEnd": "2026-12-17"
 }

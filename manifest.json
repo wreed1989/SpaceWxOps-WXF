@@ -1,47 +1,71 @@
 {
   "schemaVersion": "ops-delivery-1",
-  "checkedAt": "2026-12-16T18:56:21.556078+00:00",
+  "checkedAt": "2026-12-17T00:57:14.911581+00:00",
   "products": {
     "scoreboard": {
       "status": "available",
       "events": 12,
-      "retrievedAt": "2026-12-16T18:56:21.698506+00:00",
+      "retrievedAt": "2026-12-17T00:57:15.140608+00:00",
       "attempts": []
     },
     "refm": {
       "status": "available",
-      "issuedAt": "2026-12-16T00:14:00+00:00"
-    },
-    "m2mAnimation": {
-      "path": "m2m-animation.gif",
-      "sourceURL": "https://iswa.ccmc.gsfc.nasa.gov/iswa_data_tree/model/heliosphere/wsa-enlil-cone/animation-cme-velocity/2026/12/20261211_210100_2.0_anim.tim-vel.gif",
-      "retrievedAt": "2026-12-16T18:56:22.197318+00:00",
-      "httpLastModified": "Fri, 11 Dec 2026 19:11:54 GMT",
-      "sha256": "58ae826d2d8cabc4c59a72781b648bea059f064d9c64d8a9d6568609224896f8",
-      "bytes": 2300914,
-      "kind": "image",
-      "frames": 41,
-      "status": "available",
-      "submittedAt": "2026-12-11T19:12:00+00:00",
-      "event": "2026-12-11T15:48:00-CME-001",
-      "method": "WSA-ENLIL + Cone (NASA M2M)"
+      "issuedAt": "2026-12-17T00:14:00+00:00"
     },
     "huxtAnimation": {
       "path": "huxt-animation.mp4",
       "sourceURL": "https://swxforecastlab.s3.eu-west-2.amazonaws.com/WSA_DONKI_huxt_animation_latest.mp4",
-      "retrievedAt": "2026-12-16T18:56:22.517708+00:00",
-      "httpLastModified": "Wed, 16 Dec 2026 13:00:05 GMT",
-      "sha256": "1f69cae572111619d2542e5904409439a38bf634182f0f97cd8be47d6ad83b5f",
-      "bytes": 935379,
+      "retrievedAt": "2026-12-17T00:57:16.074666+00:00",
+      "httpLastModified": "Wed, 16 Dec 2026 19:00:06 GMT",
+      "sha256": "a40aab3e6905ba0bf07121e8e91796519ca60936d9b1f77ce4e8c72eea9c34f6",
+      "bytes": 930785,
       "kind": "video",
       "frames": null,
       "status": "available",
       "issueTimeSource": "Read model times on provider animation"
     },
+    "m2mAnimation": {
+      "status": "unavailable",
+      "attempts": [
+        {
+          "url": "https://iswa.gsfc.nasa.gov/api/redirect?filename=20261211_210100_2.0_anim.tim-vel.gif",
+          "error": "HTTPSConnectionPool(host='iswa.gsfc.nasa.gov', port=443): Max retries exceeded with url: /api/redirect?filename=20261211"
+        },
+        {
+          "url": "https://iswa.gsfc.nasa.gov/api/redirect?filename=20261211_210100_2.0_anim.tim-vel-Stereo_A.gif",
+          "error": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
+        },
+        {
+          "url": "https://iswa.gsfc.nasa.gov/api/redirect?filename=20261211_210100_2.0_anim.tim-den.gif",
+          "error": "HTTPSConnectionPool(host='iswa.gsfc.nasa.gov', port=443): Max retries exceeded with url: /api/redirect?filename=20261211"
+        },
+        {
+          "url": "https://iswa.gsfc.nasa.gov/api/redirect?filename=20261211_210100_2.0_anim.tim-den-Stereo_A.gif",
+          "error": "HTTPSConnectionPool(host='iswa.ccmc.gsfc.nasa.gov', port=443): Max retries exceeded with url: /iswa_data_tree/model/heli"
+        },
+        {
+          "url": "https://iswa.gsfc.nasa.gov/api/redirect?filename=20261211_210100_2.0_ENLIL_CONE_timeline.gif",
+          "error": "HTTPSConnectionPool(host='iswa.ccmc.gsfc.nasa.gov', port=443): Max retries exceeded with url: /iswa_data_tree/model/heli"
+        },
+        {
+          "url": "https://iswa.gsfc.nasa.gov/api/redirect?filename=20261211_210100_2.0_ENLIL_CONE_Venus_timeline.gif",
+          "error": "Not animated"
+        },
+        {
+          "url": "https://iswa.gsfc.nasa.gov/api/redirect?filename=20261211_210100_2.0_ENLIL_CONE_SolO_timeline.gif",
+          "error": "Not animated"
+        },
+        {
+          "url": "https://iswa.gsfc.nasa.gov/api/redirect?filename=20261211_210100_2.0_ENLIL_CONE_STA_timeline.gif",
+          "error": "Not animated"
+        }
+      ],
+      "reason": "No readable animated run linked by an eligible NASA submission"
+    },
     "electron-fluence.json": {
       "status": "experimental",
-      "issuedAt": "2026-12-16T18:56:21.006508+00:00",
-      "dataAsOf": "2026-12-16T18:00:00+00:00",
+      "issuedAt": "2026-12-17T00:57:14.277751+00:00",
+      "dataAsOf": "2026-12-17T00:00:00+00:00",
       "modelSHA256": "929c5ee2a3d24db0838a4d389ae996d165bcf1c54dbedc9719ac38c82f241732"
     }
   }

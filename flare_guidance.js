@@ -130,8 +130,8 @@ window.FLARE_GUIDANCE_PAYLOAD = {
     {
       "id": "AR14592",
       "label": "AR 14592",
-      "location": "N18E11",
-      "mcintosh": "HRX",
+      "location": "N18W04",
+      "mcintosh": "",
       "quality": {
         "level": "research",
         "message": "SHARP NRT record age 3.0 h; single-region HARP; |LON_FWT|=16.1°"
@@ -146,8 +146,8 @@ window.FLARE_GUIDANCE_PAYLOAD = {
           "component_id": "HARP14292"
         },
         "swpc": {
-          "m1": 1.0,
-          "x1": 1.0,
+          "m1": 0.0,
+          "x1": 0.0,
           "source": "NOAA/SWPC numbered-region flare forecast",
           "quality": "official-operational",
           "method": "official_swpc"
@@ -163,8 +163,8 @@ window.FLARE_GUIDANCE_PAYLOAD = {
     {
       "id": "AR14593",
       "label": "AR 14593",
-      "location": "S18E43",
-      "mcintosh": "DRO",
+      "location": "S17E30",
+      "mcintosh": "",
       "quality": {
         "level": "research",
         "message": "SHARP NRT record age 3.0 h; single-region HARP; |LON_FWT|=47.7°"
@@ -179,8 +179,8 @@ window.FLARE_GUIDANCE_PAYLOAD = {
           "component_id": "HARP14298"
         },
         "swpc": {
-          "m1": 1.0,
-          "x1": 1.0,
+          "m1": 0.0,
+          "x1": 0.0,
           "source": "NOAA/SWPC numbered-region flare forecast",
           "quality": "official-operational",
           "method": "official_swpc"
@@ -195,7 +195,7 @@ window.FLARE_GUIDANCE_PAYLOAD = {
     }
   ],
   "external_sources": {
-    "generated_at": "2026-12-17T01:48:27Z",
+    "generated_at": "2026-12-17T03:20:49Z",
     "script_version": "1.0.0",
     "sidc_direct": {
       "ok": true,
@@ -740,7 +740,7 @@ window.FLARE_GUIDANCE_PAYLOAD = {
     "flarecast": {
       "ok": false,
       "url": "https://api.flarecast.eu/api/prediction/flarecast_latest.xml",
-      "detail": "ConnectTimeout: HTTPSConnectionPool(host='api.flarecast.eu', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='api.flarecast.eu', port=443) at 0x7eac293ef250>, 'Connection to api.flarecast.eu timed out. (connect timeout=30)'))"
+      "detail": "ConnectTimeout: HTTPSConnectionPool(host='api.flarecast.eu', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='api.flarecast.eu', port=443) at 0x7bc46fbef250>, 'Connection to api.flarecast.eu timed out. (connect timeout=30)'))"
     },
     "swpc": {
       "ok": true,

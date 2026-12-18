@@ -1,24 +1,24 @@
 {
   "schemaVersion": "ops-delivery-1",
-  "checkedAt": "2026-12-17T23:37:40.875523+00:00",
+  "checkedAt": "2026-12-18T05:11:13.477227+00:00",
   "products": {
     "scoreboard": {
       "status": "available",
       "events": 13,
-      "retrievedAt": "2026-12-17T23:37:41.293868+00:00",
+      "retrievedAt": "2026-12-18T05:11:13.907492+00:00",
       "attempts": []
     },
     "refm": {
       "status": "available",
-      "issuedAt": "2026-12-17T00:14:00+00:00"
+      "issuedAt": "2026-12-18T00:14:00+00:00"
     },
     "huxtAnimation": {
       "path": "huxt-animation.mp4",
       "sourceURL": "https://swxforecastlab.s3.eu-west-2.amazonaws.com/WSA_DONKI_huxt_animation_latest.mp4",
-      "retrievedAt": "2026-12-17T23:37:42.431208+00:00",
-      "httpLastModified": "Thu, 17 Dec 2026 19:00:06 GMT",
-      "sha256": "189c1688297597a63b9732248712d84161f195c0a1c0df964c6ad5acdffa270b",
-      "bytes": 926597,
+      "retrievedAt": "2026-12-18T05:11:14.961865+00:00",
+      "httpLastModified": "Fri, 18 Dec 2026 01:00:06 GMT",
+      "sha256": "b33f9ae0346d28440789bab2bc244cdf1c6ad70d969dd5b21aefaf1423e0a647",
+      "bytes": 917248,
       "kind": "video",
       "frames": null,
       "status": "available",
@@ -27,7 +27,7 @@
     "m2mAnimation": {
       "path": "m2m-animation.gif",
       "sourceURL": "https://iswa.ccmc.gsfc.nasa.gov/iswa_data_tree/model/heliosphere/wsa-enlil-cone/animation-cme-velocity/2026/12/20261217_123000_2.0_anim.tim-vel.gif",
-      "retrievedAt": "2026-12-17T23:37:42.434149+00:00",
+      "retrievedAt": "2026-12-18T05:11:15.088069+00:00",
       "httpLastModified": "Thu, 17 Dec 2026 12:51:08 GMT",
       "sha256": "23efc5da96b8f9616b89139a0773663eeb6a09149c7fb3a41d0652517eae8d32",
       "bytes": 2288625,
@@ -40,8 +40,8 @@
     },
     "electron-fluence.json": {
       "status": "experimental",
-      "issuedAt": "2026-12-17T23:37:40.374779+00:00",
-      "dataAsOf": "2026-12-17T23:00:00+00:00",
+      "issuedAt": "2026-12-18T05:11:12.780972+00:00",
+      "dataAsOf": "2026-12-18T05:00:00+00:00",
       "modelSHA256": "929c5ee2a3d24db0838a4d389ae996d165bcf1c54dbedc9719ac38c82f241732"
     }
   }

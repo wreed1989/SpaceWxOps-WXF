@@ -56,34 +56,64 @@
           "predictionNote": "{\n  \"domain\": \"SH\",\n  \"status\": \"Run Complete\",\n  \"status_date\": \"2026-12-17T17:37:21+00:00\",\n  \"progress\": 100,\n  \"filesJSON\": \"https://ccmc.gsfc.nasa.gov/results/run_files.php?runnumber=M2M_SWAO_121726_SH_1&format=json\",\n  \"model\": \"OSPREI\",\n  \"modelVersion\": \"1\",\n  \"description\": \"CCMC ROR run for OSPREI 1 with RORID M2M_SWAO_121726_SH_1\",\n  \"runSubmissionTime\": \"2026-12-17T17:13:38+00:00\",\n  \"runExecutionStartTime\": \"2026-12-17T17:28:55+00:00\",\n  \"runPublicationTime\": \"2026-12-17T17:37:21+00:00\",\n  \"nprocs\": \"\",\n  \"simulationStartTime\": \"2026-12-17T12:30:00+00:00\",\n  \"simulationEndTime\": \"\",\n  \"outfreq\": \"\",\n  \"keywords\": \"SWAO_20261217T0253Z\",\n  \"inputParameters\": {\n    \"project_number\": \"\",\n    \"models\": \"IP\",\n    \"models_str\": \"IP\",\n    \"MagFile\": \"\",\n    \"nRuns\": \"50\",\n    \"satellite\": \"Earth\",\n    \"startdatetime\": \"2026-12-17 12:30\",\n    \"CMEr\": \"21.5\",\n    \"CMElat\": \"9\",\n    \"CMElon\": \"356\",\n    \"CMEtilt\": \"-67\",\n    \"CMEvr\": \"390\",\n    \"CMEAW\": \"30\",\n    \"CMEdelAx\": \"0.75\",\n    \"CMEdelCS\": \"1\",\n    \"FRpol\": \"-1\",\n    \"FRafs\": \"-1\",\n    \"doPUP\": \"True\",\n    \"flagScales\": \"False\",\n    \"doMH\": \"False\",\n    \"delta_CMElat\": \"10\",\n    \"delta_CMElon\": \"10\",\n    \"delta_CMEtilt\": \"10\",\n    \"delta_CMEvr\": \"100\",\n    \"delta_CMEAW\": \"5\"\n  }\n}"
         },
         {
-          "predictedMethodName": "Average of all Methods",
-          "submissionTime": "2026-12-17T18:00Z",
-          "predictedArrivalTime": "2026-12-20T18:29Z",
-          "uncertaintyMinusInHrs": null,
-          "uncertaintyPlusInHrs": null,
-          "confidenceInPercentage": 90.0,
-          "predictedMaxKpLowerRange": 3.0,
-          "predictedMaxKpUpperRange": 4.5,
+          "predictedMethodName": "WSA-ENLIL + Cone (BoM)",
+          "submissionTime": "2026-12-18T00:48Z",
+          "predictedArrivalTime": "2026-12-20T16:00Z",
+          "uncertaintyMinusInHrs": 10.0,
+          "uncertaintyPlusInHrs": 10.0,
+          "confidenceInPercentage": null,
+          "predictedMaxKpLowerRange": 4.0,
+          "predictedMaxKpUpperRange": 5.0,
           "predictedDstMin": null,
           "predictedDstMinTime": null,
           "differenceInHrs": null,
-          "leadTimeInHrs": "72.48",
+          "leadTimeInHrs": "63.20",
+          "predictionNote": "BoM ENLIL settings: \nENLIL version: 2.7\nGrid: 256x30x90\nResolution: low\nAmbient settings: a5b1 -sa1\nWSA version: 2.2\nGONG: mrbqs\n\nCME input parameters\nTime at 21.5Rs boundary: 2026-12-17 14:39\nRadial velocity (km/s): 298\nLongitude (deg): 3E\nLatitude (deg): 8\nHalf-angular width (deg): 29"
+        },
+        {
+          "predictedMethodName": "Average of all Methods",
+          "submissionTime": "2026-12-18T01:44Z",
+          "predictedArrivalTime": "2026-12-20T05:01Z",
+          "uncertaintyMinusInHrs": null,
+          "uncertaintyPlusInHrs": null,
+          "confidenceInPercentage": 90.0,
+          "predictedMaxKpLowerRange": 3.33333,
+          "predictedMaxKpUpperRange": 4.66667,
+          "predictedDstMin": null,
+          "predictedDstMinTime": null,
+          "differenceInHrs": null,
+          "leadTimeInHrs": "51.28",
           "predictionNote": "Auto-generated average of all methods forecast."
         },
         {
           "predictedMethodName": "Median of all Methods",
-          "submissionTime": "2026-12-17T18:00Z",
+          "submissionTime": "2026-12-18T01:44Z",
           "predictedArrivalTime": "2026-12-20T15:27Z",
           "uncertaintyMinusInHrs": null,
           "uncertaintyPlusInHrs": null,
           "confidenceInPercentage": 90.0,
           "predictedMaxKpLowerRange": 3.0,
-          "predictedMaxKpUpperRange": 4.5,
+          "predictedMaxKpUpperRange": 5.0,
           "predictedDstMin": null,
           "predictedDstMinTime": null,
           "differenceInHrs": null,
-          "leadTimeInHrs": "69.45",
+          "leadTimeInHrs": "61.72",
           "predictionNote": "Auto-generated median of all methods forecast."
+        },
+        {
+          "predictedMethodName": "WSA-ENLIL + Cone (KSWC)",
+          "submissionTime": "2026-12-18T01:44Z",
+          "predictedArrivalTime": "2026-12-18T01:40Z",
+          "uncertaintyMinusInHrs": null,
+          "uncertaintyPlusInHrs": 0.0,
+          "confidenceInPercentage": null,
+          "predictedMaxKpLowerRange": null,
+          "predictedMaxKpUpperRange": null,
+          "predictedDstMin": null,
+          "predictedDstMinTime": null,
+          "differenceInHrs": null,
+          "leadTimeInHrs": "-0.07",
+          "predictionNote": "KSWC ENLIL settings:\nENLIL version: 2.7e\nResolution: low (256x30x90)\nAmbient settings: a5b1\nWSA version: 2.2\n\n\nCME input parameters\nTime at 21.5Rs boundary:\nRadial velocity (km/s): 347.28\nLongitude (deg): -4.5\nLatitude (deg): 11.9\nHalf-angular width (deg): 30.5\n\nNotes:"
         }
       ]
     },
@@ -892,8 +922,8 @@
       ]
     }
   ],
-  "source": "https://ccmc.gsfc.nasa.gov/CMESB-Earth/WS/get/predictions?CMEtimeStart=2026-11-17&CMEtimeEnd=2026-12-18&closeOutCMEsOnly=false&skipNoArrivalObservedCMEs=false",
-  "retrievedAt": "2026-12-17T23:37:41.293868+00:00",
-  "windowStart": "2026-11-17",
-  "windowEnd": "2026-12-18"
+  "source": "https://ccmc.gsfc.nasa.gov/CMESB-Earth/WS/get/predictions?CMEtimeStart=2026-11-18&CMEtimeEnd=2026-12-19&closeOutCMEsOnly=false&skipNoArrivalObservedCMEs=false",
+  "retrievedAt": "2026-12-18T05:11:13.907492+00:00",
+  "windowStart": "2026-11-18",
+  "windowEnd": "2026-12-19"
 }

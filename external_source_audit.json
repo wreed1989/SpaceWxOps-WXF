@@ -1,13 +1,15 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-19T02:26:00Z",
+  "updated_at": "2026-12-19T05:18:07Z",
   "forecast_issued": "2026-12-18T21:00:00Z",
   "forecast_valid_start": "2026-12-19T00:00:00Z",
   "forecast_valid_end": "2026-12-20T00:00:00Z",
   "summary": {
-    "available": 0,
-    "unavailable": 17,
-    "available_providers": [],
+    "available": 1,
+    "unavailable": 16,
+    "available_providers": [
+      "sidc"
+    ],
     "unavailable_providers": [
       "ccmc_aeffort",
       "ccmc_amos",
@@ -24,25 +26,24 @@
       "flarecast",
       "inaf_oact",
       "metoffice",
-      "njit_solarflarenet",
-      "sidc"
+      "njit_solarflarenet"
     ]
   },
   "providers": {
     "sidc": {
       "key": "sidc",
       "label": "SIDC Operator",
-      "state": "unavailable",
-      "last_checked": "2026-12-19T02:26:00Z",
+      "state": "available",
+      "last_checked": "2026-12-19T05:18:07Z",
       "status_key": "sidc_direct",
-      "detail": "ConnectionError: HTTPSConnectionPool(host='www.sidc.be', port=443): Max retries exceeded with url: /WMO/FlareForecast.php (Caused by ProtocolError('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer')))",
+      "detail": "Current overlapping probability accepted",
       "dataset_ids": [
         "SIDC_Operator_FULLDISK"
       ],
       "first_seen_at": "2026-08-23T15:53:05Z",
-      "since": "2026-12-19T02:26:00Z",
-      "last_changed_at": "2026-12-19T02:26:00Z",
-      "last_available_at": "2026-12-19T01:27:08Z",
+      "since": "2026-12-19T05:18:07Z",
+      "last_changed_at": "2026-12-19T05:18:07Z",
+      "last_available_at": "2026-12-19T05:18:07Z",
       "latest_forecast": {
         "m1": 0.0,
         "x1": 0.0,
@@ -69,6 +70,15 @@
           "from": "available",
           "to": "unavailable",
           "detail": "ConnectionError: HTTPSConnectionPool(host='www.sidc.be', port=443): Max retries exceeded with url: /WMO/FlareForecast.php (Caused by ProtocolError('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer')))"
+        },
+        {
+          "at": "2026-12-19T05:18:07Z",
+          "provider": "sidc",
+          "label": "SIDC Operator",
+          "event": "resumed",
+          "from": "unavailable",
+          "to": "available",
+          "detail": "Current overlapping probability accepted"
         }
       ],
       "last_unavailable_at": "2026-12-19T02:26:00Z"
@@ -77,7 +87,7 @@
       "key": "metoffice",
       "label": "Met Office (MOSWOC)",
       "state": "unavailable",
-      "last_checked": "2026-12-19T02:26:00Z",
+      "last_checked": "2026-12-19T05:18:07Z",
       "status_key": "ccmc_metoffice",
       "detail": "No records in query window",
       "dataset_ids": [
@@ -86,7 +96,7 @@
       "first_seen_at": "2026-08-23T15:53:05Z",
       "since": "2026-08-23T15:53:05Z",
       "last_changed_at": "2026-08-23T15:53:05Z",
-      "last_unavailable_at": "2026-12-19T02:26:00Z",
+      "last_unavailable_at": "2026-12-19T05:18:07Z",
       "transitions": [
         {
           "at": "2026-08-23T15:53:05Z",
@@ -103,7 +113,7 @@
       "key": "ccmc_amos",
       "label": "CCMC AMOS",
       "state": "unavailable",
-      "last_checked": "2026-12-19T02:26:00Z",
+      "last_checked": "2026-12-19T05:18:07Z",
       "status_key": "ccmc_ccmc_amos",
       "detail": "No records in query window",
       "dataset_ids": [
@@ -112,7 +122,7 @@
       "first_seen_at": "2026-08-23T15:53:05Z",
       "since": "2026-12-11T10:58:28Z",
       "last_changed_at": "2026-12-11T10:58:28Z",
-      "last_unavailable_at": "2026-12-19T02:26:00Z",
+      "last_unavailable_at": "2026-12-19T05:18:07Z",
       "transitions": [
         {
           "at": "2026-08-23T15:53:05Z",
@@ -984,7 +994,7 @@
       "key": "ccmc_asap",
       "label": "CCMC ASAP",
       "state": "unavailable",
-      "last_checked": "2026-12-19T02:26:00Z",
+      "last_checked": "2026-12-19T05:18:07Z",
       "status_key": "ccmc_ccmc_asap",
       "detail": "No records in query window",
       "dataset_ids": [
@@ -993,7 +1003,7 @@
       "first_seen_at": "2026-08-23T15:53:05Z",
       "since": "2026-08-23T15:53:05Z",
       "last_changed_at": "2026-08-23T15:53:05Z",
-      "last_unavailable_at": "2026-12-19T02:26:00Z",
+      "last_unavailable_at": "2026-12-19T05:18:07Z",
       "transitions": [
         {
           "at": "2026-08-23T15:53:05Z",
@@ -1010,7 +1020,7 @@
       "key": "ccmc_assa24",
       "label": "CCMC ASSA 24H",
       "state": "unavailable",
-      "last_checked": "2026-12-19T02:26:00Z",
+      "last_checked": "2026-12-19T05:18:07Z",
       "status_key": "ccmc_ccmc_assa24",
       "detail": "No records in query window",
       "dataset_ids": [
@@ -1019,7 +1029,7 @@
       "first_seen_at": "2026-08-23T15:53:05Z",
       "since": "2026-12-12T11:13:39Z",
       "last_changed_at": "2026-12-12T11:13:39Z",
-      "last_unavailable_at": "2026-12-19T02:26:00Z",
+      "last_unavailable_at": "2026-12-19T05:18:07Z",
       "transitions": [
         {
           "at": "2026-08-23T15:53:05Z",
@@ -1081,7 +1091,7 @@
       "key": "ccmc_assa",
       "label": "CCMC ASSA",
       "state": "unavailable",
-      "last_checked": "2026-12-19T02:26:00Z",
+      "last_checked": "2026-12-19T05:18:07Z",
       "status_key": "ccmc_ccmc_assa",
       "detail": "No records in query window",
       "dataset_ids": [
@@ -1090,7 +1100,7 @@
       "first_seen_at": "2026-08-23T15:53:05Z",
       "since": "2026-12-11T10:58:28Z",
       "last_changed_at": "2026-12-11T10:58:28Z",
-      "last_unavailable_at": "2026-12-19T02:26:00Z",
+      "last_unavailable_at": "2026-12-19T05:18:07Z",
       "transitions": [
         {
           "at": "2026-08-23T15:53:05Z",
@@ -1152,7 +1162,7 @@
       "key": "ccmc_bom",
       "label": "BoM Flarecast",
       "state": "unavailable",
-      "last_checked": "2026-12-19T02:26:00Z",
+      "last_checked": "2026-12-19T05:18:07Z",
       "status_key": "ccmc_ccmc_bom",
       "detail": "No records in query window",
       "dataset_ids": [
@@ -1161,7 +1171,7 @@
       "first_seen_at": "2026-08-23T15:53:05Z",
       "since": "2026-08-23T15:53:05Z",
       "last_changed_at": "2026-08-23T15:53:05Z",
-      "last_unavailable_at": "2026-12-19T02:26:00Z",
+      "last_unavailable_at": "2026-12-19T05:18:07Z",
       "transitions": [
         {
           "at": "2026-08-23T15:53:05Z",
@@ -1178,7 +1188,7 @@
       "key": "ccmc_mag4_fe",
       "label": "NASA MAG4 Free Energy",
       "state": "unavailable",
-      "last_checked": "2026-12-19T02:26:00Z",
+      "last_checked": "2026-12-19T05:18:07Z",
       "status_key": "ccmc_ccmc_mag4_fe",
       "detail": "No records in query window",
       "dataset_ids": [
@@ -1187,7 +1197,7 @@
       "first_seen_at": "2026-08-23T15:53:05Z",
       "since": "2026-08-23T15:53:05Z",
       "last_changed_at": "2026-08-23T15:53:05Z",
-      "last_unavailable_at": "2026-12-19T02:26:00Z",
+      "last_unavailable_at": "2026-12-19T05:18:07Z",
       "transitions": [
         {
           "at": "2026-08-23T15:53:05Z",
@@ -1204,7 +1214,7 @@
       "key": "ccmc_mag4",
       "label": "NASA MAG4",
       "state": "unavailable",
-      "last_checked": "2026-12-19T02:26:00Z",
+      "last_checked": "2026-12-19T05:18:07Z",
       "status_key": "ccmc_ccmc_mag4",
       "detail": "No records in query window",
       "dataset_ids": [
@@ -1213,7 +1223,7 @@
       "first_seen_at": "2026-08-23T15:53:05Z",
       "since": "2026-08-23T15:53:05Z",
       "last_changed_at": "2026-08-23T15:53:05Z",
-      "last_unavailable_at": "2026-12-19T02:26:00Z",
+      "last_unavailable_at": "2026-12-19T05:18:07Z",
       "transitions": [
         {
           "at": "2026-08-23T15:53:05Z",
@@ -1230,7 +1240,7 @@
       "key": "ccmc_magpy_los",
       "label": "CCMC MagPy HMI LOS",
       "state": "unavailable",
-      "last_checked": "2026-12-19T02:26:00Z",
+      "last_checked": "2026-12-19T05:18:07Z",
       "status_key": "ccmc_ccmc_magpy_los",
       "detail": "No records in query window",
       "dataset_ids": [
@@ -1239,7 +1249,7 @@
       "first_seen_at": "2026-08-23T15:53:05Z",
       "since": "2026-12-12T11:13:39Z",
       "last_changed_at": "2026-12-12T11:13:39Z",
-      "last_unavailable_at": "2026-12-19T02:26:00Z",
+      "last_unavailable_at": "2026-12-19T05:18:07Z",
       "transitions": [
         {
           "at": "2026-08-23T15:53:05Z",
@@ -1374,7 +1384,7 @@
       "key": "ccmc_magpy",
       "label": "CCMC MagPy SHARP",
       "state": "unavailable",
-      "last_checked": "2026-12-19T02:26:00Z",
+      "last_checked": "2026-12-19T05:18:07Z",
       "status_key": "ccmc_ccmc_magpy",
       "detail": "No records in query window",
       "dataset_ids": [
@@ -1383,7 +1393,7 @@
       "first_seen_at": "2026-08-23T15:53:05Z",
       "since": "2026-12-12T11:13:39Z",
       "last_changed_at": "2026-12-12T11:13:39Z",
-      "last_unavailable_at": "2026-12-19T02:26:00Z",
+      "last_unavailable_at": "2026-12-19T05:18:07Z",
       "transitions": [
         {
           "at": "2026-08-23T15:53:05Z",
@@ -1428,7 +1438,7 @@
       "key": "ccmc_sps",
       "label": "CCMC SPS",
       "state": "unavailable",
-      "last_checked": "2026-12-19T02:26:00Z",
+      "last_checked": "2026-12-19T05:18:07Z",
       "status_key": "ccmc_ccmc_sps",
       "detail": "No records in query window",
       "dataset_ids": [
@@ -1437,7 +1447,7 @@
       "first_seen_at": "2026-08-23T15:53:05Z",
       "since": "2026-12-09T05:53:34Z",
       "last_changed_at": "2026-12-09T05:53:34Z",
-      "last_unavailable_at": "2026-12-19T02:26:00Z",
+      "last_unavailable_at": "2026-12-19T05:18:07Z",
       "transitions": [
         {
           "at": "2026-08-23T15:53:05Z",
@@ -1733,14 +1743,14 @@
       "key": "ccmc_daffs",
       "label": "CCMC DAFFS",
       "state": "unavailable",
-      "last_checked": "2026-12-19T02:26:00Z",
+      "last_checked": "2026-12-19T05:18:07Z",
       "status_key": "ccmc_ccmc_daffs",
       "detail": "No matching full-disk dataset in current CCMC catalog",
       "dataset_ids": [],
       "first_seen_at": "2026-08-23T15:53:05Z",
       "since": "2026-08-23T15:53:05Z",
       "last_changed_at": "2026-08-23T15:53:05Z",
-      "last_unavailable_at": "2026-12-19T02:26:00Z",
+      "last_unavailable_at": "2026-12-19T05:18:07Z",
       "transitions": [
         {
           "at": "2026-08-23T15:53:05Z",
@@ -1757,14 +1767,14 @@
       "key": "ccmc_aeffort",
       "label": "CCMC A-EFFort",
       "state": "unavailable",
-      "last_checked": "2026-12-19T02:26:00Z",
+      "last_checked": "2026-12-19T05:18:07Z",
       "status_key": "ccmc_ccmc_aeffort",
       "detail": "No matching full-disk dataset in current CCMC catalog",
       "dataset_ids": [],
       "first_seen_at": "2026-08-23T15:53:05Z",
       "since": "2026-08-23T15:53:05Z",
       "last_changed_at": "2026-08-23T15:53:05Z",
-      "last_unavailable_at": "2026-12-19T02:26:00Z",
+      "last_unavailable_at": "2026-12-19T05:18:07Z",
       "transitions": [
         {
           "at": "2026-08-23T15:53:05Z",
@@ -1781,14 +1791,14 @@
       "key": "flarecast",
       "label": "FLARECAST",
       "state": "unavailable",
-      "last_checked": "2026-12-19T02:26:00Z",
+      "last_checked": "2026-12-19T05:18:07Z",
       "status_key": "flarecast",
-      "detail": "ConnectTimeout: HTTPSConnectionPool(host='api.flarecast.eu', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='api.flarecast.eu', port=443) at 0x7f90da27bc50>, 'Connection to api.flarecast.eu timed out. (connect timeout=30)'))",
+      "detail": "ConnectTimeout: HTTPSConnectionPool(host='api.flarecast.eu', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='api.flarecast.eu', port=443) at 0x7fa5a3527250>, 'Connection to api.flarecast.eu timed out. (connect timeout=30)'))",
       "dataset_ids": [],
       "first_seen_at": "2026-08-23T15:53:05Z",
       "since": "2026-08-23T15:53:05Z",
       "last_changed_at": "2026-08-23T15:53:05Z",
-      "last_unavailable_at": "2026-12-19T02:26:00Z",
+      "last_unavailable_at": "2026-12-19T05:18:07Z",
       "transitions": [
         {
           "at": "2026-08-23T15:53:05Z",
@@ -1805,14 +1815,14 @@
       "key": "njit_solarflarenet",
       "label": "NJIT SolarFlareNet",
       "state": "unavailable",
-      "last_checked": "2026-12-19T02:26:00Z",
+      "last_checked": "2026-12-19T05:18:07Z",
       "status_key": "njit_solarflarenet",
       "detail": "The public SolarDB tool is retained in the wall's source inventory, but this workflow has no stable unauthenticated machine-readable endpoint from which to reproduce its current probabilities.",
       "dataset_ids": [],
       "first_seen_at": "2026-08-23T15:53:05Z",
       "since": "2026-08-23T15:53:05Z",
       "last_changed_at": "2026-08-23T15:53:05Z",
-      "last_unavailable_at": "2026-12-19T02:26:00Z",
+      "last_unavailable_at": "2026-12-19T05:18:07Z",
       "transitions": [
         {
           "at": "2026-08-23T15:53:05Z",
@@ -1829,14 +1839,14 @@
       "key": "inaf_oact",
       "label": "INAF-OACT",
       "state": "unavailable",
-      "last_checked": "2026-12-19T02:26:00Z",
+      "last_checked": "2026-12-19T05:18:07Z",
       "status_key": "inaf_oact",
       "detail": "The OACT web product is retained in the wall's source inventory, but no stable current machine-readable feed is configured.",
       "dataset_ids": [],
       "first_seen_at": "2026-08-23T15:53:05Z",
       "since": "2026-08-23T15:53:05Z",
       "last_changed_at": "2026-08-23T15:53:05Z",
-      "last_unavailable_at": "2026-12-19T02:26:00Z",
+      "last_unavailable_at": "2026-12-19T05:18:07Z",
       "transitions": [
         {
           "at": "2026-08-23T15:53:05Z",
@@ -3326,6 +3336,15 @@
       "from": "available",
       "to": "unavailable",
       "detail": "ConnectionError: HTTPSConnectionPool(host='www.sidc.be', port=443): Max retries exceeded with url: /WMO/FlareForecast.php (Caused by ProtocolError('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer')))"
+    },
+    {
+      "at": "2026-12-19T05:18:07Z",
+      "provider": "sidc",
+      "label": "SIDC Operator",
+      "event": "resumed",
+      "from": "unavailable",
+      "to": "available",
+      "detail": "Current overlapping probability accepted"
     }
   ]
 }

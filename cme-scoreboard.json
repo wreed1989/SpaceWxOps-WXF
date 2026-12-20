@@ -1,6 +1,63 @@
 {
   "rows": [
     {
+      "cmeID": "2026-12-19T17:00:00-CME-001",
+      "observedTime": "2026-12-19T17:00Z",
+      "noArrivalObserved": false,
+      "arrivalTime": null,
+      "maxKP": null,
+      "dstMin": null,
+      "dstMinTime": null,
+      "cmeNote": "Faint but clear loop (or rather a combination of two adjacent half-loops) seen to the WNW in SOHO LASCO C2/C3 and GOES CCOR-1, covered by a large data gap in STEREO A COR2. Its source is a western portion of the long filament which has been erupting in parts over the whole day. The eruption of this western portion of the filament is associated with a narrow dimming and relatively faint post-eruptive arcades centered very approximately around (N22W51) after the filament eruption, as seen in SDO AIA 193/304.",
+      "predictions": [
+        {
+          "predictedMethodName": "SIDC",
+          "submissionTime": "2026-12-20T13:19Z",
+          "predictedArrivalTime": "2026-12-23T09:00Z",
+          "uncertaintyMinusInHrs": 12.0,
+          "uncertaintyPlusInHrs": 12.0,
+          "confidenceInPercentage": 45.0,
+          "predictedMaxKpLowerRange": 3.0,
+          "predictedMaxKpUpperRange": 5.0,
+          "predictedDstMin": null,
+          "predictedDstMinTime": null,
+          "differenceInHrs": null,
+          "leadTimeInHrs": "67.68",
+          "predictionNote": "#--------------------------------------------------------------------#\n# DAILY BULLETIN ON SOLAR AND GEOMAGNETIC ACTIVITY from the SIDC     #\n# (RWC Belgium)                                                      #\n#--------------------------------------------------------------------#\nSIDC URSIGRAM 61220\nSIDC SOLAR BULLETIN 20 Dec 2026, 1236UT\nSIDC FORECAST\nSOLAR FLARES  : Quiet conditions (<50% probability of C-class flares) GEOMAGNETISM  : Quiet (A<20 and K<4) SOLAR PROTONS : Quiet PREDICTIONS FOR 20 Dec 2026  10CM FLUX: 083 / AP: 008 PREDICTIONS FOR 21 Dec 2026  10CM FLUX: 081 / AP: 008 PREDICTIONS FOR 22 Dec 2026  10CM FLUX: 079 / AP: 007\n\n...\n\nCoronal mass ejections: A Coronal Mass Ejection (CME) (SIDC CME 755) was observed in LASCO-C2 data at 16:12 UTC on December 19, with an estimated projected speed of 304 km/s. The CME is associated with a filament eruption seen in SDO/AIA 304 at 10:44 UTC on December 19 in the northwest quadrant of the Sun. Preliminary analysis shows that the CME will probably arrive at late on December 24.\n\n..."
+        },
+        {
+          "predictedMethodName": "Average of all Methods",
+          "submissionTime": "2026-12-20T16:11Z",
+          "predictedArrivalTime": "2026-12-23T09:00Z",
+          "uncertaintyMinusInHrs": null,
+          "uncertaintyPlusInHrs": null,
+          "confidenceInPercentage": 45.0,
+          "predictedMaxKpLowerRange": 3.0,
+          "predictedMaxKpUpperRange": 5.0,
+          "predictedDstMin": null,
+          "predictedDstMinTime": null,
+          "differenceInHrs": null,
+          "leadTimeInHrs": "64.82",
+          "predictionNote": "Auto-generated average of all methods forecast."
+        },
+        {
+          "predictedMethodName": "Median of all Methods",
+          "submissionTime": "2026-12-20T16:11Z",
+          "predictedArrivalTime": "2026-12-23T09:00Z",
+          "uncertaintyMinusInHrs": null,
+          "uncertaintyPlusInHrs": null,
+          "confidenceInPercentage": 45.0,
+          "predictedMaxKpLowerRange": 3.0,
+          "predictedMaxKpUpperRange": 5.0,
+          "predictedDstMin": null,
+          "predictedDstMinTime": null,
+          "differenceInHrs": null,
+          "leadTimeInHrs": "64.82",
+          "predictionNote": "Auto-generated median of all methods forecast."
+        }
+      ]
+    },
+    {
       "cmeID": "2026-12-17T02:53:00-CME-001",
       "observedTime": "2026-12-17T02:53Z",
       "noArrivalObserved": false,
@@ -851,7 +908,7 @@
     }
   ],
   "source": "https://ccmc.gsfc.nasa.gov/CMESB-Earth/WS/get/predictions?CMEtimeStart=2026-11-20&CMEtimeEnd=2026-12-21&closeOutCMEsOnly=false&skipNoArrivalObservedCMEs=false",
-  "retrievedAt": "2026-12-20T12:08:09.826256+00:00",
+  "retrievedAt": "2026-12-20T17:16:35.766154+00:00",
   "windowStart": "2026-11-20",
   "windowEnd": "2026-12-21"
 }

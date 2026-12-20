@@ -123,16 +123,6 @@
           "issued": "2026-12-19T22:00:00+00:00",
           "valid_start": "2026-12-20T00:00:00+00:00",
           "valid_end": "2026-12-21T00:00:00+00:00"
-        },
-        "sidc": {
-          "m1": 0.0,
-          "x1": 0.0,
-          "source": "SIDC 24-hour Global Flare Forecast",
-          "quality": "published-comparison",
-          "issued": "2026-12-19T12:31:06Z",
-          "valid_start": "2026-12-19T12:31:06Z",
-          "valid_end": "2026-12-20T12:31:06Z",
-          "note": "Human-operator-moderated global forecast published by SIDC."
         }
       }
     },
@@ -268,14 +258,12 @@
     }
   ],
   "external_sources": {
-    "generated_at": "2026-12-20T05:04:47Z",
+    "generated_at": "2026-12-20T17:21:44Z",
     "script_version": "1.0.0",
     "sidc_direct": {
-      "ok": true,
+      "ok": false,
       "url": "https://www.sidc.be/WMO/FlareForecast.php",
-      "issued": "2026-12-19T12:31:06Z",
-      "m1": 0.0,
-      "x1": 0.0
+      "detail": "ConnectionError: HTTPSConnectionPool(host='www.sidc.be', port=443): Max retries exceeded with url: /WMO/FlareForecast.php (Caused by ProtocolError('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer')))"
     },
     "ccmc_catalog": {
       "ok": true,
@@ -813,7 +801,7 @@
     "flarecast": {
       "ok": false,
       "url": "https://api.flarecast.eu/api/prediction/flarecast_latest.xml",
-      "detail": "ConnectTimeout: HTTPSConnectionPool(host='api.flarecast.eu', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='api.flarecast.eu', port=443) at 0x7f42ed47b250>, 'Connection to api.flarecast.eu timed out. (connect timeout=30)'))"
+      "detail": "ConnectTimeout: HTTPSConnectionPool(host='api.flarecast.eu', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='api.flarecast.eu', port=443) at 0x7f9ffb673d90>, 'Connection to api.flarecast.eu timed out. (connect timeout=30)'))"
     },
     "swpc": {
       "ok": true,

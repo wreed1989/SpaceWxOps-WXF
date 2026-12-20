@@ -1,11 +1,11 @@
 {
   "schemaVersion": "ops-delivery-1",
-  "checkedAt": "2026-12-20T17:16:35.416675+00:00",
+  "checkedAt": "2026-12-20T21:32:42.612729+00:00",
   "products": {
     "scoreboard": {
       "status": "available",
       "events": 13,
-      "retrievedAt": "2026-12-20T17:16:35.766154+00:00",
+      "retrievedAt": "2026-12-20T21:32:42.901158+00:00",
       "attempts": []
     },
     "refm": {
@@ -15,7 +15,7 @@
     "m2mAnimation": {
       "path": "m2m-animation.gif",
       "sourceURL": "https://iswa.ccmc.gsfc.nasa.gov/iswa_data_tree/model/heliosphere/wsa-enlil-cone/animation-cme-velocity/2026/12/20261217_123000_2.0_anim.tim-vel.gif",
-      "retrievedAt": "2026-12-20T17:16:36.605331+00:00",
+      "retrievedAt": "2026-12-20T21:32:43.511088+00:00",
       "httpLastModified": "Thu, 17 Dec 2026 12:51:08 GMT",
       "sha256": "23efc5da96b8f9616b89139a0773663eeb6a09149c7fb3a41d0652517eae8d32",
       "bytes": 2288625,
@@ -29,10 +29,10 @@
     "huxtAnimation": {
       "path": "huxt-animation.mp4",
       "sourceURL": "https://swxforecastlab.s3.eu-west-2.amazonaws.com/WSA_DONKI_huxt_animation_latest.mp4",
-      "retrievedAt": "2026-12-20T17:16:36.822540+00:00",
-      "httpLastModified": "Sun, 20 Dec 2026 13:00:06 GMT",
-      "sha256": "a279ffde91db1fce5b4c08440a775273503fd045d24f53d71d87e548beb3ccd9",
-      "bytes": 862259,
+      "retrievedAt": "2026-12-20T21:32:43.826710+00:00",
+      "httpLastModified": "Sun, 20 Dec 2026 19:00:05 GMT",
+      "sha256": "27cacc26c005e51aa8cd3f7d19eab05d440d112111826b21f03291d35b5096cd",
+      "bytes": 846404,
       "kind": "video",
       "frames": null,
       "status": "available",
@@ -40,8 +40,8 @@
     },
     "electron-fluence.json": {
       "status": "experimental",
-      "issuedAt": "2026-12-20T17:16:34.761640+00:00",
-      "dataAsOf": "2026-12-20T17:00:00+00:00",
+      "issuedAt": "2026-12-20T21:32:42.114332+00:00",
+      "dataAsOf": "2026-12-20T21:00:00+00:00",
       "modelSHA256": "929c5ee2a3d24db0838a4d389ae996d165bcf1c54dbedc9719ac38c82f241732"
     }
   }

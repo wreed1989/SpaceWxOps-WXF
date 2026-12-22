@@ -62,20 +62,15 @@ window.FLARE_GUIDANCE_PAYLOAD = {
   "wxf_full_disk": {
     "method": "union_of_unique_region_components",
     "formula": "1 - product(1 - regional probability)",
-    "components": 4,
-    "numbered_regions": 4,
+    "components": 3,
+    "numbered_regions": 3,
     "sharp_regions": 3,
     "shared_harp_region_values": 0,
-    "fallback_regions": 1,
+    "fallback_regions": 0,
     "unnumbered_or_farside_residual": false,
     "note": "Coverage aggregate, not a separately trained full-disk classifier. Shared HARP probabilities are included once. The product formula assumes independent components and is not a validated full-disk calibration."
   },
   "wxf_region_components": [
-    {
-      "component_id": "AR14595-fallback",
-      "m1": 3.698416818063846,
-      "x1": 0.24656112120425644
-    },
     {
       "component_id": "HARP14292",
       "m1": 0.00229466352202803,
@@ -101,16 +96,16 @@ window.FLARE_GUIDANCE_PAYLOAD = {
         "message": "Visible-disk WXF coverage aggregate. Accepted SHARP components and explicit morphology/climatology fallbacks are combined once per HARP/region."
       },
       "drivers": [
-        "4 numbered active regions represented",
-        "3 SHARP region values; 1 fallbacks",
+        "3 numbered active regions represented",
+        "3 SHARP region values; 0 fallbacks",
         "Regional probabilities combined as 1 - product(1 - p_i)",
         "Shared HARPs counted once in the full-disk aggregate",
         "No unnumbered or farside residual term"
       ],
       "members": {
         "sharpmag": {
-          "m1": 4.8,
-          "x1": 0.4,
+          "m1": 1.2,
+          "x1": 0.2,
           "source": "WXF sharp-mag-20260903-xstruct-history-v3 regional combination",
           "quality": "research",
           "method": "regional_union_with_explicit_fallbacks"
@@ -140,7 +135,7 @@ window.FLARE_GUIDANCE_PAYLOAD = {
     {
       "id": "AR14592",
       "label": "AR 14592",
-      "location": "N17W56",
+      "location": "N17W70",
       "mcintosh": "",
       "quality": {
         "level": "research",
@@ -173,8 +168,8 @@ window.FLARE_GUIDANCE_PAYLOAD = {
     {
       "id": "AR14593",
       "label": "AR 14593",
-      "location": "S16W23",
-      "mcintosh": "CRI",
+      "location": "S15W36",
+      "mcintosh": "BXI",
       "quality": {
         "level": "research",
         "message": "SHARP NRT record age 3.0 h; single-region HARP; |LON_FWT|=19.0°"
@@ -206,8 +201,8 @@ window.FLARE_GUIDANCE_PAYLOAD = {
     {
       "id": "AR14594",
       "label": "AR 14594",
-      "location": "N12E05",
-      "mcintosh": "AXX",
+      "location": "N13W07",
+      "mcintosh": "",
       "quality": {
         "level": "research",
         "message": "SHARP NRT record age 3.0 h; single-region HARP; |LON_FWT|=7.4°"
@@ -235,41 +230,10 @@ window.FLARE_GUIDANCE_PAYLOAD = {
         "X1+ direct: lower absolute net current helicity",
         "X1+ direct: lower active magnetic area"
       ]
-    },
-    {
-      "id": "AR14595",
-      "label": "AR 14595",
-      "location": "S01W81",
-      "mcintosh": "",
-      "quality": {
-        "level": "fallback",
-        "message": "Numbered region is represented, but no accepted live SHARP vector was available; this is not a SHARP magnetic inference."
-      },
-      "members": {
-        "sharpmag": {
-          "m1": 3.7,
-          "x1": 0.2,
-          "source": "WXF training-climatology coverage fallback",
-          "quality": "research-coverage-fallback",
-          "method": "morphology_fallback",
-          "component_id": "AR14595-fallback"
-        },
-        "swpc": {
-          "m1": 1.0,
-          "x1": 1.0,
-          "source": "NOAA/SWPC numbered-region flare forecast",
-          "quality": "official-operational",
-          "method": "official_swpc"
-        }
-      },
-      "drivers": [
-        "McIntosh class unavailable or absent from published table",
-        "No accepted live single-region SHARP vector"
-      ]
     }
   ],
   "external_sources": {
-    "generated_at": "2026-12-22T02:42:16Z",
+    "generated_at": "2026-12-22T06:45:59Z",
     "script_version": "1.0.0",
     "sidc_direct": {
       "ok": true,
@@ -814,7 +778,7 @@ window.FLARE_GUIDANCE_PAYLOAD = {
     "flarecast": {
       "ok": false,
       "url": "https://api.flarecast.eu/api/prediction/flarecast_latest.xml",
-      "detail": "ConnectTimeout: HTTPSConnectionPool(host='api.flarecast.eu', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='api.flarecast.eu', port=443) at 0x7f99f93ff250>, 'Connection to api.flarecast.eu timed out. (connect timeout=30)'))"
+      "detail": "ConnectTimeout: HTTPSConnectionPool(host='api.flarecast.eu', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='api.flarecast.eu', port=443) at 0x7f364171b250>, 'Connection to api.flarecast.eu timed out. (connect timeout=30)'))"
     },
     "swpc": {
       "ok": true,

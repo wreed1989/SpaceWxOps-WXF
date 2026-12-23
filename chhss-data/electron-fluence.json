@@ -1,6 +1,6 @@
 {
   "schemaVersion": "WXF-EF-0.2",
-  "issuedAt": "2026-12-23T18:02:22.481741+00:00",
+  "issuedAt": "2026-12-23T23:18:03.905461+00:00",
   "horizonHours": 24,
   "units": "electrons cm^-2 sr^-1",
   "fluxUnits": "electrons cm^-2 s^-1 sr^-1",
@@ -228,7 +228,7 @@
   },
   "candidate": {
     "schemaVersion": "WXF-EF-0.2",
-    "issuedAt": "2026-12-23T18:02:22.481741+00:00",
+    "issuedAt": "2026-12-23T23:18:03.905461+00:00",
     "horizonHours": 24,
     "units": "electrons cm^-2 sr^-1",
     "fluxUnits": "electrons cm^-2 s^-1 sr^-1",
@@ -2973,18 +2973,18 @@
     }
   },
   "inputQuality": {
-    "rawSamples": 10292,
-    "acceptedSamples": 10185,
+    "rawSamples": 10355,
+    "acceptedSamples": 10248,
     "otherElectronSpacecraft": 98,
     "highProtonSamples": 0,
     "missingProtonSamples": 5,
-    "completeElectronHours": 839,
+    "completeElectronHours": 845,
     "spacecraftHours": {
-      "GOES-19": 839
+      "GOES-19": 845
     },
-    "hourCount": 858,
+    "hourCount": 864,
     "firstHourEnd": "2026-11-18T01:00:00+00:00",
-    "lastHourEnd": "2026-12-23T18:00:00+00:00"
+    "lastHourEnd": "2026-12-24T00:00:00+00:00"
   },
   "modelSHA256": "929c5ee2a3d24db0838a4d389ae996d165bcf1c54dbedc9719ac38c82f241732",
   "historicalValidation": {
@@ -3483,89 +3483,77 @@
   },
   "externalGuidance": {
     "source": "https://services.swpc.noaa.gov/text/3-day-forecast.txt",
-    "retrievedAt": "2026-12-23T18:02:22.886882+00:00",
+    "retrievedAt": "2026-12-23T23:18:04.315204+00:00",
     "bulletin": ":Product: 3-Day Forecast\n:Issued: 2026 Dec 23 1230 UTC\n# Prepared by the U.S. Dept. of Commerce, NOAA, Space Weather Prediction Center\n#\nA. NOAA Geomagnetic Activity Observation and Forecast\n\nThe greatest observed 3 hr Kp over the past 24 hours was 1 (below NOAA\nScale levels).\nThe greatest expected 3 hr Kp for Dec 23-Dec 25 2026 is 5.00 (NOAA Scale\nG1).\n\nNOAA Kp index breakdown Dec 23-Dec 25 2026\n\n             Dec 23       Dec 24       Dec 25\n00-03UT       0.67         4.33         3.67         \n03-06UT       0.67         5.00 (G1)    2.67         \n06-09UT       1.33         4.33         2.00         \n09-12UT       1.00         2.33         1.67         \n12-15UT       1.67         2.33         2.00         \n15-18UT       1.67         2.67         2.00         \n18-21UT       2.00         2.67         2.33         \n21-00UT       2.33         3.33         2.67         \n\nRationale: Isolated G1 (Minor) geomagnetic storms are expected on 24 Dec\ndue to the influence of a positive polarity coronal hole high speed\nstream.\n\nB. NOAA Solar Radiation Activity Observation and Forecast\n\nSolar radiation, as observed by NOAA GOES-18 over the past 24 hours, was\nbelow S-scale storm level thresholds.\n\nSolar Radiation Storm Forecast for Dec 23-Dec 25 2026\n\n              Dec 23  Dec 24  Dec 25\nS1 or greater    1%      1%      1%\n\nRationale: No S1 (Minor) or greater solar radiation storms are expected.\nNo significant active region activity favorable for radiation storm\nproduction is forecast.\n\nC. NOAA Radio Blackout Activity and Forecast\n\nNo radio blackouts were observed over the past 24 hours.\n\nRadio Blackout Forecast for Dec 23-Dec 25 2026\n\n              Dec 23        Dec 24        Dec 25\nR1-R2            5%            5%            5%\nR3 or greater    1%            1%            1%\n\nRationale: No R1 (Minor) or greater radio blackouts are expected. No\nsignificant active region flare activity is forecast.\n",
     "usedAsModelInput": false
   },
   "coronalHoleGuidance": {
     "source": "WXF CH/HSS current.json",
-    "observationTime": "2026-12-23T17:00:04Z",
-    "availableAt": "2026-12-23T17:58:04Z",
+    "observationTime": "2026-12-23T22:12:04Z",
+    "availableAt": "2026-12-23T23:13:49Z",
     "measurementEngine": "chhss-euv-hmi-20260919.2",
     "holes": [
       {
         "id": "CH-20261223-01",
-        "latitude": -61.74096696142027,
-        "longitude": -0.39221651941046476,
-        "cmd": -0.39221651941046476,
-        "areaDisk": 0.037575318576456705,
-        "areaFraction": 0.037575318576456705,
-        "areaPct": 3.7575318576456707,
-        "width": 119.51821300843449,
+        "latitude": -61.61371729320317,
+        "longitude": 3.4519809145711076,
+        "cmd": 3.4519809145711076,
+        "areaDisk": 0.0371123864531409,
+        "areaFraction": 0.0371123864531409,
+        "areaPct": 3.7112386453140895,
+        "width": 116.8246747546923,
         "quantitative": true,
-        "time": "2026-12-23T17:00:04Z"
+        "time": "2026-12-23T22:12:04Z"
       },
       {
         "id": "CH-20261223-02",
-        "latitude": 3.309087722388742,
-        "longitude": 32.65604366142638,
-        "cmd": 32.65604366142638,
-        "areaDisk": 0.029419495175663994,
-        "areaFraction": 0.029419495175663994,
-        "areaPct": 2.941949517566399,
-        "width": 32.69220283495095,
+        "latitude": 3.541330688687298,
+        "longitude": 36.46808674255319,
+        "cmd": 36.46808674255319,
+        "areaDisk": 0.026692577598378574,
+        "areaFraction": 0.026692577598378574,
+        "areaPct": 2.6692577598378575,
+        "width": 33.552649840443976,
         "quantitative": true,
-        "time": "2026-12-23T17:00:04Z"
+        "time": "2026-12-23T22:12:04Z"
       },
       {
         "id": "CH-20261223-03",
-        "latitude": -30.73100455548676,
-        "longitude": -2.13072320248528,
-        "cmd": -2.13072320248528,
-        "areaDisk": 0.005968614858937067,
-        "areaFraction": 0.005968614858937067,
-        "areaPct": 0.5968614858937067,
-        "width": 16.77230517173782,
+        "latitude": -15.438447872717685,
+        "longitude": 26.97072743774333,
+        "cmd": 26.97072743774333,
+        "areaDisk": 0.0028725711033454147,
+        "areaFraction": 0.0028725711033454147,
+        "areaPct": 0.2872571103345415,
+        "width": 11.842158588397897,
         "quantitative": true,
-        "time": "2026-12-23T17:00:04Z"
+        "time": "2026-12-23T22:12:04Z"
       },
       {
         "id": "CH-20261223-04",
-        "latitude": -15.76725944292032,
-        "longitude": 24.82851444318635,
-        "cmd": 24.82851444318635,
-        "areaDisk": 0.0027263092387918987,
-        "areaFraction": 0.0027263092387918987,
-        "areaPct": 0.27263092387918986,
-        "width": 9.289508208722612,
+        "latitude": 1.5240201936422197,
+        "longitude": -5.68878909625309,
+        "cmd": -5.68878909625309,
+        "areaDisk": 0.001463239972213482,
+        "areaFraction": 0.001463239972213482,
+        "areaPct": 0.1463239972213482,
+        "width": 3.964531429586316,
         "quantitative": true,
-        "time": "2026-12-23T17:00:04Z"
-      },
-      {
-        "id": "CH-20261223-05",
-        "latitude": 2.721458206863436,
-        "longitude": -9.435354475882349,
-        "cmd": -9.435354475882349,
-        "areaDisk": 0.002549176152655702,
-        "areaFraction": 0.002549176152655702,
-        "areaPct": 0.2549176152655702,
-        "width": 6.074052163482974,
-        "quantitative": true,
-        "time": "2026-12-23T17:00:04Z"
+        "time": "2026-12-23T22:12:04Z"
       }
     ],
     "usedAsModelInput": false,
     "reason": "Consistent as-issued CH forecast history is still accumulating; 27-day wind recurrence is a separate trained predictor.",
     "recurrencePublication": {
-      "generatedAt": "2026-12-23T17:57:56Z",
+      "generatedAt": "2026-12-23T23:13:41Z",
       "source": "NASA OMNI2 retrospective hourly",
       "coverage": {
         "ok": true,
         "state": "complete",
-        "generatedAt": "2026-12-23T17:57:56Z",
+        "generatedAt": "2026-12-23T23:13:41Z",
         "rows": 1800,
-        "validSpeedHours": 1256,
-        "firstValidHour": "2026-10-09T18:00:00Z",
+        "validSpeedHours": 1250,
+        "firstValidHour": "2026-10-10T00:00:00Z",
         "lastValidHour": "2026-12-01T01:00:00Z",
         "minimumDailyHours": 18,
         "forecastDays": [
@@ -3617,7 +3605,7 @@
   },
   "huxtGuidance": {
     "schemaVersion": "wxf-huxt-1",
-    "issuedAt": "2026-12-23T17:59:21.189827+00:00",
+    "issuedAt": "2026-12-23T23:15:02.098614+00:00",
     "status": "withheld",
     "reason": "HUXt inputs/run unavailable: HTTPSConnectionPool(host='kauai.ccmc.gsfc.nasa.gov', port=443): Max retries exceeded with url: /DONKI/WS/get/CMEAnalysis?startDate=2026-12-15&endDate=2026-12-23&mostAccurateOnly=true&catalog=M2M_CATAL",
     "boundary": null,

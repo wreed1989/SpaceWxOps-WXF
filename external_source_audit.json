@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-22T19:24:29Z",
-  "forecast_issued": "2026-12-21T21:00:00Z",
-  "forecast_valid_start": "2026-12-22T00:00:00Z",
-  "forecast_valid_end": "2026-12-23T00:00:00Z",
+  "updated_at": "2026-12-23T01:28:59Z",
+  "forecast_issued": "2026-12-22T21:00:00Z",
+  "forecast_valid_start": "2026-12-23T00:00:00Z",
+  "forecast_valid_end": "2026-12-24T00:00:00Z",
   "summary": {
     "available": 1,
     "unavailable": 16,
@@ -34,7 +34,7 @@
       "key": "sidc",
       "label": "SIDC Operator",
       "state": "available",
-      "last_checked": "2026-12-22T19:24:29Z",
+      "last_checked": "2026-12-23T01:28:59Z",
       "status_key": "sidc_direct",
       "detail": "Current overlapping probability accepted",
       "dataset_ids": [
@@ -43,7 +43,7 @@
       "first_seen_at": "2026-08-23T15:53:05Z",
       "since": "2026-12-21T21:08:05Z",
       "last_changed_at": "2026-12-21T21:08:05Z",
-      "last_available_at": "2026-12-22T19:24:29Z",
+      "last_available_at": "2026-12-23T01:28:59Z",
       "latest_forecast": {
         "m1": 0.0,
         "x1": 0.0,
@@ -123,7 +123,7 @@
       "key": "metoffice",
       "label": "Met Office (MOSWOC)",
       "state": "unavailable",
-      "last_checked": "2026-12-22T19:24:29Z",
+      "last_checked": "2026-12-23T01:28:59Z",
       "status_key": "ccmc_metoffice",
       "detail": "No records in query window",
       "dataset_ids": [
@@ -132,7 +132,7 @@
       "first_seen_at": "2026-08-23T15:53:05Z",
       "since": "2026-08-23T15:53:05Z",
       "last_changed_at": "2026-08-23T15:53:05Z",
-      "last_unavailable_at": "2026-12-22T19:24:29Z",
+      "last_unavailable_at": "2026-12-23T01:28:59Z",
       "transitions": [
         {
           "at": "2026-08-23T15:53:05Z",
@@ -149,7 +149,7 @@
       "key": "ccmc_amos",
       "label": "CCMC AMOS",
       "state": "unavailable",
-      "last_checked": "2026-12-22T19:24:29Z",
+      "last_checked": "2026-12-23T01:28:59Z",
       "status_key": "ccmc_ccmc_amos",
       "detail": "No records in query window",
       "dataset_ids": [
@@ -158,7 +158,7 @@
       "first_seen_at": "2026-08-23T15:53:05Z",
       "since": "2026-12-11T10:58:28Z",
       "last_changed_at": "2026-12-11T10:58:28Z",
-      "last_unavailable_at": "2026-12-22T19:24:29Z",
+      "last_unavailable_at": "2026-12-23T01:28:59Z",
       "transitions": [
         {
           "at": "2026-08-23T15:53:05Z",
@@ -1030,7 +1030,7 @@
       "key": "ccmc_asap",
       "label": "CCMC ASAP",
       "state": "unavailable",
-      "last_checked": "2026-12-22T19:24:29Z",
+      "last_checked": "2026-12-23T01:28:59Z",
       "status_key": "ccmc_ccmc_asap",
       "detail": "No records in query window",
       "dataset_ids": [
@@ -1039,7 +1039,7 @@
       "first_seen_at": "2026-08-23T15:53:05Z",
       "since": "2026-08-23T15:53:05Z",
       "last_changed_at": "2026-08-23T15:53:05Z",
-      "last_unavailable_at": "2026-12-22T19:24:29Z",
+      "last_unavailable_at": "2026-12-23T01:28:59Z",
       "transitions": [
         {
           "at": "2026-08-23T15:53:05Z",
@@ -1056,7 +1056,7 @@
       "key": "ccmc_assa24",
       "label": "CCMC ASSA 24H",
       "state": "unavailable",
-      "last_checked": "2026-12-22T19:24:29Z",
+      "last_checked": "2026-12-23T01:28:59Z",
       "status_key": "ccmc_ccmc_assa24",
       "detail": "No records in query window",
       "dataset_ids": [
@@ -1065,7 +1065,7 @@
       "first_seen_at": "2026-08-23T15:53:05Z",
       "since": "2026-12-12T11:13:39Z",
       "last_changed_at": "2026-12-12T11:13:39Z",
-      "last_unavailable_at": "2026-12-22T19:24:29Z",
+      "last_unavailable_at": "2026-12-23T01:28:59Z",
       "transitions": [
         {
           "at": "2026-08-23T15:53:05Z",
@@ -1127,7 +1127,7 @@
       "key": "ccmc_assa",
       "label": "CCMC ASSA",
       "state": "unavailable",
-      "last_checked": "2026-12-22T19:24:29Z",
+      "last_checked": "2026-12-23T01:28:59Z",
       "status_key": "ccmc_ccmc_assa",
       "detail": "No records in query window",
       "dataset_ids": [
@@ -1136,7 +1136,7 @@
       "first_seen_at": "2026-08-23T15:53:05Z",
       "since": "2026-12-11T10:58:28Z",
       "last_changed_at": "2026-12-11T10:58:28Z",
-      "last_unavailable_at": "2026-12-22T19:24:29Z",
+      "last_unavailable_at": "2026-12-23T01:28:59Z",
       "transitions": [
         {
           "at": "2026-08-23T15:53:05Z",
@@ -1198,7 +1198,7 @@
       "key": "ccmc_bom",
       "label": "BoM Flarecast",
       "state": "unavailable",
-      "last_checked": "2026-12-22T19:24:29Z",
+      "last_checked": "2026-12-23T01:28:59Z",
       "status_key": "ccmc_ccmc_bom",
       "detail": "No records in query window",
       "dataset_ids": [
@@ -1207,7 +1207,7 @@
       "first_seen_at": "2026-08-23T15:53:05Z",
       "since": "2026-08-23T15:53:05Z",
       "last_changed_at": "2026-08-23T15:53:05Z",
-      "last_unavailable_at": "2026-12-22T19:24:29Z",
+      "last_unavailable_at": "2026-12-23T01:28:59Z",
       "transitions": [
         {
           "at": "2026-08-23T15:53:05Z",
@@ -1224,7 +1224,7 @@
       "key": "ccmc_mag4_fe",
       "label": "NASA MAG4 Free Energy",
       "state": "unavailable",
-      "last_checked": "2026-12-22T19:24:29Z",
+      "last_checked": "2026-12-23T01:28:59Z",
       "status_key": "ccmc_ccmc_mag4_fe",
       "detail": "No records in query window",
       "dataset_ids": [
@@ -1233,7 +1233,7 @@
       "first_seen_at": "2026-08-23T15:53:05Z",
       "since": "2026-08-23T15:53:05Z",
       "last_changed_at": "2026-08-23T15:53:05Z",
-      "last_unavailable_at": "2026-12-22T19:24:29Z",
+      "last_unavailable_at": "2026-12-23T01:28:59Z",
       "transitions": [
         {
           "at": "2026-08-23T15:53:05Z",
@@ -1250,7 +1250,7 @@
       "key": "ccmc_mag4",
       "label": "NASA MAG4",
       "state": "unavailable",
-      "last_checked": "2026-12-22T19:24:29Z",
+      "last_checked": "2026-12-23T01:28:59Z",
       "status_key": "ccmc_ccmc_mag4",
       "detail": "No records in query window",
       "dataset_ids": [
@@ -1259,7 +1259,7 @@
       "first_seen_at": "2026-08-23T15:53:05Z",
       "since": "2026-08-23T15:53:05Z",
       "last_changed_at": "2026-08-23T15:53:05Z",
-      "last_unavailable_at": "2026-12-22T19:24:29Z",
+      "last_unavailable_at": "2026-12-23T01:28:59Z",
       "transitions": [
         {
           "at": "2026-08-23T15:53:05Z",
@@ -1276,7 +1276,7 @@
       "key": "ccmc_magpy_los",
       "label": "CCMC MagPy HMI LOS",
       "state": "unavailable",
-      "last_checked": "2026-12-22T19:24:29Z",
+      "last_checked": "2026-12-23T01:28:59Z",
       "status_key": "ccmc_ccmc_magpy_los",
       "detail": "No records in query window",
       "dataset_ids": [
@@ -1285,7 +1285,7 @@
       "first_seen_at": "2026-08-23T15:53:05Z",
       "since": "2026-12-12T11:13:39Z",
       "last_changed_at": "2026-12-12T11:13:39Z",
-      "last_unavailable_at": "2026-12-22T19:24:29Z",
+      "last_unavailable_at": "2026-12-23T01:28:59Z",
       "transitions": [
         {
           "at": "2026-08-23T15:53:05Z",
@@ -1420,7 +1420,7 @@
       "key": "ccmc_magpy",
       "label": "CCMC MagPy SHARP",
       "state": "unavailable",
-      "last_checked": "2026-12-22T19:24:29Z",
+      "last_checked": "2026-12-23T01:28:59Z",
       "status_key": "ccmc_ccmc_magpy",
       "detail": "No records in query window",
       "dataset_ids": [
@@ -1429,7 +1429,7 @@
       "first_seen_at": "2026-08-23T15:53:05Z",
       "since": "2026-12-12T11:13:39Z",
       "last_changed_at": "2026-12-12T11:13:39Z",
-      "last_unavailable_at": "2026-12-22T19:24:29Z",
+      "last_unavailable_at": "2026-12-23T01:28:59Z",
       "transitions": [
         {
           "at": "2026-08-23T15:53:05Z",
@@ -1474,7 +1474,7 @@
       "key": "ccmc_sps",
       "label": "CCMC SPS",
       "state": "unavailable",
-      "last_checked": "2026-12-22T19:24:29Z",
+      "last_checked": "2026-12-23T01:28:59Z",
       "status_key": "ccmc_ccmc_sps",
       "detail": "No records in query window",
       "dataset_ids": [
@@ -1483,7 +1483,7 @@
       "first_seen_at": "2026-08-23T15:53:05Z",
       "since": "2026-12-09T05:53:34Z",
       "last_changed_at": "2026-12-09T05:53:34Z",
-      "last_unavailable_at": "2026-12-22T19:24:29Z",
+      "last_unavailable_at": "2026-12-23T01:28:59Z",
       "transitions": [
         {
           "at": "2026-08-23T15:53:05Z",
@@ -1779,14 +1779,14 @@
       "key": "ccmc_daffs",
       "label": "CCMC DAFFS",
       "state": "unavailable",
-      "last_checked": "2026-12-22T19:24:29Z",
+      "last_checked": "2026-12-23T01:28:59Z",
       "status_key": "ccmc_ccmc_daffs",
       "detail": "No matching full-disk dataset in current CCMC catalog",
       "dataset_ids": [],
       "first_seen_at": "2026-08-23T15:53:05Z",
       "since": "2026-08-23T15:53:05Z",
       "last_changed_at": "2026-08-23T15:53:05Z",
-      "last_unavailable_at": "2026-12-22T19:24:29Z",
+      "last_unavailable_at": "2026-12-23T01:28:59Z",
       "transitions": [
         {
           "at": "2026-08-23T15:53:05Z",
@@ -1803,14 +1803,14 @@
       "key": "ccmc_aeffort",
       "label": "CCMC A-EFFort",
       "state": "unavailable",
-      "last_checked": "2026-12-22T19:24:29Z",
+      "last_checked": "2026-12-23T01:28:59Z",
       "status_key": "ccmc_ccmc_aeffort",
       "detail": "No matching full-disk dataset in current CCMC catalog",
       "dataset_ids": [],
       "first_seen_at": "2026-08-23T15:53:05Z",
       "since": "2026-08-23T15:53:05Z",
       "last_changed_at": "2026-08-23T15:53:05Z",
-      "last_unavailable_at": "2026-12-22T19:24:29Z",
+      "last_unavailable_at": "2026-12-23T01:28:59Z",
       "transitions": [
         {
           "at": "2026-08-23T15:53:05Z",
@@ -1827,14 +1827,14 @@
       "key": "flarecast",
       "label": "FLARECAST",
       "state": "unavailable",
-      "last_checked": "2026-12-22T19:24:29Z",
+      "last_checked": "2026-12-23T01:28:59Z",
       "status_key": "flarecast",
-      "detail": "ConnectTimeout: HTTPSConnectionPool(host='api.flarecast.eu', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='api.flarecast.eu', port=443) at 0x7f8251b7f390>, 'Connection to api.flarecast.eu timed out. (connect timeout=30)'))",
+      "detail": "ConnectTimeout: HTTPSConnectionPool(host='api.flarecast.eu', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='api.flarecast.eu', port=443) at 0x7fea4bf7f250>, 'Connection to api.flarecast.eu timed out. (connect timeout=30)'))",
       "dataset_ids": [],
       "first_seen_at": "2026-08-23T15:53:05Z",
       "since": "2026-08-23T15:53:05Z",
       "last_changed_at": "2026-08-23T15:53:05Z",
-      "last_unavailable_at": "2026-12-22T19:24:29Z",
+      "last_unavailable_at": "2026-12-23T01:28:59Z",
       "transitions": [
         {
           "at": "2026-08-23T15:53:05Z",
@@ -1851,14 +1851,14 @@
       "key": "njit_solarflarenet",
       "label": "NJIT SolarFlareNet",
       "state": "unavailable",
-      "last_checked": "2026-12-22T19:24:29Z",
+      "last_checked": "2026-12-23T01:28:59Z",
       "status_key": "njit_solarflarenet",
       "detail": "The public SolarDB tool is retained in the wall's source inventory, but this workflow has no stable unauthenticated machine-readable endpoint from which to reproduce its current probabilities.",
       "dataset_ids": [],
       "first_seen_at": "2026-08-23T15:53:05Z",
       "since": "2026-08-23T15:53:05Z",
       "last_changed_at": "2026-08-23T15:53:05Z",
-      "last_unavailable_at": "2026-12-22T19:24:29Z",
+      "last_unavailable_at": "2026-12-23T01:28:59Z",
       "transitions": [
         {
           "at": "2026-08-23T15:53:05Z",
@@ -1875,14 +1875,14 @@
       "key": "inaf_oact",
       "label": "INAF-OACT",
       "state": "unavailable",
-      "last_checked": "2026-12-22T19:24:29Z",
+      "last_checked": "2026-12-23T01:28:59Z",
       "status_key": "inaf_oact",
       "detail": "The OACT web product is retained in the wall's source inventory, but no stable current machine-readable feed is configured.",
       "dataset_ids": [],
       "first_seen_at": "2026-08-23T15:53:05Z",
       "since": "2026-08-23T15:53:05Z",
       "last_changed_at": "2026-08-23T15:53:05Z",
-      "last_unavailable_at": "2026-12-22T19:24:29Z",
+      "last_unavailable_at": "2026-12-23T01:28:59Z",
       "transitions": [
         {
           "at": "2026-08-23T15:53:05Z",

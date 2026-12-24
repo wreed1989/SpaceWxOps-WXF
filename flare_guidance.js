@@ -124,6 +124,16 @@ window.FLARE_GUIDANCE_PAYLOAD = {
           "issued": "2026-12-23T22:00:00+00:00",
           "valid_start": "2026-12-24T00:00:00+00:00",
           "valid_end": "2026-12-25T00:00:00+00:00"
+        },
+        "sidc": {
+          "m1": 0.0,
+          "x1": 0.0,
+          "source": "SIDC 24-hour Global Flare Forecast",
+          "quality": "published-comparison",
+          "issued": "2026-12-24T12:30:17Z",
+          "valid_start": "2026-12-24T12:30:17Z",
+          "valid_end": "2026-12-25T12:30:17Z",
+          "note": "Human-operator-moderated global forecast published by SIDC."
         }
       }
     },
@@ -257,12 +267,14 @@ window.FLARE_GUIDANCE_PAYLOAD = {
     }
   ],
   "external_sources": {
-    "generated_at": "2026-12-24T06:08:59Z",
+    "generated_at": "2026-12-24T18:47:23Z",
     "script_version": "1.0.0",
     "sidc_direct": {
-      "ok": false,
+      "ok": true,
       "url": "https://www.sidc.be/WMO/FlareForecast.php",
-      "detail": "ConnectionError: HTTPSConnectionPool(host='www.sidc.be', port=443): Max retries exceeded with url: /WMO/FlareForecast.php (Caused by ProtocolError('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer')))"
+      "issued": "2026-12-24T12:30:17Z",
+      "m1": 0.0,
+      "x1": 0.0
     },
     "ccmc_catalog": {
       "ok": true,
@@ -800,7 +812,7 @@ window.FLARE_GUIDANCE_PAYLOAD = {
     "flarecast": {
       "ok": false,
       "url": "https://api.flarecast.eu/api/prediction/flarecast_latest.xml",
-      "detail": "ConnectTimeout: HTTPSConnectionPool(host='api.flarecast.eu', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='api.flarecast.eu', port=443) at 0x7f2bbce7bc50>, 'Connection to api.flarecast.eu timed out. (connect timeout=30)'))"
+      "detail": "ConnectTimeout: HTTPSConnectionPool(host='api.flarecast.eu', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='api.flarecast.eu', port=443) at 0x7f8338a7b390>, 'Connection to api.flarecast.eu timed out. (connect timeout=30)'))"
     },
     "swpc": {
       "ok": true,

@@ -72,19 +72,19 @@ window.FLARE_GUIDANCE_PAYLOAD = {
   },
   "wxf_region_components": [
     {
-      "component_id": "AR14592-fallback",
-      "m1": 3.698416818063846,
-      "x1": 0.24656112120425644
-    },
-    {
       "component_id": "AR14596-fallback",
       "m1": 1.0,
       "x1": 0.0
     },
     {
+      "component_id": "AR14597-fallback",
+      "m1": 3.0,
+      "x1": 0.0
+    },
+    {
       "component_id": "HARP14298",
       "m1": 0.43910232049645365,
-      "x1": 0.09788325411247092
+      "x1": 0.09788325411247102
     },
     {
       "component_id": "HARP14303",
@@ -109,8 +109,8 @@ window.FLARE_GUIDANCE_PAYLOAD = {
       ],
       "members": {
         "sharpmag": {
-          "m1": 5.2,
-          "x1": 0.4,
+          "m1": 4.6,
+          "x1": 0.1,
           "source": "WXF sharp-mag-20260903-xstruct-history-v3 regional combination",
           "quality": "research",
           "method": "regional_union_with_explicit_fallbacks"
@@ -124,54 +124,13 @@ window.FLARE_GUIDANCE_PAYLOAD = {
           "issued": "2026-12-23T22:00:00+00:00",
           "valid_start": "2026-12-24T00:00:00+00:00",
           "valid_end": "2026-12-25T00:00:00+00:00"
-        },
-        "sidc": {
-          "m1": 0.0,
-          "x1": 0.0,
-          "source": "SIDC 24-hour Global Flare Forecast",
-          "quality": "published-comparison",
-          "issued": "2026-12-23T12:30:06Z",
-          "valid_start": "2026-12-23T12:30:06Z",
-          "valid_end": "2026-12-24T12:30:06Z",
-          "note": "Human-operator-moderated global forecast published by SIDC."
         }
       }
     },
     {
-      "id": "AR14592",
-      "label": "AR 14592",
-      "location": "N17W84",
-      "mcintosh": "",
-      "quality": {
-        "level": "fallback",
-        "message": "Numbered region is represented, but no accepted live SHARP vector was available; this is not a SHARP magnetic inference."
-      },
-      "members": {
-        "sharpmag": {
-          "m1": 3.7,
-          "x1": 0.2,
-          "source": "WXF training-climatology coverage fallback",
-          "quality": "research-coverage-fallback",
-          "method": "morphology_fallback",
-          "component_id": "AR14592-fallback"
-        },
-        "swpc": {
-          "m1": 1.0,
-          "x1": 1.0,
-          "source": "NOAA/SWPC numbered-region flare forecast",
-          "quality": "official-operational",
-          "method": "official_swpc"
-        }
-      },
-      "drivers": [
-        "McIntosh class unavailable or absent from published table",
-        "No accepted live single-region SHARP vector"
-      ]
-    },
-    {
       "id": "AR14593",
       "label": "AR 14593",
-      "location": "S15W49",
+      "location": "S15W63",
       "mcintosh": "CRO",
       "quality": {
         "level": "research",
@@ -204,7 +163,7 @@ window.FLARE_GUIDANCE_PAYLOAD = {
     {
       "id": "AR14594",
       "label": "AR 14594",
-      "location": "N13W21",
+      "location": "N13W35",
       "mcintosh": "",
       "quality": {
         "level": "research",
@@ -237,7 +196,7 @@ window.FLARE_GUIDANCE_PAYLOAD = {
     {
       "id": "AR14596",
       "label": "AR 14596",
-      "location": "N04E21",
+      "location": "N04E08",
       "mcintosh": "AXX",
       "quality": {
         "level": "fallback",
@@ -264,17 +223,46 @@ window.FLARE_GUIDANCE_PAYLOAD = {
         "McIntosh AXX",
         "No accepted live single-region SHARP vector"
       ]
+    },
+    {
+      "id": "AR14597",
+      "label": "AR 14597",
+      "location": "S09E65",
+      "mcintosh": "CAO",
+      "quality": {
+        "level": "fallback",
+        "message": "Numbered region is represented, but no accepted live SHARP vector was available; this is not a SHARP magnetic inference."
+      },
+      "members": {
+        "sharpmag": {
+          "m1": 3.0,
+          "x1": 0.0,
+          "source": "Bloomfield et al. (2012) McIntosh-Poisson coverage fallback",
+          "quality": "research-coverage-fallback",
+          "method": "morphology_fallback",
+          "component_id": "AR14597-fallback"
+        },
+        "swpc": {
+          "m1": 5.0,
+          "x1": 1.0,
+          "source": "NOAA/SWPC numbered-region flare forecast",
+          "quality": "official-operational",
+          "method": "official_swpc"
+        }
+      },
+      "drivers": [
+        "McIntosh CAO",
+        "No accepted live single-region SHARP vector"
+      ]
     }
   ],
   "external_sources": {
-    "generated_at": "2026-12-24T03:28:31Z",
+    "generated_at": "2026-12-24T06:08:59Z",
     "script_version": "1.0.0",
     "sidc_direct": {
-      "ok": true,
+      "ok": false,
       "url": "https://www.sidc.be/WMO/FlareForecast.php",
-      "issued": "2026-12-23T12:30:06Z",
-      "m1": 0.0,
-      "x1": 0.0
+      "detail": "ConnectionError: HTTPSConnectionPool(host='www.sidc.be', port=443): Max retries exceeded with url: /WMO/FlareForecast.php (Caused by ProtocolError('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer')))"
     },
     "ccmc_catalog": {
       "ok": true,
@@ -812,7 +800,7 @@ window.FLARE_GUIDANCE_PAYLOAD = {
     "flarecast": {
       "ok": false,
       "url": "https://api.flarecast.eu/api/prediction/flarecast_latest.xml",
-      "detail": "ConnectTimeout: HTTPSConnectionPool(host='api.flarecast.eu', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='api.flarecast.eu', port=443) at 0x7f622567b250>, 'Connection to api.flarecast.eu timed out. (connect timeout=30)'))"
+      "detail": "ConnectTimeout: HTTPSConnectionPool(host='api.flarecast.eu', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='api.flarecast.eu', port=443) at 0x7f2bbce7bc50>, 'Connection to api.flarecast.eu timed out. (connect timeout=30)'))"
     },
     "swpc": {
       "ok": true,

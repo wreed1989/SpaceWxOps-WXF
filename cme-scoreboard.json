@@ -132,7 +132,7 @@
     {
       "cmeID": "2026-12-19T17:00:00-CME-001",
       "observedTime": "2026-12-19T17:00Z",
-      "noArrivalObserved": false,
+      "noArrivalObserved": true,
       "arrivalTime": null,
       "maxKP": null,
       "dstMin": null,
@@ -1037,7 +1037,7 @@
     }
   ],
   "source": "https://ccmc.gsfc.nasa.gov/CMESB-Earth/WS/get/predictions?CMEtimeStart=2026-11-25&CMEtimeEnd=2026-12-26&closeOutCMEsOnly=false&skipNoArrivalObservedCMEs=false",
-  "retrievedAt": "2026-12-25T10:21:25.868562+00:00",
+  "retrievedAt": "2026-12-25T17:43:36.848659+00:00",
   "windowStart": "2026-11-25",
   "windowEnd": "2026-12-26"
 }

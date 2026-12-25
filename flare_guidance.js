@@ -73,7 +73,7 @@ window.FLARE_GUIDANCE_PAYLOAD = {
   "wxf_region_components": [
     {
       "component_id": "AR14593-fallback",
-      "m1": 2.0,
+      "m1": 1.0,
       "x1": 0.0
     },
     {
@@ -109,7 +109,7 @@ window.FLARE_GUIDANCE_PAYLOAD = {
       ],
       "members": {
         "sharpmag": {
-          "m1": 5.1,
+          "m1": 4.1,
           "x1": 0.1,
           "source": "WXF sharp-mag-20260903-xstruct-history-v3 regional combination",
           "quality": "research",
@@ -140,15 +140,15 @@ window.FLARE_GUIDANCE_PAYLOAD = {
     {
       "id": "AR14593",
       "label": "AR 14593",
-      "location": "S15W62",
-      "mcintosh": "HRX",
+      "location": "S15W77",
+      "mcintosh": "BXO",
       "quality": {
         "level": "fallback",
         "message": "Numbered region is represented, but no accepted live SHARP vector was available; this is not a SHARP magnetic inference."
       },
       "members": {
         "sharpmag": {
-          "m1": 2.0,
+          "m1": 1.0,
           "x1": 0.0,
           "source": "Bloomfield et al. (2012) McIntosh-Poisson coverage fallback",
           "quality": "research-coverage-fallback",
@@ -164,14 +164,14 @@ window.FLARE_GUIDANCE_PAYLOAD = {
         }
       },
       "drivers": [
-        "McIntosh HRX",
+        "McIntosh BXO",
         "No accepted live single-region SHARP vector"
       ]
     },
     {
       "id": "AR14594",
       "label": "AR 14594",
-      "location": "N13W35",
+      "location": "N13W49",
       "mcintosh": "",
       "quality": {
         "level": "research",
@@ -204,7 +204,7 @@ window.FLARE_GUIDANCE_PAYLOAD = {
     {
       "id": "AR14596",
       "label": "AR 14596",
-      "location": "N04E08",
+      "location": "N04W06",
       "mcintosh": "",
       "quality": {
         "level": "research",
@@ -237,7 +237,7 @@ window.FLARE_GUIDANCE_PAYLOAD = {
     {
       "id": "AR14597",
       "label": "AR 14597",
-      "location": "S09E63",
+      "location": "S09E52",
       "mcintosh": "HAX",
       "quality": {
         "level": "fallback",
@@ -267,7 +267,7 @@ window.FLARE_GUIDANCE_PAYLOAD = {
     }
   ],
   "external_sources": {
-    "generated_at": "2026-12-25T01:22:46Z",
+    "generated_at": "2026-12-25T06:03:51Z",
     "script_version": "1.0.0",
     "sidc_direct": {
       "ok": true,
@@ -812,7 +812,7 @@ window.FLARE_GUIDANCE_PAYLOAD = {
     "flarecast": {
       "ok": false,
       "url": "https://api.flarecast.eu/api/prediction/flarecast_latest.xml",
-      "detail": "ConnectTimeout: HTTPSConnectionPool(host='api.flarecast.eu', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='api.flarecast.eu', port=443) at 0x7fa8307ef250>, 'Connection to api.flarecast.eu timed out. (connect timeout=30)'))"
+      "detail": "ConnectTimeout: HTTPSConnectionPool(host='api.flarecast.eu', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='api.flarecast.eu', port=443) at 0x7fbe2a177250>, 'Connection to api.flarecast.eu timed out. (connect timeout=30)'))"
     },
     "swpc": {
       "ok": true,

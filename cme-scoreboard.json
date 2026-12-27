@@ -3,12 +3,12 @@
     {
       "cmeID": "2026-12-22T18:00:00-CME-001",
       "observedTime": "2026-12-22T18:00Z",
-      "noArrivalObserved": false,
+      "noArrivalObserved": true,
       "arrivalTime": null,
       "maxKP": null,
       "dstMin": null,
       "dstMinTime": null,
-      "cmeNote": "CME first seen to the WSW in SOHO LASCO C2 starting around 2026-12-22T18:00Z. It is also seen to the WSW in SOHO LASCO C3 and GOES CCOR-1 but is covered by a real-time data gap in STEREO A COR2. A possible source is a slow moving eruption in the vicinity of AR 4593 beginning as early as 2026-12-22T14:00Z best seen in SDO AIA 193. This eruption is in close proximity to a coronal hole centered around N00W20. The leading edge speeds up later into frames.",
+      "cmeNote": "CME first seen to the WSW in SOHO LASCO C2 starting around 2026-12-22T18:00Z. It is also seen to the WSW in SOHO LASCO C3 and GOES CCOR-1 but is covered by a real-time data gap in STEREO A COR2. A possible source is a slow moving eruption in the vicinity of AR 4593 beginning as early as 2026-12-22T14:00Z best seen in SDO AIA 193. This eruption is in close proximity to a coronal hole centered around N00W20. The leading edge speeds up later into frames. Preliminarily closed out as a non-arrival.",
       "predictions": [
         {
           "predictedMethodName": "WSA-ENLIL + Cone (NASA M2M)",
@@ -60,12 +60,12 @@
     {
       "cmeID": "2026-12-21T16:24:00-CME-001",
       "observedTime": "2026-12-21T16:24Z",
-      "noArrivalObserved": false,
+      "noArrivalObserved": true,
       "arrivalTime": null,
       "maxKP": null,
       "dstMin": null,
       "dstMinTime": null,
-      "cmeNote": "CME observed to the NW in SOHO LASCO C2/C3 and GOES CCOR-1, not observed in STEREO A COR2 due to a data gap beginning at 2026-12-21T13:23Z. The source is a slow filament eruption the NW Earth-facing disk, spanning approximately N30W22 to N20W50, with the most distinct eruptive signature spanning N30W35 to N20W50 (centered at approx. N25W45) in the vicinity of AR 14592. This source is observed in SDO AIA 304 as the filament ejecta and double ribbon flare, and in SDO AIA 171/193 as field line movement, dimming, and post-eruptive arcades/brightening.",
+      "cmeNote": "CME observed to the NW in SOHO LASCO C2/C3 and GOES CCOR-1, not observed in STEREO A COR2 due to a data gap beginning at 2026-12-21T13:23Z. The source is a slow filament eruption the NW Earth-facing disk, spanning approximately N30W22 to N20W50, with the most distinct eruptive signature spanning N30W35 to N20W50 (centered at approx. N25W45) in the vicinity of AR 14592. This source is observed in SDO AIA 304 as the filament ejecta and double ribbon flare, and in SDO AIA 171/193 as field line movement, dimming, and post-eruptive arcades/brightening. Preliminarily closed out as a non-arrival.",
       "predictions": [
         {
           "predictedMethodName": "WSA-ENLIL + Cone (NASA M2M)",
@@ -980,7 +980,7 @@
     }
   ],
   "source": "https://ccmc.gsfc.nasa.gov/CMESB-Earth/WS/get/predictions?CMEtimeStart=2026-11-27&CMEtimeEnd=2026-12-28&closeOutCMEsOnly=false&skipNoArrivalObservedCMEs=false",
-  "retrievedAt": "2026-12-27T14:30:57.913141+00:00",
+  "retrievedAt": "2026-12-27T19:42:37.331752+00:00",
   "windowStart": "2026-11-27",
   "windowEnd": "2026-12-28"
 }

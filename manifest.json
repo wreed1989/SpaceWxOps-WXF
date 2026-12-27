@@ -1,40 +1,38 @@
 {
   "schemaVersion": "ops-delivery-1",
-  "checkedAt": "2026-12-27T07:09:47.101822+00:00",
+  "checkedAt": "2026-12-27T14:30:57.811718+00:00",
   "products": {
     "scoreboard": {
-      "status": "unavailable",
-      "attempts": [
-        {
-          "url": "https://ccmc.gsfc.nasa.gov/CMESB-Earth/WS/get/predictions",
-          "error": "HTTPSConnectionPool(host='ccmc.gsfc.nasa.gov', port=443): Read timed out. (read timeout=15)"
-        },
-        {
-          "url": "https://kauai.ccmc.gsfc.nasa.gov/CMEscoreboard/WS/get/predictions",
-          "error": "HTTPSConnectionPool(host='kauai.ccmc.gsfc.nasa.gov', port=443): Max retries exceeded with url: /CMEscoreboard/WS/get/predictions?CMEtimeStart=2026-11-27&CMEtimeEnd=2026-12-28&close"
-        },
-        {
-          "url": "https://webtools.ccmc.gsfc.nasa.gov/CMEscoreboard/WS/get/predictions",
-          "error": "HTTPSConnectionPool(host='webtools.ccmc.gsfc.nasa.gov', port=443): Max retries exceeded with url: /CMEscoreboard/WS/get/predictions?CMEtimeStart=2026-11-27&CMEtimeEnd=2026-12-28&cl"
-        }
-      ]
-    },
-    "m2mAnimation": {
-      "status": "unavailable",
-      "attempts": [],
-      "reason": "No readable animated run linked by an eligible NASA submission"
+      "status": "available",
+      "events": 14,
+      "retrievedAt": "2026-12-27T14:30:57.913141+00:00",
+      "attempts": []
     },
     "refm": {
       "status": "available",
       "issuedAt": "2026-12-27T00:14:00+00:00"
     },
+    "m2mAnimation": {
+      "path": "m2m-animation.gif",
+      "sourceURL": "https://iswa.ccmc.gsfc.nasa.gov/iswa_data_tree/model/heliosphere/wsa-enlil-cone/animation-cme-velocity/2026/12/20261223_063000_2.0_anim.tim-vel.gif",
+      "retrievedAt": "2026-12-27T14:30:58.272370+00:00",
+      "httpLastModified": "Wed, 23 Dec 2026 02:31:39 GMT",
+      "sha256": "7b25084e7a211381e47984803ddfba30dc5a40fca976572ef0e2b39c5d9a6639",
+      "bytes": 2245234,
+      "kind": "image",
+      "frames": 41,
+      "status": "available",
+      "submittedAt": "2026-12-23T02:32:00+00:00",
+      "event": "2026-12-22T18:00:00-CME-001",
+      "method": "WSA-ENLIL + Cone (NASA M2M)"
+    },
     "huxtAnimation": {
       "path": "huxt-animation.mp4",
       "sourceURL": "https://swxforecastlab.s3.eu-west-2.amazonaws.com/WSA_DONKI_huxt_animation_latest.mp4",
-      "retrievedAt": "2026-12-27T07:10:37.841802+00:00",
-      "httpLastModified": "Sun, 27 Dec 2026 07:00:05 GMT",
-      "sha256": "f1a7f6a51ff02827e1b53f8c589a442d9618aa237e13293a72daa31381bfaf56",
-      "bytes": 991248,
+      "retrievedAt": "2026-12-27T14:30:58.672634+00:00",
+      "httpLastModified": "Sun, 27 Dec 2026 13:00:05 GMT",
+      "sha256": "28d9a6c2c0c385971d8748904571d96d53ef7c4a76d4f1c4c45e0167335ff2e9",
+      "bytes": 957810,
       "kind": "video",
       "frames": null,
       "status": "available",
@@ -42,8 +40,8 @@
     },
     "electron-fluence.json": {
       "status": "experimental",
-      "issuedAt": "2026-12-27T07:09:46.506263+00:00",
-      "dataAsOf": "2026-12-27T06:00:00+00:00",
+      "issuedAt": "2026-12-27T14:30:57.147723+00:00",
+      "dataAsOf": "2026-12-27T14:00:00+00:00",
       "modelSHA256": "929c5ee2a3d24db0838a4d389ae996d165bcf1c54dbedc9719ac38c82f241732"
     }
   }

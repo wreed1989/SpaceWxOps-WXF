@@ -1,6 +1,6 @@
 {
   "schemaVersion": "WXF-EF-0.2",
-  "issuedAt": "2026-12-26T23:50:10.815681+00:00",
+  "issuedAt": "2026-12-27T06:05:49.425527+00:00",
   "horizonHours": 24,
   "units": "electrons cm^-2 sr^-1",
   "fluxUnits": "electrons cm^-2 s^-1 sr^-1",
@@ -9,7 +9,7 @@
     "moderate": 110000000.0,
     "high": 480000000.0
   },
-  "status": "withheld",
+  "status": "experimental",
   "modelVersion": "WXF-EF-0.1",
   "evaluation": {
     "originCount": 456,
@@ -210,15 +210,512 @@
     "Current model uses observed drivers; the separate CME/HSS candidate has not passed its promotion gate.",
     "REFM UTC-day totals are a separate product, not rolling fluence."
   ],
-  "reason": "Insufficient recent electron coverage",
-  "forecast": [],
-  "guidanceMode": "Current WXF \u00b7 observed drivers",
-  "arrivalSource": {
-    "source": "NASA CME Scoreboard",
-    "error": "HTTPSConnectionPool(host='kauai.ccmc.gsfc.nasa.gov', port=443): Max retries exceeded with url: /CMEscoreboard/WS/get/predictions?CMEtimeStart=2026-12-05&CMEtimeEnd=2026-12-26&closeOutCMEsOnly=false&sk"
+  "dataAsOf": "2026-12-27T05:00:00+00:00",
+  "observedFluence": null,
+  "completeObservedHours": 23,
+  "forecast": [
+    {
+      "time": "2026-12-27T06:00:00+00:00",
+      "low": null,
+      "q25": null,
+      "median": null,
+      "q75": null,
+      "high": null,
+      "fluxLow": 453.1395072648978,
+      "fluxQ25": 820.464447566519,
+      "fluxMedian": 939.7470725089117,
+      "fluxQ75": 1037.4820241448074,
+      "fluxHigh": 1195.2594675770372
+    },
+    {
+      "time": "2026-12-27T07:00:00+00:00",
+      "low": null,
+      "q25": null,
+      "median": null,
+      "q75": null,
+      "high": null,
+      "fluxLow": 395.1466328198656,
+      "fluxQ25": 748.22124638068,
+      "fluxMedian": 911.8074698778214,
+      "fluxQ75": 1082.0347385714424,
+      "fluxHigh": 1368.8058164864663
+    },
+    {
+      "time": "2026-12-27T08:00:00+00:00",
+      "low": null,
+      "q25": null,
+      "median": null,
+      "q75": null,
+      "high": null,
+      "fluxLow": 323.41228227686213,
+      "fluxQ25": 698.196025862123,
+      "fluxMedian": 933.3038417364047,
+      "fluxQ75": 1121.7418013631109,
+      "fluxHigh": 1559.0470203209577
+    },
+    {
+      "time": "2026-12-27T09:00:00+00:00",
+      "low": null,
+      "q25": null,
+      "median": null,
+      "q75": null,
+      "high": null,
+      "fluxLow": 386.9369039998104,
+      "fluxQ25": 705.6971707228371,
+      "fluxMedian": 883.0984931259879,
+      "fluxQ75": 1155.6683068629336,
+      "fluxHigh": 1451.5544217401355
+    },
+    {
+      "time": "2026-12-27T10:00:00+00:00",
+      "low": null,
+      "q25": null,
+      "median": null,
+      "q75": null,
+      "high": null,
+      "fluxLow": 353.48866042578277,
+      "fluxQ25": 711.2934222083122,
+      "fluxMedian": 968.8848513635394,
+      "fluxQ75": 1256.4792297737044,
+      "fluxHigh": 1549.2977512329794
+    },
+    {
+      "time": "2026-12-27T11:00:00+00:00",
+      "low": null,
+      "q25": null,
+      "median": null,
+      "q75": null,
+      "high": null,
+      "fluxLow": 409.5832441310831,
+      "fluxQ25": 695.6400612407467,
+      "fluxMedian": 1010.1513713838385,
+      "fluxQ75": 1383.0490005189904,
+      "fluxHigh": 1912.9413927628764
+    },
+    {
+      "time": "2026-12-27T12:00:00+00:00",
+      "low": null,
+      "q25": null,
+      "median": null,
+      "q75": null,
+      "high": null,
+      "fluxLow": 383.0247973626237,
+      "fluxQ25": 810.9167649996904,
+      "fluxMedian": 1082.4369421281688,
+      "fluxQ75": 1563.0579796362615,
+      "fluxHigh": 2551.2715552109116
+    },
+    {
+      "time": "2026-12-27T13:00:00+00:00",
+      "low": null,
+      "q25": null,
+      "median": null,
+      "q75": null,
+      "high": null,
+      "fluxLow": 510.5215212519152,
+      "fluxQ25": 842.7384319795055,
+      "fluxMedian": 1201.1260871078673,
+      "fluxQ75": 1704.566368758652,
+      "fluxHigh": 3032.3857157726325
+    },
+    {
+      "time": "2026-12-27T14:00:00+00:00",
+      "low": null,
+      "q25": null,
+      "median": null,
+      "q75": null,
+      "high": null,
+      "fluxLow": 381.19140917254066,
+      "fluxQ25": 1011.176804377526,
+      "fluxMedian": 1357.165813340945,
+      "fluxQ75": 1895.3044594341602,
+      "fluxHigh": 3624.706694876917
+    },
+    {
+      "time": "2026-12-27T15:00:00+00:00",
+      "low": null,
+      "q25": null,
+      "median": null,
+      "q75": null,
+      "high": null,
+      "fluxLow": 458.31093577579975,
+      "fluxQ25": 1055.3020259757755,
+      "fluxMedian": 1393.654268318805,
+      "fluxQ75": 1966.8565446344846,
+      "fluxHigh": 3352.42932893295
+    },
+    {
+      "time": "2026-12-27T16:00:00+00:00",
+      "low": null,
+      "q25": null,
+      "median": null,
+      "q75": null,
+      "high": null,
+      "fluxLow": 529.0333284035136,
+      "fluxQ25": 1060.1582089439755,
+      "fluxMedian": 1433.631346542203,
+      "fluxQ75": 2033.2794242126602,
+      "fluxHigh": 4097.975517738669
+    },
+    {
+      "time": "2026-12-27T17:00:00+00:00",
+      "low": null,
+      "q25": null,
+      "median": null,
+      "q75": null,
+      "high": null,
+      "fluxLow": 453.5708520811253,
+      "fluxQ25": 1178.455911588534,
+      "fluxMedian": 1532.8585075871902,
+      "fluxQ75": 2206.1962456595866,
+      "fluxHigh": 4269.043512626846
+    },
+    {
+      "time": "2026-12-27T18:00:00+00:00",
+      "low": null,
+      "q25": null,
+      "median": null,
+      "q75": null,
+      "high": null,
+      "fluxLow": 542.9629971433702,
+      "fluxQ25": 1081.0687856331244,
+      "fluxMedian": 1460.1958791389038,
+      "fluxQ75": 2215.242159295369,
+      "fluxHigh": 4112.67304252105
+    },
+    {
+      "time": "2026-12-27T19:00:00+00:00",
+      "low": null,
+      "q25": null,
+      "median": null,
+      "q75": null,
+      "high": null,
+      "fluxLow": 627.1682996822377,
+      "fluxQ25": 1047.6515699850352,
+      "fluxMedian": 1326.9539255666448,
+      "fluxQ75": 1960.7602730960746,
+      "fluxHigh": 4140.160167183695
+    },
+    {
+      "time": "2026-12-27T20:00:00+00:00",
+      "low": null,
+      "q25": null,
+      "median": null,
+      "q75": null,
+      "high": null,
+      "fluxLow": 453.5134943680789,
+      "fluxQ25": 943.0466545378314,
+      "fluxMedian": 1191.8532533796997,
+      "fluxQ75": 1874.5038691120872,
+      "fluxHigh": 3882.664400295817
+    },
+    {
+      "time": "2026-12-27T21:00:00+00:00",
+      "low": null,
+      "q25": null,
+      "median": null,
+      "q75": null,
+      "high": null,
+      "fluxLow": 333.4258676305551,
+      "fluxQ25": 850.1543775378058,
+      "fluxMedian": 1096.9550215035604,
+      "fluxQ75": 1637.3456854661808,
+      "fluxHigh": 3535.2745351623453
+    },
+    {
+      "time": "2026-12-27T22:00:00+00:00",
+      "low": 72291496.73809351,
+      "q25": 94811084.59785995,
+      "median": 109006441.77634604,
+      "q75": 127999959.96793184,
+      "high": 191785894.7290086,
+      "fluxLow": 301.9068222566037,
+      "fluxQ25": 731.8908391228374,
+      "fluxMedian": 1008.6360850370303,
+      "fluxQ75": 1543.6502658394038,
+      "fluxHigh": 3215.779609282933
+    },
+    {
+      "time": "2026-12-27T23:00:00+00:00",
+      "low": 65790866.180275895,
+      "q25": 90343064.93690547,
+      "median": 104424369.13373798,
+      "q75": 125334676.7419747,
+      "high": 195390389.07401833,
+      "fluxLow": 296.3527005519552,
+      "fluxQ25": 656.1315783224912,
+      "fluxMedian": 950.009476800147,
+      "fluxQ75": 1371.9282158389792,
+      "fluxHigh": 2721.0680436074017
+    },
+    {
+      "time": "2026-12-28T00:00:00+00:00",
+      "low": 61015423.19442133,
+      "q25": 86494171.04716063,
+      "median": 100612563.02192903,
+      "q75": 125734286.27197638,
+      "high": 198587939.05795848,
+      "fluxLow": 275.3228133910156,
+      "fluxQ25": 533.5908905454742,
+      "fluxMedian": 801.2768107218195,
+      "fluxQ75": 1261.9484319829653,
+      "fluxHigh": 2623.135033424298
+    },
+    {
+      "time": "2026-12-28T01:00:00+00:00",
+      "low": 56439933.0523568,
+      "q25": 82456808.06454682,
+      "median": 97077083.42784247,
+      "q75": 125560779.41082986,
+      "high": 200319483.9069597,
+      "fluxLow": 194.78769024389064,
+      "fluxQ25": 480.16734279336544,
+      "fluxMedian": 699.5407731272392,
+      "fluxQ75": 1235.9703895965563,
+      "fluxHigh": 2779.2833477774493
+    },
+    {
+      "time": "2026-12-28T02:00:00+00:00",
+      "low": 52430858.77594504,
+      "q25": 79732421.17858839,
+      "median": 94080260.79653232,
+      "q75": 124550025.41239774,
+      "high": 203520385.17543522,
+      "fluxLow": 166.34373854227854,
+      "fluxQ25": 520.2494414851833,
+      "fluxMedian": 691.9640396947176,
+      "fluxQ75": 1061.1627417553068,
+      "fluxHigh": 2632.1249233096414
+    },
+    {
+      "time": "2026-12-28T03:00:00+00:00",
+      "low": 48711174.40145857,
+      "q25": 77489906.39034934,
+      "median": 91919865.65129703,
+      "q75": 124289722.91033685,
+      "high": 206972610.91825256,
+      "fluxLow": 145.74063068439034,
+      "fluxQ25": 464.9192365860091,
+      "fluxMedian": 637.8500440467037,
+      "fluxQ75": 1051.69219050482,
+      "fluxHigh": 2460.2068461737085
+    },
+    {
+      "time": "2026-12-28T04:00:00+00:00",
+      "low": 46184681.71832507,
+      "q25": 77120189.31587496,
+      "median": 92230819.74643311,
+      "q75": 125138699.4184356,
+      "high": 211612068.40418294,
+      "fluxLow": 134.42949387513497,
+      "fluxQ25": 457.64176194840377,
+      "fluxMedian": 674.7308131282331,
+      "fluxQ75": 1094.563825747904,
+      "fluxHigh": 2222.5185759623273
+    },
+    {
+      "time": "2026-12-28T05:00:00+00:00",
+      "low": 44392447.037972145,
+      "q25": 76304693.27170861,
+      "median": 92152194.08466148,
+      "q75": 125686919.1581012,
+      "high": 215354673.83335978,
+      "fluxLow": 167.02419021771908,
+      "fluxQ25": 513.7795605344065,
+      "fluxMedian": 691.1969326681979,
+      "fluxQ75": 1032.239242297113,
+      "fluxHigh": 2338.9016951683975
+    }
+  ],
+  "history": [
+    {
+      "time": "2026-12-26T06:00:00+00:00",
+      "flux": 1563.6188354492188
+    },
+    {
+      "time": "2026-12-26T07:00:00+00:00",
+      "flux": 1647.4984130859375
+    },
+    {
+      "time": "2026-12-26T08:00:00+00:00",
+      "flux": 1696.055419921875
+    },
+    {
+      "time": "2026-12-26T09:00:00+00:00",
+      "flux": 1976.086446126302
+    },
+    {
+      "time": "2026-12-26T10:00:00+00:00",
+      "flux": 2251.2973836263022
+    },
+    {
+      "time": "2026-12-26T11:00:00+00:00",
+      "flux": 2512.821736653646
+    },
+    {
+      "time": "2026-12-26T12:00:00+00:00",
+      "flux": 2859.4478556315103
+    },
+    {
+      "time": "2026-12-26T13:00:00+00:00",
+      "flux": 3030.2796223958335
+    },
+    {
+      "time": "2026-12-26T14:00:00+00:00",
+      "flux": 3513.911376953125
+    },
+    {
+      "time": "2026-12-26T15:00:00+00:00",
+      "flux": 4784.499247233073
+    },
+    {
+      "time": "2026-12-26T16:00:00+00:00",
+      "flux": 6845.845947265625
+    },
+    {
+      "time": "2026-12-26T17:00:00+00:00",
+      "flux": 6636.6831461588545
+    },
+    {
+      "time": "2026-12-26T18:00:00+00:00",
+      "flux": 6396.629638671875
+    },
+    {
+      "time": "2026-12-26T19:00:00+00:00",
+      "flux": 5289.1326090494795
+    },
+    {
+      "time": "2026-12-26T20:00:00+00:00",
+      "flux": 4035.2801513671875
+    },
+    {
+      "time": "2026-12-26T21:00:00+00:00",
+      "flux": 3261.2310791015625
+    },
+    {
+      "time": "2026-12-26T22:00:00+00:00",
+      "flux": null
+    },
+    {
+      "time": "2026-12-26T23:00:00+00:00",
+      "flux": 2134.3118896484375
+    },
+    {
+      "time": "2026-12-27T00:00:00+00:00",
+      "flux": 1726.2801106770833
+    },
+    {
+      "time": "2026-12-27T01:00:00+00:00",
+      "flux": 1671.6532897949219
+    },
+    {
+      "time": "2026-12-27T02:00:00+00:00",
+      "flux": 1373.4734191894531
+    },
+    {
+      "time": "2026-12-27T03:00:00+00:00",
+      "flux": 1165.5017700195312
+    },
+    {
+      "time": "2026-12-27T04:00:00+00:00",
+      "flux": 836.2330169677734
+    },
+    {
+      "time": "2026-12-27T05:00:00+00:00",
+      "flux": 664.8671569824219
+    }
+  ],
+  "predictorValues": {
+    "level": 6.965328283987714,
+    "level_1h": 6.733968192796604,
+    "std_1h": 0.0,
+    "level_3h": 6.965328283987714,
+    "std_3h": 0.2042782937220177,
+    "level_6h": 7.209172171244014,
+    "std_6h": 0.28733126883188237,
+    "level_12h": 7.577374966566402,
+    "std_12h": 0.48808561716880566,
+    "level_24h": 7.804329002845678,
+    "std_24h": 0.4420228811779675,
+    "level_48h": 7.543734087032017,
+    "std_48h": 0.4765570795284732,
+    "level_72h": 6.98182552281492,
+    "std_72h": 0.9536679202570807,
+    "change_3h": -0.4876877745126009,
+    "change_6h": -0.7869390325063694,
+    "change_12h": -1.412392797467235,
+    "change_24h": -0.5610764135897224,
+    "change_48h": 0.8096441817900697,
+    "diurnal_0": -0.3294229257726326,
+    "diurnal_1": -0.011990139878075878,
+    "diurnal_2": 0.05618996596983131,
+    "diurnal_3": -0.05137161090348454,
+    "speed_3h": 415.12388888888887,
+    "speed_12h": 409.1880767419962,
+    "speed_24h": 428.9781767890772,
+    "speed_48h": 502.05763359227876,
+    "speed_72h": 541.7663045354677,
+    "speed_change": -13.854287900188353,
+    "density_3h": 2.117611111111111,
+    "density_12h": 1.8162629472693033,
+    "density_24h": 1.648147834274953,
+    "density_48h": 1.5295816266478344,
+    "density_72h": 2.4397269303201505,
+    "density_change": 0.4694632768361582,
+    "bt_3h": 4.790111111111111,
+    "bt_12h": 4.989083333333333,
+    "bt_24h": 4.124027777777777,
+    "bt_48h": 4.032614130434783,
+    "bt_72h": 5.350698772141707,
+    "bt_change": 0.6660833333333338,
+    "bz_3h": 0.04277777777777773,
+    "bz_12h": 0.13908333333333325,
+    "bz_24h": -0.19765277777777787,
+    "bz_48h": -0.3335235507246377,
+    "bz_72h": -0.4162494967793881,
+    "bz_change": 0.2404305555555556,
+    "southward_3h": 0.7765555555555556,
+    "southward_12h": 0.9770112994350284,
+    "southward_24h": 0.9781052259887005,
+    "southward_48h": 0.9365027463904583,
+    "southward_72h": 1.2262530079514542,
+    "southward_change": -0.20154967043314498,
+    "pressure_3h": 0.6118933442717522,
+    "pressure_12h": 0.5105340016840368,
+    "pressure_24h": 0.5005648040545478,
+    "pressure_48h": 0.6501714123452494,
+    "pressure_72h": 1.3349766770798608,
+    "pressure_change": 0.1113285402172044,
+    "coupling_3h": 0.32692286666666664,
+    "coupling_12h": 0.40344170225988707,
+    "coupling_24h": 0.4187693233757062,
+    "coupling_48h": 0.47268324309478976,
+    "coupling_72h": 0.6838180486608076,
+    "coupling_change": -0.09184645670903957
   },
-  "impactSource": {
-    "error": "HTTPSConnectionPool(host='kauai.ccmc.gsfc.nasa.gov', port=443): Max retries exceeded with url: /DONKI/WS/get/IPS?startDate=2026-12-12&endDate=2026-12-26&version=ALL&catalog=M2M_CATALOG&location=Earth "
+  "arrivalGuidance": {
+    "source": "https://kauai.ccmc.gsfc.nasa.gov/CMEscoreboard/WS/get/predictions",
+    "available": false,
+    "features": {
+      "cme_feed_available": 0.0,
+      "cme_event_count": 0.0,
+      "cme_provider_count": 0.0,
+      "cme_nearest_arrival_hours": 96.0,
+      "cme_arrival_spread_hours": 0.0,
+      "cme_reported_uncertainty_hours": 0.0,
+      "cme_uncertainty_coverage": 0.0,
+      "cme_forecast_kp": 0.0,
+      "cme_kp_coverage": 0.0,
+      "cme_window_-72_-24h": 0.0,
+      "cme_window_-24_0h": 0.0,
+      "cme_window_0_12h": 0.0,
+      "cme_window_12_24h": 0.0,
+      "cme_window_24_48h": 0.0,
+      "cme_window_48_72h": 0.0
+    },
+    "predictions": [],
+    "caution": "Provider agreement is not an impact probability. Arrival timing does not forecast Bz or guarantee an electron dropout.",
+    "usedAsModelInput": false
   },
   "impactGuidance": {
     "available": false,
@@ -226,9 +723,25 @@
     "events": [],
     "meaning": "Reported Earth/L1 shocks and HSS onsets, gated by each version submission time. A shock is called CME-associated only when the available version links a CME."
   },
+  "spacecraft": "GOES-19",
+  "drivers": {
+    "speed": 415.12388888888887,
+    "bz": 0.04277777777777773,
+    "pressure": 0.6118933442717522,
+    "coupling": 0.32692286666666664
+  },
+  "outOfTrainingRange": [],
+  "guidanceMode": "Current WXF \u00b7 observed drivers",
+  "arrivalSource": {
+    "source": "NASA CME Scoreboard",
+    "error": "HTTPSConnectionPool(host='kauai.ccmc.gsfc.nasa.gov', port=443): Max retries exceeded with url: /CMEscoreboard/WS/get/predictions?CMEtimeStart=2026-12-06&CMEtimeEnd=2026-12-27&closeOutCMEsOnly=false&sk"
+  },
+  "impactSource": {
+    "error": "HTTPSConnectionPool(host='kauai.ccmc.gsfc.nasa.gov', port=443): Max retries exceeded with url: /DONKI/WS/get/IPS?startDate=2026-12-13&endDate=2026-12-27&version=ALL&catalog=M2M_CATALOG&location=Earth "
+  },
   "candidate": {
     "schemaVersion": "WXF-EF-0.2",
-    "issuedAt": "2026-12-26T23:50:10.815681+00:00",
+    "issuedAt": "2026-12-27T06:05:49.425527+00:00",
     "horizonHours": 24,
     "units": "electrons cm^-2 sr^-1",
     "fluxUnits": "electrons cm^-2 s^-1 sr^-1",
@@ -237,7 +750,7 @@
       "moderate": 110000000.0,
       "high": 480000000.0
     },
-    "status": "withheld",
+    "status": "experimental",
     "modelVersion": "WXF-EF-0.2",
     "evaluation": {
       "originCount": 456,
@@ -2471,8 +2984,557 @@
       "CME arrival guidance and 27-day wind recurrence are uncertain predictors; future Bz and new coronal-hole evolution are not known.",
       "REFM UTC-day totals are a separate product, not rolling fluence."
     ],
-    "reason": "Insufficient recent electron coverage",
-    "forecast": [],
+    "dataAsOf": "2026-12-27T05:00:00+00:00",
+    "observedFluence": null,
+    "completeObservedHours": 23,
+    "forecast": [
+      {
+        "time": "2026-12-27T06:00:00+00:00",
+        "low": null,
+        "q25": null,
+        "median": null,
+        "q75": null,
+        "high": null,
+        "fluxLow": 427.87081844557594,
+        "fluxQ25": 824.7356513833802,
+        "fluxMedian": 922.6350981057337,
+        "fluxQ75": 1035.0547163558697,
+        "fluxHigh": 1219.1775020368818
+      },
+      {
+        "time": "2026-12-27T07:00:00+00:00",
+        "low": null,
+        "q25": null,
+        "median": null,
+        "q75": null,
+        "high": null,
+        "fluxLow": 427.00763018514186,
+        "fluxQ25": 748.2437991443992,
+        "fluxMedian": 945.7891260295868,
+        "fluxQ75": 1082.3851706898772,
+        "fluxHigh": 1404.7534953036027
+      },
+      {
+        "time": "2026-12-27T08:00:00+00:00",
+        "low": null,
+        "q25": null,
+        "median": null,
+        "q75": null,
+        "high": null,
+        "fluxLow": 336.8682667295481,
+        "fluxQ25": 776.2467198795039,
+        "fluxMedian": 1019.7186553989775,
+        "fluxQ75": 1197.2591684891706,
+        "fluxHigh": 1536.9801870987774
+      },
+      {
+        "time": "2026-12-27T09:00:00+00:00",
+        "low": null,
+        "q25": null,
+        "median": null,
+        "q75": null,
+        "high": null,
+        "fluxLow": 413.04068744913275,
+        "fluxQ25": 847.5216417805236,
+        "fluxMedian": 1017.3739946866115,
+        "fluxQ75": 1289.063725874175,
+        "fluxHigh": 1606.9402528105966
+      },
+      {
+        "time": "2026-12-27T10:00:00+00:00",
+        "low": null,
+        "q25": null,
+        "median": null,
+        "q75": null,
+        "high": null,
+        "fluxLow": 434.0319358652101,
+        "fluxQ25": 847.4754283008597,
+        "fluxMedian": 1115.987364159357,
+        "fluxQ75": 1446.7662409671384,
+        "fluxHigh": 2109.8986469360107
+      },
+      {
+        "time": "2026-12-27T11:00:00+00:00",
+        "low": null,
+        "q25": null,
+        "median": null,
+        "q75": null,
+        "high": null,
+        "fluxLow": 534.7917975834442,
+        "fluxQ25": 917.0792507511076,
+        "fluxMedian": 1213.4836815878773,
+        "fluxQ75": 1677.9078195231937,
+        "fluxHigh": 2326.523896164839
+      },
+      {
+        "time": "2026-12-27T12:00:00+00:00",
+        "low": null,
+        "q25": null,
+        "median": null,
+        "q75": null,
+        "high": null,
+        "fluxLow": 500.31034785732004,
+        "fluxQ25": 1063.6081168312226,
+        "fluxMedian": 1456.7736112883786,
+        "fluxQ75": 2066.3155278280947,
+        "fluxHigh": 3059.950804042859
+      },
+      {
+        "time": "2026-12-27T13:00:00+00:00",
+        "low": null,
+        "q25": null,
+        "median": null,
+        "q75": null,
+        "high": null,
+        "fluxLow": 752.8677999882603,
+        "fluxQ25": 1181.2841778818956,
+        "fluxMedian": 1661.7171319543525,
+        "fluxQ75": 2257.4524404415206,
+        "fluxHigh": 3242.652295419669
+      },
+      {
+        "time": "2026-12-27T14:00:00+00:00",
+        "low": null,
+        "q25": null,
+        "median": null,
+        "q75": null,
+        "high": null,
+        "fluxLow": 676.0330643781015,
+        "fluxQ25": 1431.1987528830578,
+        "fluxMedian": 1817.572492162616,
+        "fluxQ75": 2695.3312159796365,
+        "fluxHigh": 4117.612263142276
+      },
+      {
+        "time": "2026-12-27T15:00:00+00:00",
+        "low": null,
+        "q25": null,
+        "median": null,
+        "q75": null,
+        "high": null,
+        "fluxLow": 775.0245250641932,
+        "fluxQ25": 1559.9430771178208,
+        "fluxMedian": 1967.6348145294887,
+        "fluxQ75": 2834.8260174563666,
+        "fluxHigh": 4547.1764315252
+      },
+      {
+        "time": "2026-12-27T16:00:00+00:00",
+        "low": null,
+        "q25": null,
+        "median": null,
+        "q75": null,
+        "high": null,
+        "fluxLow": 889.8161447893459,
+        "fluxQ25": 1529.9511500358794,
+        "fluxMedian": 2081.9011880886715,
+        "fluxQ75": 2972.4011981018702,
+        "fluxHigh": 5258.100717950072
+      },
+      {
+        "time": "2026-12-27T17:00:00+00:00",
+        "low": null,
+        "q25": null,
+        "median": null,
+        "q75": null,
+        "high": null,
+        "fluxLow": 763.8561410533065,
+        "fluxQ25": 1566.3867296073809,
+        "fluxMedian": 2314.0619260740764,
+        "fluxQ75": 3069.7453582975504,
+        "fluxHigh": 5051.909773996181
+      },
+      {
+        "time": "2026-12-27T18:00:00+00:00",
+        "low": null,
+        "q25": null,
+        "median": null,
+        "q75": null,
+        "high": null,
+        "fluxLow": 944.9070833155313,
+        "fluxQ25": 1628.5299484951056,
+        "fluxMedian": 2220.3363653167867,
+        "fluxQ75": 3210.358034269291,
+        "fluxHigh": 5138.345082314681
+      },
+      {
+        "time": "2026-12-27T19:00:00+00:00",
+        "low": null,
+        "q25": null,
+        "median": null,
+        "q75": null,
+        "high": null,
+        "fluxLow": 953.9511211136746,
+        "fluxQ25": 1467.9673412206298,
+        "fluxMedian": 1920.3371079331725,
+        "fluxQ75": 3020.2041834634065,
+        "fluxHigh": 4664.301182133201
+      },
+      {
+        "time": "2026-12-27T20:00:00+00:00",
+        "low": null,
+        "q25": null,
+        "median": null,
+        "q75": null,
+        "high": null,
+        "fluxLow": 773.3074440571446,
+        "fluxQ25": 1301.3614448232706,
+        "fluxMedian": 1782.119651909903,
+        "fluxQ75": 2661.9124766019686,
+        "fluxHigh": 4510.713688403821
+      },
+      {
+        "time": "2026-12-27T21:00:00+00:00",
+        "low": null,
+        "q25": null,
+        "median": null,
+        "q75": null,
+        "high": null,
+        "fluxLow": 712.1671714394399,
+        "fluxQ25": 1226.9129131473196,
+        "fluxMedian": 1571.5204711819379,
+        "fluxQ75": 2398.4435294612804,
+        "fluxHigh": 4341.287862770976
+      },
+      {
+        "time": "2026-12-27T22:00:00+00:00",
+        "low": 90446920.44733235,
+        "q25": 114240803.18670791,
+        "median": 132011135.72469857,
+        "q75": 168721399.27933773,
+        "high": 211333259.61784455,
+        "fluxLow": 608.0507098404588,
+        "fluxQ25": 1029.8691829268141,
+        "fluxMedian": 1467.8050128699367,
+        "fluxQ75": 2176.2844293158687,
+        "fluxHigh": 3499.8012404201113
+      },
+      {
+        "time": "2026-12-27T23:00:00+00:00",
+        "low": 85637616.67404002,
+        "q25": 111460465.73268554,
+        "median": 130036521.72878467,
+        "q75": 166240405.12872735,
+        "high": 212274872.05868572,
+        "fluxLow": 465.3466892454043,
+        "fluxQ25": 879.9843992105032,
+        "fluxMedian": 1350.482858231558,
+        "fluxQ75": 1849.4513567031959,
+        "fluxHigh": 2954.781430936754
+      },
+      {
+        "time": "2026-12-28T00:00:00+00:00",
+        "low": 82694098.05192496,
+        "q25": 108235986.92482594,
+        "median": 128534457.82225624,
+        "q75": 165445446.28610623,
+        "high": 215362667.93824756,
+        "fluxLow": 423.1600024398214,
+        "fluxQ25": 771.5009194500878,
+        "fluxMedian": 1151.9291282965485,
+        "fluxQ75": 1610.780282229261,
+        "fluxHigh": 2903.077339036775
+      },
+      {
+        "time": "2026-12-28T01:00:00+00:00",
+        "low": 79491446.29317199,
+        "q25": 105420196.44743788,
+        "median": 126051797.7631356,
+        "q75": 167717505.67615414,
+        "high": 218053847.68603647,
+        "fluxLow": 375.9462930378682,
+        "fluxQ25": 744.9900885547481,
+        "fluxMedian": 1003.1683222072107,
+        "fluxQ75": 1572.8501093672853,
+        "fluxHigh": 2783.986969179992
+      },
+      {
+        "time": "2026-12-28T02:00:00+00:00",
+        "low": 77408704.70645806,
+        "q25": 103576886.60427758,
+        "median": 124098137.97664687,
+        "q75": 169248282.84453422,
+        "high": 223526542.1978464,
+        "fluxLow": 267.7578424233174,
+        "fluxQ25": 700.1827613787098,
+        "fluxMedian": 931.0173733324003,
+        "fluxQ75": 1417.154102519818,
+        "fluxHigh": 2663.8880250981038
+      },
+      {
+        "time": "2026-12-28T03:00:00+00:00",
+        "low": 74966633.64640747,
+        "q25": 101451497.86107907,
+        "median": 122461708.89516978,
+        "q75": 173350899.62500677,
+        "high": 226771718.9823803,
+        "fluxLow": 279.9635681976503,
+        "fluxQ25": 581.823810179964,
+        "fluxMedian": 890.2582815388157,
+        "fluxQ75": 1399.815755352985,
+        "fluxHigh": 2293.6181209170854
+      },
+      {
+        "time": "2026-12-28T04:00:00+00:00",
+        "low": 72527142.7416977,
+        "q25": 100923700.80533423,
+        "median": 122823673.55152062,
+        "q75": 174021250.45014864,
+        "high": 229694752.04817182,
+        "fluxLow": 261.7687117326935,
+        "fluxQ25": 506.6528254181267,
+        "fluxMedian": 906.008112301616,
+        "fluxQ75": 1561.4684192291656,
+        "fluxHigh": 2255.031083168431
+      },
+      {
+        "time": "2026-12-28T05:00:00+00:00",
+        "low": 70877177.6272934,
+        "q25": 101487918.65481248,
+        "median": 123434336.54020853,
+        "q75": 175532700.9596917,
+        "high": 236375321.51749927,
+        "fluxLow": 255.657986794908,
+        "fluxQ25": 597.5738972822064,
+        "fluxMedian": 830.0828735203802,
+        "fluxQ75": 1381.0592338687827,
+        "fluxHigh": 2429.1063556525414
+      }
+    ],
+    "history": [
+      {
+        "time": "2026-12-26T06:00:00+00:00",
+        "flux": 1563.6188354492188
+      },
+      {
+        "time": "2026-12-26T07:00:00+00:00",
+        "flux": 1647.4984130859375
+      },
+      {
+        "time": "2026-12-26T08:00:00+00:00",
+        "flux": 1696.055419921875
+      },
+      {
+        "time": "2026-12-26T09:00:00+00:00",
+        "flux": 1976.086446126302
+      },
+      {
+        "time": "2026-12-26T10:00:00+00:00",
+        "flux": 2251.2973836263022
+      },
+      {
+        "time": "2026-12-26T11:00:00+00:00",
+        "flux": 2512.821736653646
+      },
+      {
+        "time": "2026-12-26T12:00:00+00:00",
+        "flux": 2859.4478556315103
+      },
+      {
+        "time": "2026-12-26T13:00:00+00:00",
+        "flux": 3030.2796223958335
+      },
+      {
+        "time": "2026-12-26T14:00:00+00:00",
+        "flux": 3513.911376953125
+      },
+      {
+        "time": "2026-12-26T15:00:00+00:00",
+        "flux": 4784.499247233073
+      },
+      {
+        "time": "2026-12-26T16:00:00+00:00",
+        "flux": 6845.845947265625
+      },
+      {
+        "time": "2026-12-26T17:00:00+00:00",
+        "flux": 6636.6831461588545
+      },
+      {
+        "time": "2026-12-26T18:00:00+00:00",
+        "flux": 6396.629638671875
+      },
+      {
+        "time": "2026-12-26T19:00:00+00:00",
+        "flux": 5289.1326090494795
+      },
+      {
+        "time": "2026-12-26T20:00:00+00:00",
+        "flux": 4035.2801513671875
+      },
+      {
+        "time": "2026-12-26T21:00:00+00:00",
+        "flux": 3261.2310791015625
+      },
+      {
+        "time": "2026-12-26T22:00:00+00:00",
+        "flux": null
+      },
+      {
+        "time": "2026-12-26T23:00:00+00:00",
+        "flux": 2134.3118896484375
+      },
+      {
+        "time": "2026-12-27T00:00:00+00:00",
+        "flux": 1726.2801106770833
+      },
+      {
+        "time": "2026-12-27T01:00:00+00:00",
+        "flux": 1671.6532897949219
+      },
+      {
+        "time": "2026-12-27T02:00:00+00:00",
+        "flux": 1373.4734191894531
+      },
+      {
+        "time": "2026-12-27T03:00:00+00:00",
+        "flux": 1165.5017700195312
+      },
+      {
+        "time": "2026-12-27T04:00:00+00:00",
+        "flux": 836.2330169677734
+      },
+      {
+        "time": "2026-12-27T05:00:00+00:00",
+        "flux": 664.8671569824219
+      }
+    ],
+    "predictorValues": {
+      "level": 6.965328283987714,
+      "level_1h": 6.733968192796604,
+      "std_1h": 0.0,
+      "level_3h": 6.965328283987714,
+      "std_3h": 0.2042782937220177,
+      "level_6h": 7.209172171244014,
+      "std_6h": 0.28733126883188237,
+      "level_12h": 7.577374966566402,
+      "std_12h": 0.48808561716880566,
+      "level_24h": 7.804329002845678,
+      "std_24h": 0.4420228811779675,
+      "level_48h": 7.543734087032017,
+      "std_48h": 0.4765570795284732,
+      "level_72h": 6.98182552281492,
+      "std_72h": 0.9536679202570807,
+      "change_3h": -0.4876877745126009,
+      "change_6h": -0.7869390325063694,
+      "change_12h": -1.412392797467235,
+      "change_24h": -0.5610764135897224,
+      "change_48h": 0.8096441817900697,
+      "diurnal_0": -0.3294229257726326,
+      "diurnal_1": -0.011990139878075878,
+      "diurnal_2": 0.05618996596983131,
+      "diurnal_3": -0.05137161090348454,
+      "speed_3h": 415.12388888888887,
+      "speed_12h": 409.1880767419962,
+      "speed_24h": 428.9781767890772,
+      "speed_48h": 502.05763359227876,
+      "speed_72h": 541.7663045354677,
+      "speed_change": -13.854287900188353,
+      "density_3h": 2.117611111111111,
+      "density_12h": 1.8162629472693033,
+      "density_24h": 1.648147834274953,
+      "density_48h": 1.5295816266478344,
+      "density_72h": 2.4397269303201505,
+      "density_change": 0.4694632768361582,
+      "bt_3h": 4.790111111111111,
+      "bt_12h": 4.989083333333333,
+      "bt_24h": 4.124027777777777,
+      "bt_48h": 4.032614130434783,
+      "bt_72h": 5.350698772141707,
+      "bt_change": 0.6660833333333338,
+      "bz_3h": 0.04277777777777773,
+      "bz_12h": 0.13908333333333325,
+      "bz_24h": -0.19765277777777787,
+      "bz_48h": -0.3335235507246377,
+      "bz_72h": -0.4162494967793881,
+      "bz_change": 0.2404305555555556,
+      "southward_3h": 0.7765555555555556,
+      "southward_12h": 0.9770112994350284,
+      "southward_24h": 0.9781052259887005,
+      "southward_48h": 0.9365027463904583,
+      "southward_72h": 1.2262530079514542,
+      "southward_change": -0.20154967043314498,
+      "pressure_3h": 0.6118933442717522,
+      "pressure_12h": 0.5105340016840368,
+      "pressure_24h": 0.5005648040545478,
+      "pressure_48h": 0.6501714123452494,
+      "pressure_72h": 1.3349766770798608,
+      "pressure_change": 0.1113285402172044,
+      "coupling_3h": 0.32692286666666664,
+      "coupling_12h": 0.40344170225988707,
+      "coupling_24h": 0.4187693233757062,
+      "coupling_48h": 0.47268324309478976,
+      "coupling_72h": 0.6838180486608076,
+      "coupling_change": -0.09184645670903957,
+      "spacecraft_goes19": 1.0,
+      "speed_lag72_168h_coverage": 1.0,
+      "speed_lag72_168h": 356.8778820415943,
+      "speed_lag168_336h_coverage": 0.9880952380952381,
+      "speed_lag168_336h": 369.9195671320044,
+      "speed_max24h": 480.3593220338983,
+      "speed_std24h": 24.93766672851592,
+      "pressure_lag72_168h_coverage": 1.0,
+      "pressure_lag72_168h": 0.6400766882287661,
+      "pressure_lag168_336h_coverage": 0.9880952380952381,
+      "pressure_lag168_336h": 0.47660856806804647,
+      "pressure_max24h": 0.6701569735815025,
+      "pressure_std24h": 0.09716309713362895,
+      "coupling_lag72_168h_coverage": 1.0,
+      "coupling_lag72_168h": 0.5014046412629032,
+      "coupling_lag168_336h_coverage": 0.9880952380952381,
+      "coupling_lag168_336h": 0.47622961257263846,
+      "coupling_max24h": 1.184718627118644,
+      "coupling_std24h": 0.3708975284513162,
+      "southward_lag72_168h_coverage": 1.0,
+      "southward_lag72_168h": 1.2998819111112494,
+      "southward_lag168_336h_coverage": 0.9880952380952381,
+      "southward_lag168_336h": 1.2312361307179098,
+      "southward_max24h": 2.878135593220339,
+      "southward_std24h": 0.8822791382001501,
+      "fast_wind_fraction72h": 0.6527777777777778,
+      "recurrence_0h_coverage": 1.0,
+      "recurrence_0h_speed": 419.68582391713744,
+      "recurrence_24h_coverage": 1.0,
+      "recurrence_24h_speed": 368.6987252824859,
+      "recurrence_48h_coverage": 1.0,
+      "recurrence_48h_speed": 322.9016223050198,
+      "recurrence_72h_coverage": 1.0,
+      "recurrence_72h_speed": 416.19387005649713,
+      "recurrence_rise24h": -50.987098634651545
+    },
+    "arrivalGuidance": {
+      "source": "https://kauai.ccmc.gsfc.nasa.gov/CMEscoreboard/WS/get/predictions",
+      "available": false,
+      "features": {
+        "cme_feed_available": 0.0,
+        "cme_event_count": 0.0,
+        "cme_provider_count": 0.0,
+        "cme_nearest_arrival_hours": 96.0,
+        "cme_arrival_spread_hours": 0.0,
+        "cme_reported_uncertainty_hours": 0.0,
+        "cme_uncertainty_coverage": 0.0,
+        "cme_forecast_kp": 0.0,
+        "cme_kp_coverage": 0.0,
+        "cme_window_-72_-24h": 0.0,
+        "cme_window_-24_0h": 0.0,
+        "cme_window_0_12h": 0.0,
+        "cme_window_12_24h": 0.0,
+        "cme_window_24_48h": 0.0,
+        "cme_window_48_72h": 0.0
+      },
+      "predictions": [],
+      "caution": "Provider agreement is not an impact probability. Arrival timing does not forecast Bz or guarantee an electron dropout.",
+      "usedAsModelInput": false
+    },
+    "impactGuidance": null,
+    "spacecraft": "GOES-19",
+    "drivers": {
+      "speed": 415.12388888888887,
+      "bz": 0.04277777777777773,
+      "pressure": 0.6118933442717522,
+      "coupling": 0.32692286666666664
+    },
+    "outOfTrainingRange": [],
     "guidanceMode": "External guidance incomplete; observed-driver + recurrence fallback",
     "modelSHA256": "3fa1360a114e3ab42fbb110456adb529cd5108a18caadc2c1c489c26faea24d8",
     "promotionStatus": "Historical hindcasts support improvement over persistence, but do not establish added CME/HSS skill over measured drivers. Candidate remains separate.",
@@ -2973,18 +4035,18 @@
     }
   },
   "inputQuality": {
-    "rawSamples": 10361,
-    "acceptedSamples": 10255,
+    "rawSamples": 10149,
+    "acceptedSamples": 10042,
     "otherElectronSpacecraft": 98,
     "highProtonSamples": 0,
-    "missingProtonSamples": 4,
-    "completeElectronHours": 846,
+    "missingProtonSamples": 5,
+    "completeElectronHours": 828,
     "spacecraftHours": {
-      "GOES-19": 846
+      "GOES-19": 828
     },
-    "hourCount": 864,
-    "firstHourEnd": "2026-11-21T01:00:00+00:00",
-    "lastHourEnd": "2026-12-27T00:00:00+00:00"
+    "hourCount": 846,
+    "firstHourEnd": "2026-11-22T01:00:00+00:00",
+    "lastHourEnd": "2026-12-27T06:00:00+00:00"
   },
   "modelSHA256": "929c5ee2a3d24db0838a4d389ae996d165bcf1c54dbedc9719ac38c82f241732",
   "historicalValidation": {
@@ -3483,74 +4545,80 @@
   },
   "externalGuidance": {
     "source": "https://services.swpc.noaa.gov/text/3-day-forecast.txt",
-    "retrievedAt": "2026-12-26T23:50:11.199600+00:00",
-    "bulletin": ":Product: 3-Day Forecast\n:Issued: 2026 Dec 26 1230 UTC\n# Prepared by the U.S. Dept. of Commerce, NOAA, Space Weather Prediction Center\n#\nA. NOAA Geomagnetic Activity Observation and Forecast\n\nThe greatest observed 3 hr Kp over the past 24 hours was 3 (below NOAA\nScale levels).\nThe greatest expected 3 hr Kp for Dec 26-Dec 28 2026 is 3.67 (below NOAA\nScale levels).\n\nNOAA Kp index breakdown Dec 26-Dec 28 2026\n\n             Dec 26       Dec 27       Dec 28\n00-03UT       1.00         2.00         2.33         \n03-06UT       1.00         3.67         2.67         \n06-09UT       1.33         1.67         2.67         \n09-12UT       1.00         0.67         2.00         \n12-15UT       2.00         0.67         1.00         \n15-18UT       2.33         1.00         1.67         \n18-21UT       3.00         3.67         2.00         \n21-00UT       2.67         2.67         2.33         \n\nRationale: No G1 (Minor) or greater geomagnetic storms are expected. No\nsignificant transient or recurrent solar wind features are forecast.\n\nB. NOAA Solar Radiation Activity Observation and Forecast\n\nSolar radiation, as observed by NOAA GOES-18 over the past 24 hours, was\nbelow S-scale storm level thresholds.\n\nSolar Radiation Storm Forecast for Dec 26-Dec 28 2026\n\n              Dec 26  Dec 27  Dec 28\nS1 or greater    1%      1%      1%\n\nRationale: No S1 (Minor) or greater solar radiation storms are expected.\nNo significant active region activity favorable for radiation storm\nproduction is forecast.\n\nC. NOAA Radio Blackout Activity and Forecast\n\nNo radio blackouts were observed over the past 24 hours.\n\nRadio Blackout Forecast for Dec 26-Dec 28 2026\n\n              Dec 26        Dec 27        Dec 28\nR1-R2            5%            5%            5%\nR3 or greater    1%            1%            1%\n\nRationale: No R1 (Minor) or greater radio blackouts are expected. No\nsignificant active region flare activity is forecast.\n",
+    "retrievedAt": "2026-12-27T06:05:49.918482+00:00",
+    "bulletin": ":Product: 3-Day Forecast\n:Issued: 2026 Dec 27 0030 UTC\n# Prepared by the U.S. Dept. of Commerce, NOAA, Space Weather Prediction Center\n#\nA. NOAA Geomagnetic Activity Observation and Forecast\n\nThe greatest observed 3 hr Kp over the past 24 hours was 2 (below NOAA\nScale levels).\nThe greatest expected 3 hr Kp for Dec 27-Dec 29 2026 is 3.67 (below NOAA\nScale levels).\n\nNOAA Kp index breakdown Dec 27-Dec 29 2026\n\n             Dec 27       Dec 28       Dec 29\n00-03UT       2.00         2.33         1.67         \n03-06UT       3.67         2.67         1.67         \n06-09UT       1.67         2.67         1.67         \n09-12UT       0.67         2.00         1.33         \n12-15UT       0.67         1.00         0.67         \n15-18UT       1.00         1.67         0.67         \n18-21UT       3.67         2.00         1.67         \n21-00UT       2.67         2.33         1.67         \n\nRationale: No G1 (Minor) or greater geomagnetic storms are expected. No\nsignificant transient or recurrent solar wind features are forecast.\n\nB. NOAA Solar Radiation Activity Observation and Forecast\n\nSolar radiation, as observed by NOAA GOES-18 over the past 24 hours, was\nbelow S-scale storm level thresholds.\n\nSolar Radiation Storm Forecast for Dec 27-Dec 29 2026\n\n              Dec 27  Dec 28  Dec 29\nS1 or greater    1%      1%      1%\n\nRationale: No S1 (Minor) or greater solar radiation storms are expected.\nNo significant active region activity favorable for radiation storm\nproduction is forecast.\n\nC. NOAA Radio Blackout Activity and Forecast\n\nNo radio blackouts were observed over the past 24 hours.\n\nRadio Blackout Forecast for Dec 27-Dec 29 2026\n\n              Dec 27        Dec 28        Dec 29\nR1-R2            5%            5%            5%\nR3 or greater    1%            1%            1%\n\nRationale: No R1 (Minor) or greater radio blackouts are expected. No\nsignificant active region flare activity is forecast.\n",
     "usedAsModelInput": false
   },
   "coronalHoleGuidance": {
     "source": "WXF CH/HSS current.json",
-    "observationTime": "2026-12-26T22:48:04Z",
-    "availableAt": "2026-12-26T23:45:59Z",
+    "observationTime": "2026-12-27T05:00:04Z",
+    "availableAt": "2026-12-27T06:00:02Z",
     "measurementEngine": "chhss-euv-hmi-20260919.2",
     "holes": [
       {
-        "id": "CH-20261226-01",
-        "latitude": -20.469537270908578,
-        "longitude": -28.290561681697877,
-        "cmd": -28.290561681697877,
-        "areaDisk": 0.026925158382041764,
-        "areaFraction": 0.026925158382041764,
-        "areaPct": 2.6925158382041765,
-        "width": 66.44410949131401,
+        "id": "CH-20261227-01",
+        "latitude": -20.236145514680047,
+        "longitude": -24.403830354169557,
+        "cmd": -24.403830354169557,
+        "areaDisk": 0.030360029366844846,
+        "areaFraction": 0.030360029366844846,
+        "areaPct": 3.0360029366844845,
+        "width": 71.78424011604136,
         "quantitative": true,
-        "time": "2026-12-26T22:48:04Z"
+        "time": "2026-12-27T05:00:04Z"
       },
       {
-        "id": "CH-20261226-02",
-        "latitude": -16.98646052832932,
-        "longitude": 5.615742246079036,
-        "cmd": 5.615742246079036,
-        "areaDisk": 0.012796572270790223,
-        "areaFraction": 0.012796572270790223,
-        "areaPct": 1.2796572270790223,
-        "width": 22.283889136722774,
+        "id": "CH-20261227-02",
+        "latitude": -15.331251371482818,
+        "longitude": 10.330532678211702,
+        "cmd": 10.330532678211702,
+        "areaDisk": 0.012005311104960475,
+        "areaFraction": 0.012005311104960475,
+        "areaPct": 1.2005311104960474,
+        "width": 15.859231897975771,
         "quantitative": true,
-        "time": "2026-12-26T22:48:04Z"
+        "time": "2026-12-27T05:00:04Z"
       },
       {
-        "id": "CH-20261226-03",
-        "latitude": 17.83837399371042,
-        "longitude": 10.289218984964469,
-        "cmd": 10.289218984964469,
-        "areaDisk": 0.0015706984014688362,
-        "areaFraction": 0.0015706984014688362,
-        "areaPct": 0.1570698401468836,
-        "width": 6.471209162410016,
+        "id": "CH-20261227-03",
+        "latitude": 32.9509057440584,
+        "longitude": -10.15852589203174,
+        "cmd": -10.15852589203174,
+        "areaDisk": 0.011828082507133715,
+        "areaFraction": 0.011828082507133715,
+        "areaPct": 1.1828082507133715,
+        "width": 26.695393110923174,
         "quantitative": true,
-        "time": "2026-12-26T22:48:04Z"
+        "time": "2026-12-27T05:00:04Z"
+      },
+      {
+        "id": "CH-20261227-04",
+        "latitude": -21.046384277608123,
+        "longitude": 0.44972602064725953,
+        "cmd": 0.44972602064725953,
+        "areaDisk": 0.002111331991501393,
+        "areaFraction": 0.002111331991501393,
+        "areaPct": 0.21113319915013928,
+        "width": 4.880140936597396,
+        "quantitative": true,
+        "time": "2026-12-27T05:00:04Z"
       }
     ],
     "usedAsModelInput": false,
     "reason": "Consistent as-issued CH forecast history is still accumulating; 27-day wind recurrence is a separate trained predictor.",
     "recurrencePublication": {
-      "generatedAt": "2026-12-26T23:45:53Z",
+      "generatedAt": "2026-12-27T05:59:53Z",
       "source": "NASA OMNI2 retrospective hourly",
       "coverage": {
         "ok": true,
         "state": "complete",
-        "generatedAt": "2026-12-26T23:45:53Z",
+        "generatedAt": "2026-12-27T05:59:53Z",
         "rows": 1800,
-        "validSpeedHours": 1178,
-        "firstValidHour": "2026-10-13T00:00:00Z",
+        "validSpeedHours": 1172,
+        "firstValidHour": "2026-10-13T06:00:00Z",
         "lastValidHour": "2026-12-01T01:00:00Z",
         "minimumDailyHours": 18,
         "forecastDays": [
-          {
-            "validDate": "2026-12-26",
-            "analogDate": "2026-11-29",
-            "validHours": 24,
-            "speed": 456.875
-          },
           {
             "validDate": "2026-12-27",
             "analogDate": "2026-11-30",
@@ -3586,6 +4654,12 @@
             "analogDate": "2026-12-05",
             "validHours": 0,
             "speed": null
+          },
+          {
+            "validDate": "2027-01-02",
+            "analogDate": "2026-12-06",
+            "validHours": 0,
+            "speed": null
           }
         ]
       }
@@ -3593,9 +4667,9 @@
   },
   "huxtGuidance": {
     "schemaVersion": "wxf-huxt-1",
-    "issuedAt": "2026-12-26T23:47:09.038680+00:00",
+    "issuedAt": "2026-12-27T06:02:46.658107+00:00",
     "status": "withheld",
-    "reason": "HUXt inputs/run unavailable: HTTPSConnectionPool(host='kauai.ccmc.gsfc.nasa.gov', port=443): Max retries exceeded with url: /DONKI/WS/get/CMEAnalysis?startDate=2026-12-18&endDate=2026-12-26&mostAccurateOnly=true&catalog=M2M_CATAL",
+    "reason": "HUXt inputs/run unavailable: HTTPSConnectionPool(host='kauai.ccmc.gsfc.nasa.gov', port=443): Max retries exceeded with url: /DONKI/WS/get/CMEAnalysis?startDate=2026-12-19&endDate=2026-12-27&mostAccurateOnly=true&catalog=M2M_CATAL",
     "boundary": null,
     "cmeInputs": null,
     "source": null,

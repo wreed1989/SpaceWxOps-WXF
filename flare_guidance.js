@@ -93,7 +93,7 @@ window.FLARE_GUIDANCE_PAYLOAD = {
     },
     {
       "component_id": "HARP14309",
-      "m1": 3.254564102384061,
+      "m1": 3.2545641023840597,
       "x1": 0.1542865728578979
     },
     {
@@ -103,8 +103,8 @@ window.FLARE_GUIDANCE_PAYLOAD = {
     },
     {
       "component_id": "HARP14318",
-      "m1": 0.06804648957054171,
-      "x1": 0.035368529524601705
+      "m1": 0.06804648957054027,
+      "x1": 0.03536852952460167
     }
   ],
   "regions": [
@@ -379,7 +379,7 @@ window.FLARE_GUIDANCE_PAYLOAD = {
     }
   ],
   "external_sources": {
-    "generated_at": "2026-12-28T01:13:06Z",
+    "generated_at": "2026-12-28T02:11:37Z",
     "script_version": "1.0.0",
     "sidc_direct": {
       "ok": true,
@@ -924,7 +924,7 @@ window.FLARE_GUIDANCE_PAYLOAD = {
     "flarecast": {
       "ok": false,
       "url": "https://api.flarecast.eu/api/prediction/flarecast_latest.xml",
-      "detail": "ConnectTimeout: HTTPSConnectionPool(host='api.flarecast.eu', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='api.flarecast.eu', port=443) at 0x7f4492633b10>, 'Connection to api.flarecast.eu timed out. (connect timeout=30)'))"
+      "detail": "ConnectTimeout: HTTPSConnectionPool(host='api.flarecast.eu', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='api.flarecast.eu', port=443) at 0x7fafa6583250>, 'Connection to api.flarecast.eu timed out. (connect timeout=30)'))"
     },
     "swpc": {
       "ok": true,

@@ -1,6 +1,63 @@
 {
   "rows": [
     {
+      "cmeID": "2026-12-29T19:36:00-CME-001",
+      "observedTime": "2026-12-29T19:36Z",
+      "noArrivalObserved": false,
+      "arrivalTime": null,
+      "maxKP": null,
+      "dstMin": null,
+      "dstMinTime": null,
+      "cmeNote": "CME first seem to the E in SOHO LASCO C2 starting at 2026-12-29T19:36Z. It it also seen to the E in SOHO LASCO C3 and GOES CCOR-1 but is covered by a real-time data gap in STEREO A COR2. The source of this CME is a filament eruption best seen in SDO AIA 304 with the filament starting to lift off around 2026-12-29T18:00Z. The footpoints of the filament are centered at approximately S05E15 and S12E45 at the time of eruption. The filament may extend as far east as E65. The filamentary material appears to be mostly directed eastward and slightly northward likely due to the proximity to the eastern extent of a large coronal hole than has portions spanning W40 to E50.",
+      "predictions": [
+        {
+          "predictedMethodName": "WSA-ENLIL + Cone (NASA M2M)",
+          "submissionTime": "2026-12-29T21:50Z",
+          "predictedArrivalTime": "2027-01-01T12:00Z",
+          "uncertaintyMinusInHrs": 7.0,
+          "uncertaintyPlusInHrs": 7.0,
+          "confidenceInPercentage": null,
+          "predictedMaxKpLowerRange": 3.0,
+          "predictedMaxKpUpperRange": 4.0,
+          "predictedDstMin": null,
+          "predictedDstMinTime": null,
+          "differenceInHrs": null,
+          "leadTimeInHrs": "62.17",
+          "predictionNote": "## Community Coordinated Modeling Center Database Of Notifications, Knowledge, Information ( CCMC DONKI )\n## Message Type: Space Weather Notification - CME (OSIRIS-APEX, Europa Clipper, Missions Near Earth)\n##\n## Message Issue Date: 2026-12-29T21:50:38Z\n## Message ID: 20261229-AL-001\n##\n## Disclaimer: NOAA's Space Weather Prediction Center is the United States Government official source for space weather forecasts. This \"Experimental Research Information\" consists of preliminary NASA research products and should be interpreted and used accordingly.\n\n\n## Summary:\n\nO-type CME detected by GOES / SOHO. \n\nStart time of the event: 2026-12-29T19:36Z.\n\nEstimated speed: ~1144 km/s.\n\nEstimated opening half-angle: 29 deg.\n\nDirection (lon./lat.): -45/5 in Heliocentric Earth Equatorial coordinates.\n\nActivity ID: 2026-12-29T19:36:00-CME-001\n\nBased on preliminary analysis by the Moon to Mars Space Weather Analysis Office and heliospheric modeling carried out at NASA Community Coordinated Modeling Center, it is estimated that this CME may affect OSIRIS-APEX and Europa Clipper (glancing blow).  The leading edge of the CME will reach OSIRIS-APEX at 2026-12-31T16:38Z (plus minus 7 hours). The flank of the CME may reach Europa Clipper at 2027-01-02T02:00Z (plus minus 7 hours).\n\nThe simulation also indicates that the CME may have a glancing blow at NASA missions near Earth. Simulations indicate that the flank of the CME will reach NASA missions near Earth at about 2027-01-01T12:00Z (plus minus 7 hours). The roughly estimated expected range of the maximum Kp index is 3-4 (below minor).\n   \n  \nLinks to the movies of the modeled event (includes CME: 2026-12-29T19:36:00-CME-001):\n\nhttps://iswa.gsfc.nasa.gov/api/redirect?filename=20261229_223400_2.0_anim.tim-den.gif\nhttps://iswa.gsfc.nasa.gov/api/redirect?filename=20261229_223400_2.0_anim.tim-vel.gif\nhttps://iswa.gsfc.nasa.gov/api/redirect?filename=20261229_223400_2.0_ENLIL_CONE_timeline.gif\nhttps://iswa.gsfc.nasa.gov/api/redirect?filename=20261229_223400_2.0_ENLIL_CONE_Osiris_timeline.gif\nhttps://iswa.gsfc.nasa.gov/api/redirect?filename=20261229_223400_2.0_ENLIL_CONE_EuropaClippr_timeline.gif\n\n\n## Notes: \n\n\nSCORE CME typification system:\nS-type: CMEs with speeds less than 500 km/s\nC-type: Common 500-999 km/s\nO-type: Occasional 1000-1999 km/s\nR-type: Rare 2000-2999 km/s\nER-type: Extremely Rare >3000 km/s\n\n\nCommunity Coordinated Modeling Center Database Of Notifications, Knowledge, Information (CCMC DONKI) Disclaimer\n\nData and/or information stored within the CCMC DONKI is provided \"as is\" without any warranty of any kind, either expressed, implied, or statutory, including, but not limited to, any warranty that the data and/or information will conform to specifications, any implied warranties of merchantability, fitness for a particular purpose, or freedom from infringement, any warranty that the information will be error free, or any warranty that documentation, if provided, will conform to the data and/or information. In no event shall the United States Government, or its contractors or subcontractors, be liable for any damages, including, but not limited to, direct, indirect, special or consequential damages, arising out of, resulting from, or in any way connected with this information, whether or not based upon warranty, contract, tort, or otherwise, whether or not injury was sustained by persons or property or otherwise, and whether or not loss was sustained from, or arose out of the results of, or use of, the data and/or information. The United States Government disclaims all warranties and liabilities regarding third party data and/or information, if present in the data and/or information generated and/or compiled by CCMC DONKI, and distributes it \"as is\".\n\nUse of data and/or information stored within the CCMC DONKI does not, in any manner, constitute an endorsement by NASA of any test results, resulting designs, hardware, or other matters. Use of data and/or information stored within the CCMC DONKI does not, in any manner, constitute the grant of a license to RECIPIENT under any NASA copyright, patent, patent application or other intellectual property.\n\nThe terms of this disclaimer shall be construed, and the legal relations between the parties hereto shall be determined, in accordance with United States federal law.\n\nNOAA's Space Weather Prediction Center is the United States Government official source for space weather forecasts. This \"Experimental Research Information\" consists of preliminary NASA research products and should be interpreted and used accordingly."
+        },
+        {
+          "predictedMethodName": "Average of all Methods",
+          "submissionTime": "2026-12-29T21:51Z",
+          "predictedArrivalTime": "2027-01-01T12:00Z",
+          "uncertaintyMinusInHrs": null,
+          "uncertaintyPlusInHrs": null,
+          "confidenceInPercentage": null,
+          "predictedMaxKpLowerRange": 3.0,
+          "predictedMaxKpUpperRange": 4.0,
+          "predictedDstMin": null,
+          "predictedDstMinTime": null,
+          "differenceInHrs": null,
+          "leadTimeInHrs": "62.15",
+          "predictionNote": "Auto-generated average of all methods forecast."
+        },
+        {
+          "predictedMethodName": "Median of all Methods",
+          "submissionTime": "2026-12-29T21:51Z",
+          "predictedArrivalTime": "2027-01-01T12:00Z",
+          "uncertaintyMinusInHrs": null,
+          "uncertaintyPlusInHrs": null,
+          "confidenceInPercentage": null,
+          "predictedMaxKpLowerRange": 3.0,
+          "predictedMaxKpUpperRange": 4.0,
+          "predictedDstMin": null,
+          "predictedDstMinTime": null,
+          "differenceInHrs": null,
+          "leadTimeInHrs": "62.15",
+          "predictionNote": "Auto-generated median of all methods forecast."
+        }
+      ]
+    },
+    {
       "cmeID": "2026-12-22T18:00:00-CME-001",
       "observedTime": "2026-12-22T18:00Z",
       "noArrivalObserved": true,
@@ -923,7 +980,7 @@
     }
   ],
   "source": "https://ccmc.gsfc.nasa.gov/CMESB-Earth/WS/get/predictions?CMEtimeStart=2026-11-29&CMEtimeEnd=2026-12-30&closeOutCMEsOnly=false&skipNoArrivalObservedCMEs=false",
-  "retrievedAt": "2026-12-29T17:13:17.625189+00:00",
+  "retrievedAt": "2026-12-29T22:45:03.739767+00:00",
   "windowStart": "2026-11-29",
   "windowEnd": "2026-12-30"
 }

@@ -63,20 +63,15 @@ window.FLARE_GUIDANCE_PAYLOAD = {
   "wxf_full_disk": {
     "method": "union_of_unique_region_components",
     "formula": "1 - product(1 - regional probability)",
-    "components": 8,
-    "numbered_regions": 8,
+    "components": 7,
+    "numbered_regions": 7,
     "sharp_regions": 5,
     "shared_harp_region_values": 0,
-    "fallback_regions": 3,
+    "fallback_regions": 2,
     "unnumbered_or_farside_residual": false,
     "note": "Coverage aggregate, not a separately trained full-disk classifier. Shared HARP probabilities are included once. The product formula assumes independent components and is not a validated full-disk calibration."
   },
   "wxf_region_components": [
-    {
-      "component_id": "AR14594-fallback",
-      "m1": 3.698416818063846,
-      "x1": 0.24656112120425644
-    },
     {
       "component_id": "AR14601-fallback",
       "m1": 3.0,
@@ -122,16 +117,16 @@ window.FLARE_GUIDANCE_PAYLOAD = {
         "message": "Visible-disk WXF coverage aggregate. Accepted SHARP components and explicit morphology/climatology fallbacks are combined once per HARP/region."
       },
       "drivers": [
-        "8 numbered active regions represented",
-        "5 SHARP region values; 3 fallbacks",
+        "7 numbered active regions represented",
+        "5 SHARP region values; 2 fallbacks",
         "Regional probabilities combined as 1 - product(1 - p_i)",
         "Shared HARPs counted once in the full-disk aggregate",
         "No unnumbered or farside residual term"
       ],
       "members": {
         "sharpmag": {
-          "m1": 12.1,
-          "x1": 0.7,
+          "m1": 8.7,
+          "x1": 0.5,
           "source": "WXF sharp-mag-20260903-xstruct-history-v3 regional combination",
           "quality": "research",
           "method": "regional_union_with_explicit_fallbacks"
@@ -159,40 +154,9 @@ window.FLARE_GUIDANCE_PAYLOAD = {
       }
     },
     {
-      "id": "AR14594",
-      "label": "AR 14594",
-      "location": "N13W88",
-      "mcintosh": "",
-      "quality": {
-        "level": "fallback",
-        "message": "Numbered region is represented, but no accepted live SHARP vector was available; this is not a SHARP magnetic inference."
-      },
-      "members": {
-        "sharpmag": {
-          "m1": 3.7,
-          "x1": 0.2,
-          "source": "WXF training-climatology coverage fallback",
-          "quality": "research-coverage-fallback",
-          "method": "morphology_fallback",
-          "component_id": "AR14594-fallback"
-        },
-        "swpc": {
-          "m1": 1.0,
-          "x1": 1.0,
-          "source": "NOAA/SWPC numbered-region flare forecast",
-          "quality": "official-operational",
-          "method": "official_swpc"
-        }
-      },
-      "drivers": [
-        "McIntosh class unavailable or absent from published table",
-        "No accepted live single-region SHARP vector"
-      ]
-    },
-    {
       "id": "AR14596",
       "label": "AR 14596",
-      "location": "N04W45",
+      "location": "N04W60",
       "mcintosh": "",
       "quality": {
         "level": "research",
@@ -208,8 +172,8 @@ window.FLARE_GUIDANCE_PAYLOAD = {
           "component_id": "HARP14306"
         },
         "swpc": {
-          "m1": 1.0,
-          "x1": 1.0,
+          "m1": 0.0,
+          "x1": 0.0,
           "source": "NOAA/SWPC numbered-region flare forecast",
           "quality": "official-operational",
           "method": "official_swpc"
@@ -225,7 +189,7 @@ window.FLARE_GUIDANCE_PAYLOAD = {
     {
       "id": "AR14597",
       "label": "AR 14597",
-      "location": "S10E10",
+      "location": "S10W04",
       "mcintosh": "DAI",
       "quality": {
         "level": "research",
@@ -241,8 +205,8 @@ window.FLARE_GUIDANCE_PAYLOAD = {
           "component_id": "HARP14309"
         },
         "swpc": {
-          "m1": 10.0,
-          "x1": 1.0,
+          "m1": 0.0,
+          "x1": 0.0,
           "source": "NOAA/SWPC numbered-region flare forecast",
           "quality": "official-operational",
           "method": "official_swpc"
@@ -258,7 +222,7 @@ window.FLARE_GUIDANCE_PAYLOAD = {
     {
       "id": "AR14598",
       "label": "AR 14598",
-      "location": "N17W09",
+      "location": "N17W23",
       "mcintosh": "AXX",
       "quality": {
         "level": "research",
@@ -274,8 +238,8 @@ window.FLARE_GUIDANCE_PAYLOAD = {
           "component_id": "HARP14318"
         },
         "swpc": {
-          "m1": 1.0,
-          "x1": 1.0,
+          "m1": 0.0,
+          "x1": 0.0,
           "source": "NOAA/SWPC numbered-region flare forecast",
           "quality": "official-operational",
           "method": "official_swpc"
@@ -291,7 +255,7 @@ window.FLARE_GUIDANCE_PAYLOAD = {
     {
       "id": "AR14599",
       "label": "AR 14599",
-      "location": "S05E25",
+      "location": "S05E10",
       "mcintosh": "AXX",
       "quality": {
         "level": "research",
@@ -307,8 +271,8 @@ window.FLARE_GUIDANCE_PAYLOAD = {
           "component_id": "HARP14312"
         },
         "swpc": {
-          "m1": 1.0,
-          "x1": 1.0,
+          "m1": 0.0,
+          "x1": 0.0,
           "source": "NOAA/SWPC numbered-region flare forecast",
           "quality": "official-operational",
           "method": "official_swpc"
@@ -324,7 +288,7 @@ window.FLARE_GUIDANCE_PAYLOAD = {
     {
       "id": "AR14600",
       "label": "AR 14600",
-      "location": "N06E45",
+      "location": "N06E30",
       "mcintosh": "HSX",
       "quality": {
         "level": "research",
@@ -340,8 +304,8 @@ window.FLARE_GUIDANCE_PAYLOAD = {
           "component_id": "HARP14316"
         },
         "swpc": {
-          "m1": 1.0,
-          "x1": 1.0,
+          "m1": 0.0,
+          "x1": 0.0,
           "source": "NOAA/SWPC numbered-region flare forecast",
           "quality": "official-operational",
           "method": "official_swpc"
@@ -357,7 +321,7 @@ window.FLARE_GUIDANCE_PAYLOAD = {
     {
       "id": "AR14601",
       "label": "AR 14601",
-      "location": "N06E58",
+      "location": "N06E43",
       "mcintosh": "HSX",
       "quality": {
         "level": "fallback",
@@ -373,8 +337,8 @@ window.FLARE_GUIDANCE_PAYLOAD = {
           "component_id": "AR14601-fallback"
         },
         "swpc": {
-          "m1": 1.0,
-          "x1": 1.0,
+          "m1": 0.0,
+          "x1": 0.0,
           "source": "NOAA/SWPC numbered-region flare forecast",
           "quality": "official-operational",
           "method": "official_swpc"
@@ -388,7 +352,7 @@ window.FLARE_GUIDANCE_PAYLOAD = {
     {
       "id": "AR14602",
       "label": "AR 14602",
-      "location": "N19E63",
+      "location": "N19E49",
       "mcintosh": "BXO",
       "quality": {
         "level": "fallback",
@@ -404,8 +368,8 @@ window.FLARE_GUIDANCE_PAYLOAD = {
           "component_id": "AR14602-fallback"
         },
         "swpc": {
-          "m1": 10.0,
-          "x1": 1.0,
+          "m1": 0.0,
+          "x1": 0.0,
           "source": "NOAA/SWPC numbered-region flare forecast",
           "quality": "official-operational",
           "method": "official_swpc"
@@ -418,7 +382,7 @@ window.FLARE_GUIDANCE_PAYLOAD = {
     }
   ],
   "external_sources": {
-    "generated_at": "2026-12-29T04:14:33Z",
+    "generated_at": "2026-12-29T07:11:26Z",
     "script_version": "1.0.0",
     "sidc_direct": {
       "ok": true,
@@ -963,7 +927,7 @@ window.FLARE_GUIDANCE_PAYLOAD = {
     "flarecast": {
       "ok": false,
       "url": "https://api.flarecast.eu/api/prediction/flarecast_latest.xml",
-      "detail": "ConnectTimeout: HTTPSConnectionPool(host='api.flarecast.eu', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='api.flarecast.eu', port=443) at 0x7fb55b1ef250>, 'Connection to api.flarecast.eu timed out. (connect timeout=30)'))"
+      "detail": "ConnectTimeout: HTTPSConnectionPool(host='api.flarecast.eu', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='api.flarecast.eu', port=443) at 0x7f3d113ef250>, 'Connection to api.flarecast.eu timed out. (connect timeout=30)'))"
     },
     "swpc": {
       "ok": true,

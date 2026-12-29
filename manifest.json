@@ -1,33 +1,21 @@
 {
   "schemaVersion": "ops-delivery-1",
-  "checkedAt": "2026-12-28T16:26:11.864966+00:00",
+  "checkedAt": "2026-12-29T01:05:28.417050+00:00",
   "products": {
     "scoreboard": {
       "status": "available",
-      "events": 14,
-      "retrievedAt": "2026-12-28T16:26:12.362041+00:00",
+      "events": 13,
+      "retrievedAt": "2026-12-29T01:05:28.524826+00:00",
       "attempts": []
     },
     "refm": {
       "status": "available",
-      "issuedAt": "2026-12-28T00:14:00+00:00"
-    },
-    "huxtAnimation": {
-      "path": "huxt-animation.mp4",
-      "sourceURL": "https://swxforecastlab.s3.eu-west-2.amazonaws.com/WSA_DONKI_huxt_animation_latest.mp4",
-      "retrievedAt": "2026-12-28T16:26:13.566407+00:00",
-      "httpLastModified": "Mon, 28 Dec 2026 13:00:06 GMT",
-      "sha256": "f6d567092558e66a1ec5a8649a4eb1d41e8f3309a63721e0fe6e77081271b697",
-      "bytes": 856978,
-      "kind": "video",
-      "frames": null,
-      "status": "available",
-      "issueTimeSource": "Read model times on provider animation"
+      "issuedAt": "2026-12-29T00:14:00+00:00"
     },
     "m2mAnimation": {
       "path": "m2m-animation.gif",
       "sourceURL": "https://iswa.ccmc.gsfc.nasa.gov/iswa_data_tree/model/heliosphere/wsa-enlil-cone/animation-cme-velocity/2026/12/20261223_063000_2.0_anim.tim-vel.gif",
-      "retrievedAt": "2026-12-28T16:26:13.852609+00:00",
+      "retrievedAt": "2026-12-29T01:05:28.910170+00:00",
       "httpLastModified": "Wed, 23 Dec 2026 02:31:39 GMT",
       "sha256": "7b25084e7a211381e47984803ddfba30dc5a40fca976572ef0e2b39c5d9a6639",
       "bytes": 2245234,
@@ -38,10 +26,22 @@
       "event": "2026-12-22T18:00:00-CME-001",
       "method": "WSA-ENLIL + Cone (NASA M2M)"
     },
+    "huxtAnimation": {
+      "path": "huxt-animation.mp4",
+      "sourceURL": "https://swxforecastlab.s3.eu-west-2.amazonaws.com/WSA_DONKI_huxt_animation_latest.mp4",
+      "retrievedAt": "2026-12-29T01:05:29.443340+00:00",
+      "httpLastModified": "Tue, 29 Dec 2026 01:00:06 GMT",
+      "sha256": "0ccf45c7f44680205387e203067f5616a9daab0c1c6228712fcee03d0c5f0dbf",
+      "bytes": 907608,
+      "kind": "video",
+      "frames": null,
+      "status": "available",
+      "issueTimeSource": "Read model times on provider animation"
+    },
     "electron-fluence.json": {
       "status": "experimental",
-      "issuedAt": "2026-12-28T16:26:11.318756+00:00",
-      "dataAsOf": "2026-12-28T16:00:00+00:00",
+      "issuedAt": "2026-12-29T01:05:27.660775+00:00",
+      "dataAsOf": "2026-12-29T00:00:00+00:00",
       "modelSHA256": "929c5ee2a3d24db0838a4d389ae996d165bcf1c54dbedc9719ac38c82f241732"
     }
   }

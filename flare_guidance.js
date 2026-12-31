@@ -78,13 +78,13 @@ window.FLARE_GUIDANCE_PAYLOAD = {
     },
     {
       "component_id": "AR14603-fallback",
-      "m1": 3.0,
-      "x1": 0.0
+      "m1": 3.698416818063846,
+      "x1": 0.24656112120425644
     },
     {
       "component_id": "AR14604-fallback",
-      "m1": 1.0,
-      "x1": 0.0
+      "m1": 3.698416818063846,
+      "x1": 0.24656112120425644
     },
     {
       "component_id": "HARP14309",
@@ -93,7 +93,7 @@ window.FLARE_GUIDANCE_PAYLOAD = {
     },
     {
       "component_id": "HARP14312",
-      "m1": 0.5272203963203855,
+      "m1": 0.527220396320385,
       "x1": 0.06440494494258799
     },
     {
@@ -103,7 +103,7 @@ window.FLARE_GUIDANCE_PAYLOAD = {
     },
     {
       "component_id": "HARP14318",
-      "m1": 1.441961250836744,
+      "m1": 1.4419612508367456,
       "x1": 0.08897486194454572
     },
     {
@@ -134,8 +134,8 @@ window.FLARE_GUIDANCE_PAYLOAD = {
       ],
       "members": {
         "sharpmag": {
-          "m1": 16.2,
-          "x1": 1.1,
+          "m1": 19.1,
+          "x1": 1.6,
           "source": "WXF sharp-mag-20260903-xstruct-history-v3 regional combination",
           "quality": "research",
           "method": "regional_union_with_explicit_fallbacks"
@@ -165,7 +165,7 @@ window.FLARE_GUIDANCE_PAYLOAD = {
     {
       "id": "AR14596",
       "label": "AR 14596",
-      "location": "N04W75",
+      "location": "N04W90",
       "mcintosh": "",
       "quality": {
         "level": "fallback",
@@ -181,8 +181,8 @@ window.FLARE_GUIDANCE_PAYLOAD = {
           "component_id": "AR14596-fallback"
         },
         "swpc": {
-          "m1": 1.0,
-          "x1": 1.0,
+          "m1": 0.0,
+          "x1": 0.0,
           "source": "NOAA/SWPC numbered-region flare forecast",
           "quality": "official-operational",
           "method": "official_swpc"
@@ -196,8 +196,8 @@ window.FLARE_GUIDANCE_PAYLOAD = {
     {
       "id": "AR14597",
       "label": "AR 14597",
-      "location": "S09W17",
-      "mcintosh": "HRX",
+      "location": "S09W30",
+      "mcintosh": "",
       "quality": {
         "level": "research",
         "message": "SHARP NRT record age 3.0 h; single-region HARP; |LON_FWT|=10.0°"
@@ -212,8 +212,8 @@ window.FLARE_GUIDANCE_PAYLOAD = {
           "component_id": "HARP14309"
         },
         "swpc": {
-          "m1": 1.0,
-          "x1": 1.0,
+          "m1": 0.0,
+          "x1": 0.0,
           "source": "NOAA/SWPC numbered-region flare forecast",
           "quality": "official-operational",
           "method": "official_swpc"
@@ -229,8 +229,8 @@ window.FLARE_GUIDANCE_PAYLOAD = {
     {
       "id": "AR14598",
       "label": "AR 14598",
-      "location": "N18W39",
-      "mcintosh": "DRO",
+      "location": "N17W50",
+      "mcintosh": "",
       "quality": {
         "level": "research",
         "message": "SHARP NRT record age 3.0 h; single-region HARP; |LON_FWT|=33.1°"
@@ -245,8 +245,8 @@ window.FLARE_GUIDANCE_PAYLOAD = {
           "component_id": "HARP14318"
         },
         "swpc": {
-          "m1": 1.0,
-          "x1": 1.0,
+          "m1": 0.0,
+          "x1": 0.0,
           "source": "NOAA/SWPC numbered-region flare forecast",
           "quality": "official-operational",
           "method": "official_swpc"
@@ -262,7 +262,7 @@ window.FLARE_GUIDANCE_PAYLOAD = {
     {
       "id": "AR14599",
       "label": "AR 14599",
-      "location": "S04W03",
+      "location": "S04W18",
       "mcintosh": "AXX",
       "quality": {
         "level": "research",
@@ -278,8 +278,8 @@ window.FLARE_GUIDANCE_PAYLOAD = {
           "component_id": "HARP14312"
         },
         "swpc": {
-          "m1": 1.0,
-          "x1": 1.0,
+          "m1": 0.0,
+          "x1": 0.0,
           "source": "NOAA/SWPC numbered-region flare forecast",
           "quality": "official-operational",
           "method": "official_swpc"
@@ -295,8 +295,8 @@ window.FLARE_GUIDANCE_PAYLOAD = {
     {
       "id": "AR14600",
       "label": "AR 14600",
-      "location": "N09E19",
-      "mcintosh": "DSO",
+      "location": "N07E04",
+      "mcintosh": "",
       "quality": {
         "level": "research",
         "message": "SHARP NRT record age 3.0 h; single-region HARP; |LON_FWT|=21.3°"
@@ -311,8 +311,8 @@ window.FLARE_GUIDANCE_PAYLOAD = {
           "component_id": "HARP14316"
         },
         "swpc": {
-          "m1": 5.0,
-          "x1": 1.0,
+          "m1": 0.0,
+          "x1": 0.0,
           "source": "NOAA/SWPC numbered-region flare forecast",
           "quality": "official-operational",
           "method": "official_swpc"
@@ -328,8 +328,8 @@ window.FLARE_GUIDANCE_PAYLOAD = {
     {
       "id": "AR14601",
       "label": "AR 14601",
-      "location": "N07E33",
-      "mcintosh": "HRX",
+      "location": "N07E18",
+      "mcintosh": "",
       "quality": {
         "level": "research",
         "message": "SHARP NRT record age 3.0 h; single-region HARP; |LON_FWT|=35.6°"
@@ -344,8 +344,8 @@ window.FLARE_GUIDANCE_PAYLOAD = {
           "component_id": "HARP14322"
         },
         "swpc": {
-          "m1": 1.0,
-          "x1": 1.0,
+          "m1": 0.0,
+          "x1": 0.0,
           "source": "NOAA/SWPC numbered-region flare forecast",
           "quality": "official-operational",
           "method": "official_swpc"
@@ -361,8 +361,8 @@ window.FLARE_GUIDANCE_PAYLOAD = {
     {
       "id": "AR14602",
       "label": "AR 14602",
-      "location": "N20E38",
-      "mcintosh": "AXX",
+      "location": "N13E22",
+      "mcintosh": "",
       "quality": {
         "level": "research",
         "message": "SHARP NRT record age 3.0 h; single-region HARP; |LON_FWT|=38.2°"
@@ -377,8 +377,8 @@ window.FLARE_GUIDANCE_PAYLOAD = {
           "component_id": "HARP14323"
         },
         "swpc": {
-          "m1": 5.0,
-          "x1": 1.0,
+          "m1": 0.0,
+          "x1": 0.0,
           "source": "NOAA/SWPC numbered-region flare forecast",
           "quality": "official-operational",
           "method": "official_swpc"
@@ -394,68 +394,68 @@ window.FLARE_GUIDANCE_PAYLOAD = {
     {
       "id": "AR14603",
       "label": "AR 14603",
-      "location": "S03E62",
-      "mcintosh": "HSX",
+      "location": "S03E45",
+      "mcintosh": "",
       "quality": {
         "level": "fallback",
         "message": "Numbered region is represented, but no accepted live SHARP vector was available; this is not a SHARP magnetic inference."
       },
       "members": {
         "sharpmag": {
-          "m1": 3.0,
-          "x1": 0.0,
-          "source": "Bloomfield et al. (2012) McIntosh-Poisson coverage fallback",
+          "m1": 3.7,
+          "x1": 0.2,
+          "source": "WXF training-climatology coverage fallback",
           "quality": "research-coverage-fallback",
           "method": "morphology_fallback",
           "component_id": "AR14603-fallback"
         },
         "swpc": {
-          "m1": 1.0,
-          "x1": 1.0,
+          "m1": 0.0,
+          "x1": 0.0,
           "source": "NOAA/SWPC numbered-region flare forecast",
           "quality": "official-operational",
           "method": "official_swpc"
         }
       },
       "drivers": [
-        "McIntosh HSX",
+        "McIntosh class unavailable or absent from published table",
         "No accepted live single-region SHARP vector"
       ]
     },
     {
       "id": "AR14604",
       "label": "AR 14604",
-      "location": "S12E04",
-      "mcintosh": "BXO",
+      "location": "S12W10",
+      "mcintosh": "",
       "quality": {
         "level": "fallback",
         "message": "Numbered region is represented, but no accepted live SHARP vector was available; this is not a SHARP magnetic inference."
       },
       "members": {
         "sharpmag": {
-          "m1": 1.0,
-          "x1": 0.0,
-          "source": "Bloomfield et al. (2012) McIntosh-Poisson coverage fallback",
+          "m1": 3.7,
+          "x1": 0.2,
+          "source": "WXF training-climatology coverage fallback",
           "quality": "research-coverage-fallback",
           "method": "morphology_fallback",
           "component_id": "AR14604-fallback"
         },
         "swpc": {
-          "m1": 1.0,
-          "x1": 1.0,
+          "m1": 0.0,
+          "x1": 0.0,
           "source": "NOAA/SWPC numbered-region flare forecast",
           "quality": "official-operational",
           "method": "official_swpc"
         }
       },
       "drivers": [
-        "McIntosh BXO",
+        "McIntosh class unavailable or absent from published table",
         "No accepted live single-region SHARP vector"
       ]
     }
   ],
   "external_sources": {
-    "generated_at": "2026-12-31T01:44:39Z",
+    "generated_at": "2026-12-31T06:25:36Z",
     "script_version": "1.0.0",
     "sidc_direct": {
       "ok": true,
@@ -1000,7 +1000,7 @@ window.FLARE_GUIDANCE_PAYLOAD = {
     "flarecast": {
       "ok": false,
       "url": "https://api.flarecast.eu/api/prediction/flarecast_latest.xml",
-      "detail": "ConnectTimeout: HTTPSConnectionPool(host='api.flarecast.eu', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='api.flarecast.eu', port=443) at 0x7f2e92583250>, 'Connection to api.flarecast.eu timed out. (connect timeout=30)'))"
+      "detail": "ConnectTimeout: HTTPSConnectionPool(host='api.flarecast.eu', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='api.flarecast.eu', port=443) at 0x7f62af7ef250>, 'Connection to api.flarecast.eu timed out. (connect timeout=30)'))"
     },
     "swpc": {
       "ok": true,

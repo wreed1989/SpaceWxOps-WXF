@@ -1,6 +1,63 @@
 {
   "rows": [
     {
+      "cmeID": "2026-12-30T07:36:00-CME-001",
+      "observedTime": "2026-12-30T07:36Z",
+      "noArrivalObserved": false,
+      "arrivalTime": null,
+      "maxKP": null,
+      "dstMin": null,
+      "dstMinTime": null,
+      "cmeNote": "CME observed to the NNE in SOHO LASCO C2/C3 and GOES CCOR-1, not in STEREO A COR2 due to a real-time data gap. The source may be weak brightening and field line movement in SDO AIA 171 from AR 14600 at approx. N07E26 around 2026-12-30T06:27Z. This source is observed weakly, but matches eruptive behavior from this region first observed as CME: 2026-12-30T03:00Z.",
+      "predictions": [
+        {
+          "predictedMethodName": "WSA-ENLIL + Cone (NASA M2M)",
+          "submissionTime": "2026-12-30T22:16Z",
+          "predictedArrivalTime": "2027-01-03T00:00Z",
+          "uncertaintyMinusInHrs": 7.0,
+          "uncertaintyPlusInHrs": 7.0,
+          "confidenceInPercentage": null,
+          "predictedMaxKpLowerRange": 2.0,
+          "predictedMaxKpUpperRange": 4.0,
+          "predictedDstMin": null,
+          "predictedDstMinTime": null,
+          "differenceInHrs": null,
+          "leadTimeInHrs": "73.73",
+          "predictionNote": "https://ccmc.gsfc.nasa.gov/DONKI/view/WSA-ENLIL/50283/1\nModel Inputs:\n2026-12-30T07:36:00-CME-001 with CME Analysis: Lon.=-26.0, Lat.=28.0, Speed=338.0, HalfAngle=28.0, Time21.5=2026-12-30T17:53Z\n\nModel Output:\n\nEarth Impact:\nEarth Shock Arrival Time = 2027-01-03T00:00Z (+- 7 hours)\n(kp)90=2\n(kp)180=4\n\nOther Location(s) Impact:\n\nInner Planets Link = https://iswa.gsfc.nasa.gov/api/redirect?filename=20261230_175300_2.0_anim.tim-den.gif\nInner Planets Link = https://iswa.gsfc.nasa.gov/api/redirect?filename=20261230_175300_2.0_anim.tim-vel.gif\nInner Planets Link = https://iswa.gsfc.nasa.gov/api/redirect?filename=20261230_175300_2.0_anim.tim-den-Stereo_A.gif\nInner Planets Link = https://iswa.gsfc.nasa.gov/api/redirect?filename=20261230_175300_2.0_anim.tim-vel-Stereo_A.gif\nTimelines Link = https://iswa.gsfc.nasa.gov/api/redirect?filename=20261230_175300_2.0_ENLIL_CONE_timeline.gif\nTimelines Link = https://iswa.gsfc.nasa.gov/api/redirect?filename=20261230_175300_2.0_ENLIL_CONE_Kp_timeline.gif\nTimelines Link = https://iswa.gsfc.nasa.gov/api/redirect?filename=20261230_175300_2.0_ENLIL_CONE_PSP_timeline.gif\nTimelines Link = https://iswa.gsfc.nasa.gov/api/redirect?filename=20261230_175300_2.0_ENLIL_CONE_STA_timeline.gif\nTimelines Link = https://iswa.gsfc.nasa.gov/api/redirect?filename=20261230_175300_2.0_ENLIL_CONE_Bepi_timeline.gif\nTimelines Link = https://iswa.gsfc.nasa.gov/api/redirect?filename=20261230_175300_2.0_ENLIL_CONE_Mars_timeline.gif\nTimelines Link = https://iswa.gsfc.nasa.gov/api/redirect?filename=20261230_175300_2.0_ENLIL_CONE_Merc_timeline.gif\nTimelines Link = https://iswa.gsfc.nasa.gov/api/redirect?filename=20261230_175300_2.0_ENLIL_CONE_SolO_timeline.gif\nTimelines Link = https://iswa.gsfc.nasa.gov/api/redirect?filename=20261230_175300_2.0_ENLIL_CONE_Juice_timeline.gif\nTimelines Link = https://iswa.gsfc.nasa.gov/api/redirect?filename=20261230_175300_2.0_ENLIL_CONE_Venus_timeline.gif\nTimelines Link = https://iswa.gsfc.nasa.gov/api/redirect?filename=20261230_175300_2.0_ENLIL_CONE_Osiris_timeline.gif\nTimelines Link = https://iswa.gsfc.nasa.gov/api/redirect?filename=20261230_175300_2.0_ENLIL_CONE_EuropaClippr_timeline.gif"
+        },
+        {
+          "predictedMethodName": "Average of all Methods",
+          "submissionTime": "2026-12-30T22:23Z",
+          "predictedArrivalTime": "2027-01-03T00:00Z",
+          "uncertaintyMinusInHrs": null,
+          "uncertaintyPlusInHrs": null,
+          "confidenceInPercentage": null,
+          "predictedMaxKpLowerRange": 2.0,
+          "predictedMaxKpUpperRange": 4.0,
+          "predictedDstMin": null,
+          "predictedDstMinTime": null,
+          "differenceInHrs": null,
+          "leadTimeInHrs": "73.62",
+          "predictionNote": "Auto-generated average of all methods forecast."
+        },
+        {
+          "predictedMethodName": "Median of all Methods",
+          "submissionTime": "2026-12-30T22:23Z",
+          "predictedArrivalTime": "2027-01-03T00:00Z",
+          "uncertaintyMinusInHrs": null,
+          "uncertaintyPlusInHrs": null,
+          "confidenceInPercentage": null,
+          "predictedMaxKpLowerRange": 2.0,
+          "predictedMaxKpUpperRange": 4.0,
+          "predictedDstMin": null,
+          "predictedDstMinTime": null,
+          "differenceInHrs": null,
+          "leadTimeInHrs": "73.62",
+          "predictionNote": "Auto-generated median of all methods forecast."
+        }
+      ]
+    },
+    {
       "cmeID": "2026-12-29T19:36:00-CME-001",
       "observedTime": "2026-12-29T19:36Z",
       "noArrivalObserved": false,
@@ -41,33 +98,48 @@
           "predictionNote": "KSWC ENLIL settings:\nENLIL version: 2.7e\nResolution: low (256x30x90)\nAmbient settings: a5b1\nWSA version: 2.2\n\n\nCME input parameters\nTime at 21.5Rs boundary:2026-12-29T22:37Z\nRadial velocity (km/s):1176.9\nLongitude (deg):-42.5\nLatitude (deg):7.4\nHalf-angular width (deg):28.5\n\nNotes:"
         },
         {
-          "predictedMethodName": "Average of all Methods",
-          "submissionTime": "2026-12-30T02:39Z",
-          "predictedArrivalTime": "2027-01-01T13:00Z",
-          "uncertaintyMinusInHrs": null,
-          "uncertaintyPlusInHrs": null,
-          "confidenceInPercentage": null,
-          "predictedMaxKpLowerRange": 3.0,
-          "predictedMaxKpUpperRange": 4.0,
+          "predictedMethodName": "Ensemble WSA-ENLIL + Cone (NASA M2M)",
+          "submissionTime": "2026-12-30T21:17Z",
+          "predictedArrivalTime": "2026-12-31T23:01Z",
+          "uncertaintyMinusInHrs": 8.617,
+          "uncertaintyPlusInHrs": 11.17,
+          "confidenceInPercentage": 35.0,
+          "predictedMaxKpLowerRange": 4.0,
+          "predictedMaxKpUpperRange": 6.0,
           "predictedDstMin": null,
           "predictedDstMinTime": null,
           "differenceInHrs": null,
-          "leadTimeInHrs": "58.35",
+          "leadTimeInHrs": "25.73",
+          "predictionNote": "Ensemble modeling estimates the spread/uncertainty in CME arrival time predictions using the WSA-ENLIL+Cone model due to uncertainties in CME input parameters.  This is achieved by measuring N CME input parameters, then performing an ensemble of N runs of WSA-ENLIL cone model.  This gives an ensemble of N CME arrival times and impact estimates.\n\nNASA GSFC SWRC ENLIL settings:\nENLIL version: 2.7\nResolution: low2 (256x30x90)\nAmbient settings: a3b1f\nWSA version: 2.2\n(Enlil 2.7 w/res:low2 ambient:a3b1f, WSA2.2)\n\nPlease enter a copy of the entire notification here:\n\n### Notification information (missions near Earth)\n\n.... Based on heliospheric ensemble modeling carried out at the Moon to Mars Space Weather Analysis Office, it is estimated that the CME may impact NASA missions near Earth. Out of 45 ensemble members (see notes section), 16 (35%) indicate impact at NASA missions near Earth. Ensemble simulations indicate that the leading edge of the CME will reach NASA missions near Earth between about 2026-12-31T14:24Z and 2027-01-01T10:11Z (average arrival 2026-12-31T23:01Z). The ensemble-based forecast indicates that there is a 73% chance for the maximum Kp index to be in the 4-6 range (below minor to moderate).\n\nLinks to the ensemble details of the modeled event:\nhttps://iswa.gsfc.nasa.gov/ENSEMBLE/2026-12-30_ncmes1_sims45_M2M-SWAO109/20261229_224300_ncmes1_sims45_M2M-SWAO109_anim_tim-den.gif\nhttps://iswa.gsfc.nasa.gov/ENSEMBLE/2026-12-30_ncmes1_sims45_M2M-SWAO109/20261229_224300_ncmes1_sims45_M2M-SWAO109_arrival_Earth.gif\nhttps://iswa.gsfc.nasa.gov/ENSEMBLE/2026-12-30_ncmes1_sims45_M2M-SWAO109/20261229_224300_ncmes1_sims45_M2M-SWAO109_Earth_stack.gif\nhttps://iswa.gsfc.nasa.gov/ENSEMBLE/2026-12-30_ncmes1_sims45_M2M-SWAO109/20261229_224300_ncmes1_sims45_M2M-SWAO109_probabilistic_Kp_forecast_wdist.gif\n\n## Notes:\nEnsemble CME modeling at M2M is performed by building sets of initial CME parameters and carrying out separate simulations for each set. This approach allows a mapping of initial CME parameter uncertainties into a statistical characterization of CME arrival times and impact at locations of interest.\n\nDescription of links: For each location, the first link shows the WSA-ENLIL+Cone model animation for the median CME input parameters, the second link shows the probabilistic distribution of predicted arrival times histogram, and the third link shows a stack plot of the WSA-ENLIL+Cone modeled magnetic field, velocity, density, and temperature for all ensemble members. For missions near Earth, a histogram of the probabilistic Kp forecast is also provided.\n\nFor the full details of the modeled event, please go here:\nhttps://iswa.gsfc.nasa.gov/ENSEMBLE/2026-12-30_ncmes1_sims45_M2M-SWAO109/Detailed_results_20261229_224300_ncmes1_sims45_M2M-SWAO109.txt\n###"
+        },
+        {
+          "predictedMethodName": "Average of all Methods",
+          "submissionTime": "2026-12-30T21:29Z",
+          "predictedArrivalTime": "2027-01-01T08:20Z",
+          "uncertaintyMinusInHrs": null,
+          "uncertaintyPlusInHrs": null,
+          "confidenceInPercentage": 35.0,
+          "predictedMaxKpLowerRange": 3.5,
+          "predictedMaxKpUpperRange": 5.0,
+          "predictedDstMin": null,
+          "predictedDstMinTime": null,
+          "differenceInHrs": null,
+          "leadTimeInHrs": "34.85",
           "predictionNote": "Auto-generated average of all methods forecast."
         },
         {
           "predictedMethodName": "Median of all Methods",
-          "submissionTime": "2026-12-30T02:39Z",
-          "predictedArrivalTime": "2027-01-01T13:00Z",
+          "submissionTime": "2026-12-30T21:29Z",
+          "predictedArrivalTime": "2027-01-01T12:00Z",
           "uncertaintyMinusInHrs": null,
           "uncertaintyPlusInHrs": null,
-          "confidenceInPercentage": null,
-          "predictedMaxKpLowerRange": 3.0,
-          "predictedMaxKpUpperRange": 4.0,
+          "confidenceInPercentage": 35.0,
+          "predictedMaxKpLowerRange": 3.5,
+          "predictedMaxKpUpperRange": 5.0,
           "predictedDstMin": null,
           "predictedDstMinTime": null,
           "differenceInHrs": null,
-          "leadTimeInHrs": "58.35",
+          "leadTimeInHrs": "38.52",
           "predictionNote": "Auto-generated median of all methods forecast."
         }
       ]
@@ -821,181 +893,10 @@
           "predictionNote": "Auto-generated median of all methods forecast."
         }
       ]
-    },
-    {
-      "cmeID": "2026-11-30T14:48:00-CME-001",
-      "observedTime": "2026-11-30T14:48Z",
-      "noArrivalObserved": false,
-      "arrivalTime": "2026-12-03T06:25Z",
-      "maxKP": null,
-      "dstMin": null,
-      "dstMinTime": null,
-      "cmeNote": "This CME is visible to the northwest in SOHO LASCO C2/C3 and GOES CCOR-1 imagery. This event is not seen in STEREO A COR2 due to a data gap starting at 2026-11-30T13:08Z. The source is an eruption with brightening centered near N20W18 starting around 2026-11-30T14:06Z seen in SDO AIA 131/171/193/304 and GOES SUVI 131/171/195/284/304 imagery. Minor CME arrival characterized by an increase in magnetic field components from approximately 5nT to 11nT. This is accompanied by an increase in solar wind speed from approximately 380 km/s to 425 km/s. An increase in density is also observed. There is no clear change in temperature.",
-      "predictions": [
-        {
-          "predictedMethodName": "SIDC",
-          "submissionTime": "2026-12-01T11:13Z",
-          "predictedArrivalTime": "2026-12-03T03:00Z",
-          "uncertaintyMinusInHrs": 12.0,
-          "uncertaintyPlusInHrs": 12.0,
-          "confidenceInPercentage": 25.0,
-          "predictedMaxKpLowerRange": 5.0,
-          "predictedMaxKpUpperRange": 6.0,
-          "predictedDstMin": null,
-          "predictedDstMinTime": null,
-          "differenceInHrs": "-3.42",
-          "leadTimeInHrs": "43.20",
-          "predictionNote": ":Issued: 2026 Dec 01 1231 UTC\n#--------------------------------------------------------------------#\n# DAILY BULLETIN ON SOLAR AND GEOMAGNETIC ACTIVITY from the SIDC     #\n# (RWC Belgium)                                                      #\n#--------------------------------------------------------------------#\nSIDC URSIGRAM 61201\nSIDC SOLAR BULLETIN 01 Dec 2026, 1230UT\nSIDC FORECAST\nSOLAR FLARES  : C-class flares expected, (probability >=50%) GEOMAGNETISM  : Quiet (A<20 and K<4) SOLAR PROTONS : Quiet PREDICTIONS FOR 01 Dec 2026  10CM FLUX: 101 / AP: 005 PREDICTIONS FOR 02 Dec 2026  10CM FLUX: 101 / AP: 007 PREDICTIONS FOR 03 Dec 2026  10CM FLUX: 100 / AP: 026\n\nSolar Active Regions and flaring: Solar flaring activity was very low over the past 24 hours. The X-ray flux was below C level. There are currently three numbered active regions on the solar disk, all with magnetic type beta. The solar flaring activity is expected to be low over the next 24 hours, with C-class flares very likely and a small chance for M-class flares.\n\nCoronal mass ejections: A filament eruption in the southeast quadrant was observed in AIA 304 data starting from 11:00 UTC on November 30. No associated Coronal Mass Ejection was observed in the available coronagraph imagery. A narrow CME (SIDC CME 745) was observed in LASCO/C2 and LASCO/C3 coronagraph imagery, lifting off from the northwest limb around 15:00 UTC on November 30. It is most likely associated with eruptive activity near SIDC Sunspot Group 1009 (NOAA AR 4583). A mild glancing blow may arrive at Earth in the UTC morning on December 03, but with low confidence. No other Earth-directed CMEs were observed in the available coronagraph imagery during the past 24 hours.\n\nCoronal holes: The equatorial, negative polarity coronal hole (returning SIDC Coronal Hole 149) has been crossing the central meridian since November 30.\n\nSolar wind: During the past 24 hours, the solar wind parameters (SOLAR-1 and ACE) reflected slow solar wind conditions. The solar wind speed decreased below 350 km/s. The interplanetary magnetic field was between 1 nT and 5 nT. The Bz component varied between -3 nT and 4 nT. The interplanetary magnetic field angle phi was predominantly in the positive sector. Slow solar wind conditions are expected over the next 24 hours.\n\nGeomagnetism: Geomagnetic conditions globally and locally were at quiet levels (NOAA Kp 1- to 2- , K Bel 1 to 2) during the past 24 hours. Quiet conditions are expected over the next 24 hours.\n\nProton flux levels: The greater than 10 MeV proton flux, as measured by GOES-18, was at nominal levels over the past 24 hours and is expected to remain so over the next 24 hours.\n\nElectron fluxes at GEO: The greater than 2 MeV electron flux measured by GOES 18 and GOES 19 was above the 1000 pfu threshold during the past 24 hours. The greater than 2 MeV electron flux is expected to exceed the 1000 pfu threshold over the next 24 hours. The 24-hour electron fluence was at moderate levels and it is expected to remain so over the next 24 hours.\n\n\nTODAY'S ESTIMATED ISN  : 052, BASED ON 07 STATIONS.\n\nSOLAR INDICES FOR 30 Nov 2026\nWOLF NUMBER CATANIA    : ///\n10CM SOLAR FLUX        : 102\nAK CHAMBON LA FORET    : 008\nAK WINGST              : 006\nESTIMATED AP           : 004\nESTIMATED ISN          : 048, BASED ON 22 STATIONS.\n\nNOTICEABLE EVENTS SUMMARY\nDAY BEGIN MAX  END  LOC    XRAY OP  10CM Catania/NOAA RADIO_BURST_TYPES\nNONE\nEND\n\nBT\n\n#--------------------------------------------------------------------#\n# Solar Influences Data analysis Center - RWC Belgium                #\n# Royal Observatory of Belgium                                       #"
-        },
-        {
-          "predictedMethodName": "Average of all Methods",
-          "submissionTime": "2026-12-01T13:25Z",
-          "predictedArrivalTime": "2026-12-03T03:00Z",
-          "uncertaintyMinusInHrs": null,
-          "uncertaintyPlusInHrs": null,
-          "confidenceInPercentage": 25.0,
-          "predictedMaxKpLowerRange": 5.0,
-          "predictedMaxKpUpperRange": 6.0,
-          "predictedDstMin": null,
-          "predictedDstMinTime": null,
-          "differenceInHrs": "-3.42",
-          "leadTimeInHrs": "41.00",
-          "predictionNote": "Auto-generated average of all methods forecast."
-        },
-        {
-          "predictedMethodName": "Median of all Methods",
-          "submissionTime": "2026-12-01T13:25Z",
-          "predictedArrivalTime": "2026-12-03T03:00Z",
-          "uncertaintyMinusInHrs": null,
-          "uncertaintyPlusInHrs": null,
-          "confidenceInPercentage": 25.0,
-          "predictedMaxKpLowerRange": 5.0,
-          "predictedMaxKpUpperRange": 6.0,
-          "predictedDstMin": null,
-          "predictedDstMinTime": null,
-          "differenceInHrs": "-3.42",
-          "leadTimeInHrs": "41.00",
-          "predictionNote": "Auto-generated median of all methods forecast."
-        }
-      ]
-    },
-    {
-      "cmeID": "2026-11-30T10:08:00-CME-001",
-      "observedTime": "2026-11-30T10:08Z",
-      "noArrivalObserved": false,
-      "arrivalTime": "2026-12-03T14:55Z",
-      "maxKP": null,
-      "dstMin": null,
-      "dstMinTime": null,
-      "cmeNote": "This CME is visible to the east in STEREO A COR2 imagery. The source is an eruption from Active Region 14584 (S10E35) starting around 2026-11-30T09:00Z as seen in SDO AIA 131/171/304, GOES SUVI 131/171/195/284/304, and STEREO A EUVI 195/304 imagery. Likely due to a nearby coronal hole, this eruption exhibits northern deflection from the on-disk source location. CME arrival characterized by an increase in magnetic field components, with B_total reaching approximately 11nT. An increase in solar wind speed from approximately 390 km/s to 425 km/s was also observed. This was accompanied by an increase in density. This may be the arrival of CME: 2026-11-30T05:36Z and/or CME: 2026-11-30T10:08Z.",
-      "predictions": [
-        {
-          "predictedMethodName": "WSA-ENLIL + Cone (NASA M2M)",
-          "submissionTime": "2026-11-30T15:12Z",
-          "predictedArrivalTime": "2026-12-03T12:00Z",
-          "uncertaintyMinusInHrs": 7.0,
-          "uncertaintyPlusInHrs": 7.0,
-          "confidenceInPercentage": null,
-          "predictedMaxKpLowerRange": 2.0,
-          "predictedMaxKpUpperRange": 4.0,
-          "predictedDstMin": null,
-          "predictedDstMinTime": null,
-          "differenceInHrs": "-2.92",
-          "leadTimeInHrs": "71.72",
-          "predictionNote": "https://ccmc.gsfc.nasa.gov/DONKI/view/WSA-ENLIL/49882/1\nModel Inputs:\n2026-11-30T05:36:00-CME-001 with CME Analysis: Lon.=-41.0, Lat.=7.0, Speed=418.0, HalfAngle=27.0, Time21.5=2026-11-30T13:23Z\n2026-11-30T10:08:00-CME-001 with CME Analysis: Lon.=-35.0, Lat.=11.0, Speed=434.0, HalfAngle=11.0, Time21.5=2026-11-30T16:28Z\n\nModel Output:\n\nEarth Impact:\nEarth Shock Arrival Time = 2026-12-03T12:00Z (+- 7 hours)\n(kp)90=2\n(kp)180=4\n\nOther Location(s) Impact:\nOSIRIS-APEX with esitmated shock arrival time 2026-12-03T06:21Z\nEuropa Clipper with esitmated shock arrival time 2026-12-03T12:00Z\n\nInner Planets Link = https://iswa.gsfc.nasa.gov/api/redirect?filename=20261130_132300_2.0_anim.tim-den.gif\nInner Planets Link = https://iswa.gsfc.nasa.gov/api/redirect?filename=20261130_132300_2.0_anim.tim-vel.gif\nInner Planets Link = https://iswa.gsfc.nasa.gov/api/redirect?filename=20261130_132300_2.0_anim.tim-den-Stereo_A.gif\nInner Planets Link = https://iswa.gsfc.nasa.gov/api/redirect?filename=20261130_132300_2.0_anim.tim-vel-Stereo_A.gif\nTimelines Link = https://iswa.gsfc.nasa.gov/api/redirect?filename=20261130_132300_2.0_ENLIL_CONE_timeline.gif\nTimelines Link = https://iswa.gsfc.nasa.gov/api/redirect?filename=20261130_132300_2.0_ENLIL_CONE_Kp_timeline.gif\nTimelines Link = https://iswa.gsfc.nasa.gov/api/redirect?filename=20261130_132300_2.0_ENLIL_CONE_STA_timeline.gif\nTimelines Link = https://iswa.gsfc.nasa.gov/api/redirect?filename=20261130_132300_2.0_ENLIL_CONE_Bepi_timeline.gif\nTimelines Link = https://iswa.gsfc.nasa.gov/api/redirect?filename=20261130_132300_2.0_ENLIL_CONE_Mars_timeline.gif\nTimelines Link = https://iswa.gsfc.nasa.gov/api/redirect?filename=20261130_132300_2.0_ENLIL_CONE_Merc_timeline.gif\nTimelines Link = https://iswa.gsfc.nasa.gov/api/redirect?filename=20261130_132300_2.0_ENLIL_CONE_SolO_timeline.gif\nTimelines Link = https://iswa.gsfc.nasa.gov/api/redirect?filename=20261130_132300_2.0_ENLIL_CONE_Juice_timeline.gif\nTimelines Link = https://iswa.gsfc.nasa.gov/api/redirect?filename=20261130_132300_2.0_ENLIL_CONE_Venus_timeline.gif\nTimelines Link = https://iswa.gsfc.nasa.gov/api/redirect?filename=20261130_132300_2.0_ENLIL_CONE_Osiris_timeline.gif\nTimelines Link = https://iswa.gsfc.nasa.gov/api/redirect?filename=20261130_132300_2.0_ENLIL_CONE_Psyche_timeline.gif\nTimelines Link = https://iswa.gsfc.nasa.gov/api/redirect?filename=20261130_132300_2.0_ENLIL_CONE_EuropaClippr_timeline.gif"
-        },
-        {
-          "predictedMethodName": "Average of all Methods",
-          "submissionTime": "2026-11-30T17:14Z",
-          "predictedArrivalTime": "2026-12-03T12:00Z",
-          "uncertaintyMinusInHrs": null,
-          "uncertaintyPlusInHrs": null,
-          "confidenceInPercentage": null,
-          "predictedMaxKpLowerRange": 2.0,
-          "predictedMaxKpUpperRange": 4.0,
-          "predictedDstMin": null,
-          "predictedDstMinTime": null,
-          "differenceInHrs": "-2.92",
-          "leadTimeInHrs": "69.68",
-          "predictionNote": "Auto-generated average of all methods forecast."
-        },
-        {
-          "predictedMethodName": "Median of all Methods",
-          "submissionTime": "2026-11-30T17:14Z",
-          "predictedArrivalTime": "2026-12-03T12:00Z",
-          "uncertaintyMinusInHrs": null,
-          "uncertaintyPlusInHrs": null,
-          "confidenceInPercentage": null,
-          "predictedMaxKpLowerRange": 2.0,
-          "predictedMaxKpUpperRange": 4.0,
-          "predictedDstMin": null,
-          "predictedDstMinTime": null,
-          "differenceInHrs": "-2.92",
-          "leadTimeInHrs": "69.68",
-          "predictionNote": "Auto-generated median of all methods forecast."
-        }
-      ]
-    },
-    {
-      "cmeID": "2026-11-30T05:36:00-CME-001",
-      "observedTime": "2026-11-30T05:36Z",
-      "noArrivalObserved": false,
-      "arrivalTime": "2026-12-03T14:55Z",
-      "maxKP": 2.33,
-      "dstMin": null,
-      "dstMinTime": null,
-      "cmeNote": "This CME is visible to the east in SOHO LASCO C2/C3, GOES CCOR-1, and STEREO A COR2 imagery. The source is an eruption from Active Region 14584 (S10E40) starting around 2026-11-30T04:50Z as seen in SDO AIA 131/171/304, GOES SUVI 131/171/195/284/304, and STEREO A EUVI 195/304 imagery. Likely due to a nearby coronal hole, this eruption exhibits northern deflection from the on-disk source location. CME arrival characterized by an increase in magnetic field components, with B_total reaching approximately 11nT. An increase in solar wind speed from approximately 390 km/s to 425 km/s was also observed. This was accompanied by an increase in density. This may be the arrival of CME: 2026-11-30T05:36Z.",
-      "predictions": [
-        {
-          "predictedMethodName": "WSA-ENLIL + Cone (NASA M2M)",
-          "submissionTime": "2026-11-30T15:12Z",
-          "predictedArrivalTime": "2026-12-03T12:00Z",
-          "uncertaintyMinusInHrs": 7.0,
-          "uncertaintyPlusInHrs": 7.0,
-          "confidenceInPercentage": null,
-          "predictedMaxKpLowerRange": 2.0,
-          "predictedMaxKpUpperRange": 4.0,
-          "predictedDstMin": null,
-          "predictedDstMinTime": null,
-          "differenceInHrs": "-2.92",
-          "leadTimeInHrs": "71.72",
-          "predictionNote": "https://ccmc.gsfc.nasa.gov/DONKI/view/WSA-ENLIL/49882/1\nModel Inputs:\n2026-11-30T05:36:00-CME-001 with CME Analysis: Lon.=-41.0, Lat.=7.0, Speed=418.0, HalfAngle=27.0, Time21.5=2026-11-30T13:23Z\n2026-11-30T10:08:00-CME-001 with CME Analysis: Lon.=-35.0, Lat.=11.0, Speed=434.0, HalfAngle=11.0, Time21.5=2026-11-30T16:28Z\n\nModel Output:\n\nEarth Impact:\nEarth Shock Arrival Time = 2026-12-03T12:00Z (+- 7 hours)\n(kp)90=2\n(kp)180=4\n\nOther Location(s) Impact:\nOSIRIS-APEX with esitmated shock arrival time 2026-12-03T06:21Z\nEuropa Clipper with esitmated shock arrival time 2026-12-03T12:00Z\n\nInner Planets Link = https://iswa.gsfc.nasa.gov/api/redirect?filename=20261130_132300_2.0_anim.tim-den.gif\nInner Planets Link = https://iswa.gsfc.nasa.gov/api/redirect?filename=20261130_132300_2.0_anim.tim-vel.gif\nInner Planets Link = https://iswa.gsfc.nasa.gov/api/redirect?filename=20261130_132300_2.0_anim.tim-den-Stereo_A.gif\nInner Planets Link = https://iswa.gsfc.nasa.gov/api/redirect?filename=20261130_132300_2.0_anim.tim-vel-Stereo_A.gif\nTimelines Link = https://iswa.gsfc.nasa.gov/api/redirect?filename=20261130_132300_2.0_ENLIL_CONE_timeline.gif\nTimelines Link = https://iswa.gsfc.nasa.gov/api/redirect?filename=20261130_132300_2.0_ENLIL_CONE_Kp_timeline.gif\nTimelines Link = https://iswa.gsfc.nasa.gov/api/redirect?filename=20261130_132300_2.0_ENLIL_CONE_STA_timeline.gif\nTimelines Link = https://iswa.gsfc.nasa.gov/api/redirect?filename=20261130_132300_2.0_ENLIL_CONE_Bepi_timeline.gif\nTimelines Link = https://iswa.gsfc.nasa.gov/api/redirect?filename=20261130_132300_2.0_ENLIL_CONE_Mars_timeline.gif\nTimelines Link = https://iswa.gsfc.nasa.gov/api/redirect?filename=20261130_132300_2.0_ENLIL_CONE_Merc_timeline.gif\nTimelines Link = https://iswa.gsfc.nasa.gov/api/redirect?filename=20261130_132300_2.0_ENLIL_CONE_SolO_timeline.gif\nTimelines Link = https://iswa.gsfc.nasa.gov/api/redirect?filename=20261130_132300_2.0_ENLIL_CONE_Juice_timeline.gif\nTimelines Link = https://iswa.gsfc.nasa.gov/api/redirect?filename=20261130_132300_2.0_ENLIL_CONE_Venus_timeline.gif\nTimelines Link = https://iswa.gsfc.nasa.gov/api/redirect?filename=20261130_132300_2.0_ENLIL_CONE_Osiris_timeline.gif\nTimelines Link = https://iswa.gsfc.nasa.gov/api/redirect?filename=20261130_132300_2.0_ENLIL_CONE_Psyche_timeline.gif\nTimelines Link = https://iswa.gsfc.nasa.gov/api/redirect?filename=20261130_132300_2.0_ENLIL_CONE_EuropaClippr_timeline.gif"
-        },
-        {
-          "predictedMethodName": "Average of all Methods",
-          "submissionTime": "2026-11-30T17:14Z",
-          "predictedArrivalTime": "2026-12-03T12:00Z",
-          "uncertaintyMinusInHrs": null,
-          "uncertaintyPlusInHrs": null,
-          "confidenceInPercentage": null,
-          "predictedMaxKpLowerRange": 2.0,
-          "predictedMaxKpUpperRange": 4.0,
-          "predictedDstMin": null,
-          "predictedDstMinTime": null,
-          "differenceInHrs": "-2.92",
-          "leadTimeInHrs": "69.68",
-          "predictionNote": "Auto-generated average of all methods forecast."
-        },
-        {
-          "predictedMethodName": "Median of all Methods",
-          "submissionTime": "2026-11-30T17:14Z",
-          "predictedArrivalTime": "2026-12-03T12:00Z",
-          "uncertaintyMinusInHrs": null,
-          "uncertaintyPlusInHrs": null,
-          "confidenceInPercentage": null,
-          "predictedMaxKpLowerRange": 2.0,
-          "predictedMaxKpUpperRange": 4.0,
-          "predictedDstMin": null,
-          "predictedDstMinTime": null,
-          "differenceInHrs": "-2.92",
-          "leadTimeInHrs": "69.68",
-          "predictionNote": "Auto-generated median of all methods forecast."
-        }
-      ]
     }
   ],
-  "source": "https://ccmc.gsfc.nasa.gov/CMESB-Earth/WS/get/predictions?CMEtimeStart=2026-11-30&CMEtimeEnd=2026-12-31&closeOutCMEsOnly=false&skipNoArrivalObservedCMEs=false",
-  "retrievedAt": "2026-12-30T19:29:27.388017+00:00",
-  "windowStart": "2026-11-30",
-  "windowEnd": "2026-12-31"
+  "source": "https://ccmc.gsfc.nasa.gov/CMESB-Earth/WS/get/predictions?CMEtimeStart=2026-12-01&CMEtimeEnd=2027-01-01&closeOutCMEsOnly=false&skipNoArrivalObservedCMEs=false",
+  "retrievedAt": "2026-12-31T01:03:12.853950+00:00",
+  "windowStart": "2026-12-01",
+  "windowEnd": "2027-01-01"
 }

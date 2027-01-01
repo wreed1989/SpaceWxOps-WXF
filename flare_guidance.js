@@ -145,9 +145,9 @@ window.FLARE_GUIDANCE_PAYLOAD = {
           "x1": 0.0,
           "source": "SIDC 24-hour Global Flare Forecast",
           "quality": "published-comparison",
-          "issued": "2026-12-31T12:30:19Z",
-          "valid_start": "2026-12-31T12:30:19Z",
-          "valid_end": "2027-01-01T12:30:19Z",
+          "issued": "2027-01-01T12:28:30Z",
+          "valid_start": "2027-01-01T12:28:30Z",
+          "valid_end": "2027-01-02T12:28:30Z",
           "note": "Human-operator-moderated global forecast published by SIDC."
         }
       }
@@ -418,12 +418,12 @@ window.FLARE_GUIDANCE_PAYLOAD = {
     }
   ],
   "external_sources": {
-    "generated_at": "2027-01-01T06:58:03Z",
+    "generated_at": "2027-01-01T19:54:46Z",
     "script_version": "1.0.0",
     "sidc_direct": {
       "ok": true,
       "url": "https://www.sidc.be/WMO/FlareForecast.php",
-      "issued": "2026-12-31T12:30:19Z",
+      "issued": "2027-01-01T12:28:30Z",
       "m1": 0.0,
       "x1": 0.0
     },
@@ -963,7 +963,7 @@ window.FLARE_GUIDANCE_PAYLOAD = {
     "flarecast": {
       "ok": false,
       "url": "https://api.flarecast.eu/api/prediction/flarecast_latest.xml",
-      "detail": "ConnectTimeout: HTTPSConnectionPool(host='api.flarecast.eu', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='api.flarecast.eu', port=443) at 0x7f999c27b250>, 'Connection to api.flarecast.eu timed out. (connect timeout=30)'))"
+      "detail": "ConnectTimeout: HTTPSConnectionPool(host='api.flarecast.eu', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='api.flarecast.eu', port=443) at 0x7f7eb797f390>, 'Connection to api.flarecast.eu timed out. (connect timeout=30)'))"
     },
     "swpc": {
       "ok": true,

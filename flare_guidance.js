@@ -9,8 +9,8 @@ window.FLARE_GUIDANCE_PAYLOAD = {
   "valid_start": "2027-01-02T00:00:00Z",
   "valid_end": "2027-01-03T00:00:00Z",
   "quality": {
-    "level": "research",
-    "message": "Daily WXF inference from a saved calibrated M1+ model and an independently calibrated magnetic/history X1+ model. Research/shadow guidance unless explicitly validated and marked operational."
+    "level": "degraded",
+    "message": "WXF input refresh unavailable; prior published WXF probabilities retained."
   },
   "input": {
     "series": "hmi.sharp_cea_720s_nrt",
@@ -58,7 +58,9 @@ window.FLARE_GUIDANCE_PAYLOAD = {
       "source": "https://services.swpc.noaa.gov/text/3-day-solar-geomag-predictions.txt",
       "issued": "2027-01-01T22:00:00+00:00",
       "valid_date": "2027-01-02"
-    }
+    },
+    "attempted_target_time": "2027-01-01T18:00:00Z",
+    "fallback_from_previous_cycle": true
   },
   "wxf_full_disk": {
     "method": "union_of_unique_region_components",
@@ -128,16 +130,10 @@ window.FLARE_GUIDANCE_PAYLOAD = {
           "m1": 24.4,
           "x1": 2.8,
           "source": "WXF sharp-mag-20260903-xstruct-history-v3 regional combination",
-          "quality": "research",
-          "method": "regional_union_with_explicit_fallbacks"
-        },
-        "swpc": {
-          "m1": 10.0,
-          "x1": 1.0,
-          "source": "NOAA/SWPC 3-day whole-disk flare forecast",
-          "quality": "official-operational",
-          "method": "official_swpc",
-          "issued": "2027-01-01T22:00:00+00:00",
+          "quality": "stale-fallback",
+          "method": "regional_union_with_explicit_fallbacks",
+          "issued": "2027-01-01T21:00:00Z",
+          "note": "Previous published WXF magnetic probability retained because the current JSOC/SHARP query timed out after three attempts.",
           "valid_start": "2027-01-02T00:00:00+00:00",
           "valid_end": "2027-01-03T00:00:00+00:00"
         },
@@ -150,6 +146,16 @@ window.FLARE_GUIDANCE_PAYLOAD = {
           "valid_start": "2027-01-01T12:28:30Z",
           "valid_end": "2027-01-02T12:28:30Z",
           "note": "Human-operator-moderated global forecast published by SIDC."
+        },
+        "swpc": {
+          "m1": 10.0,
+          "x1": 1.0,
+          "source": "NOAA/SWPC 3-day whole-disk flare forecast",
+          "quality": "official-operational",
+          "method": "official_swpc",
+          "issued": "2027-01-01T22:00:00+00:00",
+          "valid_start": "2027-01-02T00:00:00+00:00",
+          "valid_end": "2027-01-03T00:00:00+00:00"
         }
       }
     },
@@ -167,16 +173,13 @@ window.FLARE_GUIDANCE_PAYLOAD = {
           "m1": 0.9,
           "x1": 0.2,
           "source": "WXF sharp-mag-20260903-xstruct-history-v3 (independently calibrated magnetic M1/X1)",
-          "quality": "research",
+          "quality": "stale-fallback",
           "method": "sharp_magnetic",
-          "component_id": "HARP14309"
-        },
-        "swpc": {
-          "m1": 0.0,
-          "x1": 0.0,
-          "source": "NOAA/SWPC numbered-region flare forecast",
-          "quality": "official-operational",
-          "method": "official_swpc"
+          "component_id": "HARP14309",
+          "issued": "2027-01-01T21:00:00Z",
+          "note": "Previous published WXF magnetic probability retained because the current JSOC/SHARP query timed out after three attempts.",
+          "valid_start": "2027-01-02T00:00:00+00:00",
+          "valid_end": "2027-01-03T00:00:00+00:00"
         }
       },
       "drivers": [
@@ -200,16 +203,13 @@ window.FLARE_GUIDANCE_PAYLOAD = {
           "m1": 1.0,
           "x1": 0.0,
           "source": "Bloomfield et al. (2012) McIntosh-Poisson coverage fallback",
-          "quality": "research-coverage-fallback",
+          "quality": "stale-fallback",
           "method": "morphology_fallback",
-          "component_id": "AR14598-fallback"
-        },
-        "swpc": {
-          "m1": 1.0,
-          "x1": 1.0,
-          "source": "NOAA/SWPC numbered-region flare forecast",
-          "quality": "official-operational",
-          "method": "official_swpc"
+          "component_id": "AR14598-fallback",
+          "issued": "2027-01-01T21:00:00Z",
+          "note": "Previous published WXF magnetic probability retained because the current JSOC/SHARP query timed out after three attempts.",
+          "valid_start": "2027-01-02T00:00:00+00:00",
+          "valid_end": "2027-01-03T00:00:00+00:00"
         }
       },
       "drivers": [
@@ -231,16 +231,13 @@ window.FLARE_GUIDANCE_PAYLOAD = {
           "m1": 0.7,
           "x1": 0.1,
           "source": "WXF sharp-mag-20260903-xstruct-history-v3 (independently calibrated magnetic M1/X1)",
-          "quality": "research-shared-harp",
+          "quality": "stale-fallback",
           "method": "sharp_magnetic",
-          "component_id": "HARP14312"
-        },
-        "swpc": {
-          "m1": 0.0,
-          "x1": 0.0,
-          "source": "NOAA/SWPC numbered-region flare forecast",
-          "quality": "official-operational",
-          "method": "official_swpc"
+          "component_id": "HARP14312",
+          "issued": "2027-01-01T21:00:00Z",
+          "note": "Previous published WXF magnetic probability retained because the current JSOC/SHARP query timed out after three attempts.",
+          "valid_start": "2027-01-02T00:00:00+00:00",
+          "valid_end": "2027-01-03T00:00:00+00:00"
         }
       },
       "drivers": [
@@ -264,16 +261,13 @@ window.FLARE_GUIDANCE_PAYLOAD = {
           "m1": 0.4,
           "x1": 0.1,
           "source": "WXF sharp-mag-20260903-xstruct-history-v3 (independently calibrated magnetic M1/X1)",
-          "quality": "research",
+          "quality": "stale-fallback",
           "method": "sharp_magnetic",
-          "component_id": "HARP14316"
-        },
-        "swpc": {
-          "m1": 5.0,
-          "x1": 1.0,
-          "source": "NOAA/SWPC numbered-region flare forecast",
-          "quality": "official-operational",
-          "method": "official_swpc"
+          "component_id": "HARP14316",
+          "issued": "2027-01-01T21:00:00Z",
+          "note": "Previous published WXF magnetic probability retained because the current JSOC/SHARP query timed out after three attempts.",
+          "valid_start": "2027-01-02T00:00:00+00:00",
+          "valid_end": "2027-01-03T00:00:00+00:00"
         }
       },
       "drivers": [
@@ -297,16 +291,13 @@ window.FLARE_GUIDANCE_PAYLOAD = {
           "m1": 2.9,
           "x1": 0.3,
           "source": "WXF sharp-mag-20260903-xstruct-history-v3 (independently calibrated magnetic M1/X1)",
-          "quality": "research-shared-harp",
+          "quality": "stale-fallback",
           "method": "sharp_magnetic",
-          "component_id": "HARP14322"
-        },
-        "swpc": {
-          "m1": 1.0,
-          "x1": 1.0,
-          "source": "NOAA/SWPC numbered-region flare forecast",
-          "quality": "official-operational",
-          "method": "official_swpc"
+          "component_id": "HARP14322",
+          "issued": "2027-01-01T21:00:00Z",
+          "note": "Previous published WXF magnetic probability retained because the current JSOC/SHARP query timed out after three attempts.",
+          "valid_start": "2027-01-02T00:00:00+00:00",
+          "valid_end": "2027-01-03T00:00:00+00:00"
         }
       },
       "drivers": [
@@ -330,16 +321,13 @@ window.FLARE_GUIDANCE_PAYLOAD = {
           "m1": 2.9,
           "x1": 0.3,
           "source": "WXF sharp-mag-20260903-xstruct-history-v3 (independently calibrated magnetic M1/X1)",
-          "quality": "research-shared-harp",
+          "quality": "stale-fallback",
           "method": "sharp_magnetic",
-          "component_id": "HARP14322"
-        },
-        "swpc": {
-          "m1": 1.0,
-          "x1": 1.0,
-          "source": "NOAA/SWPC numbered-region flare forecast",
-          "quality": "official-operational",
-          "method": "official_swpc"
+          "component_id": "HARP14322",
+          "issued": "2027-01-01T21:00:00Z",
+          "note": "Previous published WXF magnetic probability retained because the current JSOC/SHARP query timed out after three attempts.",
+          "valid_start": "2027-01-02T00:00:00+00:00",
+          "valid_end": "2027-01-03T00:00:00+00:00"
         }
       },
       "drivers": [
@@ -363,16 +351,13 @@ window.FLARE_GUIDANCE_PAYLOAD = {
           "m1": 2.1,
           "x1": 0.2,
           "source": "WXF sharp-mag-20260903-xstruct-history-v3 (independently calibrated magnetic M1/X1)",
-          "quality": "research",
+          "quality": "stale-fallback",
           "method": "sharp_magnetic",
-          "component_id": "HARP14329"
-        },
-        "swpc": {
-          "m1": 1.0,
-          "x1": 1.0,
-          "source": "NOAA/SWPC numbered-region flare forecast",
-          "quality": "official-operational",
-          "method": "official_swpc"
+          "component_id": "HARP14329",
+          "issued": "2027-01-01T21:00:00Z",
+          "note": "Previous published WXF magnetic probability retained because the current JSOC/SHARP query timed out after three attempts.",
+          "valid_start": "2027-01-02T00:00:00+00:00",
+          "valid_end": "2027-01-03T00:00:00+00:00"
         }
       },
       "drivers": [
@@ -396,16 +381,13 @@ window.FLARE_GUIDANCE_PAYLOAD = {
           "m1": 0.7,
           "x1": 0.1,
           "source": "WXF sharp-mag-20260903-xstruct-history-v3 (independently calibrated magnetic M1/X1)",
-          "quality": "research-shared-harp",
+          "quality": "stale-fallback",
           "method": "sharp_magnetic",
-          "component_id": "HARP14312"
-        },
-        "swpc": {
-          "m1": 1.0,
-          "x1": 1.0,
-          "source": "NOAA/SWPC numbered-region flare forecast",
-          "quality": "official-operational",
-          "method": "official_swpc"
+          "component_id": "HARP14312",
+          "issued": "2027-01-01T21:00:00Z",
+          "note": "Previous published WXF magnetic probability retained because the current JSOC/SHARP query timed out after three attempts.",
+          "valid_start": "2027-01-02T00:00:00+00:00",
+          "valid_end": "2027-01-03T00:00:00+00:00"
         }
       },
       "drivers": [
@@ -429,16 +411,13 @@ window.FLARE_GUIDANCE_PAYLOAD = {
           "m1": 18.0,
           "x1": 2.0,
           "source": "Bloomfield et al. (2012) McIntosh-Poisson coverage fallback",
-          "quality": "research-coverage-fallback",
+          "quality": "stale-fallback",
           "method": "morphology_fallback",
-          "component_id": "AR14605-fallback"
-        },
-        "swpc": {
-          "m1": 10.0,
-          "x1": 1.0,
-          "source": "NOAA/SWPC numbered-region flare forecast",
-          "quality": "official-operational",
-          "method": "official_swpc"
+          "component_id": "AR14605-fallback",
+          "issued": "2027-01-01T21:00:00Z",
+          "note": "Previous published WXF magnetic probability retained because the current JSOC/SHARP query timed out after three attempts.",
+          "valid_start": "2027-01-02T00:00:00+00:00",
+          "valid_end": "2027-01-03T00:00:00+00:00"
         }
       },
       "drivers": [
@@ -447,8 +426,17 @@ window.FLARE_GUIDANCE_PAYLOAD = {
       ]
     }
   ],
+  "generation_status": {
+    "ok": false,
+    "used_previous_forecast": true,
+    "previous_issued": "2027-01-01T21:00:00Z",
+    "attempts": 3,
+    "exit_code": 2,
+    "checked_at": "2027-01-02T06:22:33Z",
+    "detail": "JSOC/SHARP retrieval failed after three attempts. The prior WXF magnetic probability was retained transparently while all independent forecast sources were refreshed."
+  },
   "external_sources": {
-    "generated_at": "2027-01-02T02:00:43Z",
+    "generated_at": "2027-01-02T06:22:34Z",
     "script_version": "1.0.0",
     "sidc_direct": {
       "ok": true,
@@ -993,7 +981,7 @@ window.FLARE_GUIDANCE_PAYLOAD = {
     "flarecast": {
       "ok": false,
       "url": "https://api.flarecast.eu/api/prediction/flarecast_latest.xml",
-      "detail": "ConnectTimeout: HTTPSConnectionPool(host='api.flarecast.eu', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='api.flarecast.eu', port=443) at 0x7f1976fef250>, 'Connection to api.flarecast.eu timed out. (connect timeout=30)'))"
+      "detail": "ConnectTimeout: HTTPSConnectionPool(host='api.flarecast.eu', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='api.flarecast.eu', port=443) at 0x7f9f6b927250>, 'Connection to api.flarecast.eu timed out. (connect timeout=30)'))"
     },
     "swpc": {
       "ok": true,
